@@ -1,0 +1,66 @@
+# Linha do tempo — as duas séries
+
+Datas dos atos conforme as listas oficiais do CGIBS consultadas em
+23/12/2026. A data do ato não é necessariamente a data de publicação no DOU
+nem a de disponibilização no site do CGIBS — cada página traz a ficha
+completa. Voltar ao [início](index.html).
+
+## Atos Conjuntos RFB/CGIBS
+
+| Ato | Data | Tema em uma linha |
+|---|---|---|
+| nº 1 | 22/12/2025 | Obrigações acessórias e documentos fiscais de 2026 |
+| nº 2 | 27/05/2026 | Publicação do Manual e do Swagger do Split Payment |
+| nº 3 | 19/06/2026 | Publicação da documentação técnica da DeRE |
+| nº 4 | 30/07/2026 | Datas de obrigatoriedade dos documentos fiscais eletrônicos |
+| nº 5 | 12/08/2026 | Programa Nacional de Conformidade Tributária em 2026 |
+| nº 6 | 28/08/2026 | Dispensa de CNPJ e de emissão de documentos, nas hipóteses previstas |
+| nº 7 | 11/11/2026 | Altera o cronograma do Ato nº 4 |
+| nº 8 | 13/11/2026 | Dispensa temporária de CNPJ: produtor rural PF e transportador autônomo |
+| nº 9 | 01/12/2026 | Programa Nacional de Conformidade Tributária em 2027 |
+| nº 10 | 04/12/2026 | Postergação de CBS/IBS na importação por remessa internacional (RTS) |
+| nº 11 | 09/12/2026 | Estimativa do valor de mercado de bem imóvel |
+| nº 12 | 09/12/2026 | Emissão dos documentos fiscais eletrônicos (208 artigos) |
+| nº 13 | 14/12/2026 | Atualização de valores dos regulamentos pelo IPCA |
+| nº 14 | 14/12/2026 | Margens na importação de serviços financeiros |
+| nº 15 | 14/12/2026 | Recolhimento transitório de CBS/IBS, jan. a out./2027 |
+| nº 16 | 15/12/2026 | Retorno de bens e consignação no exterior |
+| nº 17 | 15/12/2026 | Drawback suspensão: dispensa de habilitação |
+| nº 18 | 15/12/2026 | Reporto: transferência de bens antes de cinco anos |
+| nº 19 | 18/12/2026 | Base de cálculo na importação de bens materiais |
+| nº 20 | 18/12/2026 | Alocação de créditos no imobiliário |
+| nº 21 | 18/12/2026 | Recálculo no imobiliário com redutor estimado |
+| nº 22 | 18/12/2026 | Alíquota zero em automóvel: laudo PcD/TEA |
+| nº 23 | 18/12/2026 | Base de cálculo nos seguros |
+| nº 24 a 26 | — | Não localizados na lista oficial em 23/12/2026 |
+| nº 27 | 22/12/2026 | Citado no Comunicado Conjunto: altera o cronograma do Ato nº 4 |
+
+## Atos Técnicos Conjuntos RFB/CGIBS
+
+| Ato | Data | Tema em uma linha |
+|---|---|---|
+| nº 1 | 31/07/2026 | Documentação técnica dos documentos fiscais |
+| nº 2 | 21/08/2026 | Documentação técnica dos documentos fiscais |
+| nº 3 | 02/09/2026 | Documentação técnica da DeRE |
+| nº 4 | 28/08/2026 | Plataforma Pública do Split Payment |
+| nº 5 | 22/09/2026 | Plataforma Pública do Split Payment |
+| nº 6 | 28/09/2026 | Documentação técnica da DeRE |
+| nº 7 | 28/09/2026 | Documentação técnica dos documentos fiscais |
+| nº 8 | 29/09/2026 | Documentação técnica dos documentos fiscais (NT 2025.002 v1.52) |
+| nº 9 | 20/10/2026 | Trabalhos conjuntos RFB e Diretoria Executiva do CGIBS |
+| nº 10 | 29/10/2026 | Documentação técnica dos documentos fiscais |
+| nº 11 | 10/11/2026 | Documentação técnica da Duimp |
+| nº 12 | 10/11/2026 | Documentação técnica da DIR |
+| nº 13 | 30/11/2026 | DF-e, NFS-e e DeRE — produção em 14/12/2026 |
+| nº 14 | 03/12/2026 | Documentação técnica dos documentos fiscais (NT 2025.002 v1.60) |
+| nº 15 | 09/12/2026 | Documentação técnica da NFS-e |
+| nº 16 | 15/12/2026 | NT 2025.002-RTC v1.61 da NF-e/NFC-e |
+| nº 17 | 17/12/2026 | Plataforma Pública do Split Payment |
+
+## Marco que relê os prazos de 2027
+
+- **23/12/2026 — Comunicado Conjunto RFB/CGIBS:** cobrança de CBS, IBS e
+  Imposto Seletivo só a partir de **01/03/2027**; até 28/02/2027 seguem
+  PIS/Cofins, IPI e IOF-Seguros, com destaque de CBS/IBS apenas em teste
+  (alíquotas reais de CBS 10,4% e IBS 0,1% desde 01/01/2027) e exceção
+  expressa para o Simples puro até 28/02/2027.

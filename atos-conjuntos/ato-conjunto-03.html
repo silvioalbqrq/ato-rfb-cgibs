@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ato Conjunto RFB/CGIBS nº 3, de 19 de junho de 2026 — Documentação técnica da DeRE</title>
+<meta name="description" content="Análise didática e detalhada dos Atos Conjuntos RFB/CGIBS e dos Atos Técnicos Conjuntos RFB/CGIBS, desde o nº 1, para estudo e leitura posterior.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/css/style.css">
+</head><body>
+<header class="top"><div class="wrap">
+<a class="brand" href="../index.html"><span class="logo"><svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M6 2h9l5 5v15H6z" fill="#F6F1E5"/><path d="M9 14l2.2 2.2L16 11" stroke="#D98A2B" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>
+<small>Atos RFB / CGIBS · IBS / CBS</small>
+<strong>Atos Conjuntos e Atos Técnicos Conjuntos</strong></span></a>
+<nav class="pills">
+<a href="../index.html">Início</a>
+<a href="../index.html#atos-conjuntos" class="active">Atos Conjuntos</a>
+<a href="../index.html#atos-tecnicos">Atos Técnicos</a>
+<a href="../fontes.html">Fontes</a>
+</nav></div></header>
+<main class="wrap"><div class="crumb"><a href="../index.html">Início</a> · Atos Conjuntos RFB/CGIBS</div><article class="article"><h1>Ato Conjunto RFB/CGIBS nº 3, de 19 de junho de 2026 — Documentação técnica da DeRE</h1>
+<h2>Ficha</h2>
+<ul>
+<li><strong>Número e data:</strong> Ato Conjunto RFB/CGIBS nº 3, de 19/06/2026.</li>
+<li><strong>Publicação/disponibilização:</strong> publicado e disponibilizado no site do CGIBS em <strong>22/06/2026</strong> (página de Atos Conjuntos do CGIBS). O sistema de normas da Receita lista o ato com data de 22/06/2026, e transcrição do DOU indica Diário Oficial da União de 22/06/2026, seção 1.</li>
+<li><strong>Ementa oficial:</strong> &quot;Dispõe sobre a autorização conjunta do Comitê Gestor do Imposto sobre Bens e Serviços (CGIBS) e da Secretaria Especial da Receita Federal do Brasil (RFB) para publicação na Internet, em domínios públicos próprios do CGIBS e da RFB, da documentação técnica da Declaração de Regimes Específicos (DeRE), e ratifica suas versões preliminares.&quot;</li>
+<li><strong>Fundamento citado no preâmbulo:</strong> arts. 60, 305 e 480 da Lei Complementar nº 214, de 16/01/2025.</li>
+<li><strong>Assinantes:</strong> Presidente do Comitê Gestor do IBS e Secretário Especial da Receita Federal do Brasil.</li>
+</ul>
+<blockquote><p><strong>Como ler esta análise:</strong> como o Ato nº 2, este é um ato de <strong>autorização de publicação de documentação técnica</strong> — aqui, da DeRE. O texto dos 5 artigos foi conferido no sistema de normas da Receita Federal (que ressalva: &quot;Este texto não substitui o publicado oficialmente&quot;). Explicações sobre o que é a DeRE são contexto didático marcado como tal.</p></blockquote>
+<h2>1. Em linguagem simples</h2>
+<p>A <strong>DeRE (Declaração de Regimes Específicos)</strong> é um dos 4 documentos novos anunciados pelo Ato Conjunto nº 1/2025 (art. 2º, § 2º, II). Em linguagem simples (contexto, não texto do ato): ela é a declaração pela qual contribuintes de <strong>regimes específicos</strong> de tributação do IBS/CBS — notadamente <strong>serviços financeiros, planos de assistência à saúde e concursos de prognósticos</strong> (apostas/loterias) — prestam as informações necessárias para apurar os tributos nesses regimes, que não seguem a lógica comum de nota por operação.</p>
+<p>O Ato nº 3 faz três coisas:</p>
+<ol>
+<li><strong>Autoriza publicar</strong> na internet (domínios do CGIBS e da RFB) o pacote de documentação técnica da DeRE na <strong>versão 1.1.0</strong>;</li>
+<li><strong>Lista do que esse pacote é feito</strong> (manual do usuário, leiautes, tabelas, regras de validação, arquivos XSD, mais um pacote para desenvolvedores); e</li>
+<li><strong>Ratifica</strong> as versões preliminares anteriores (1.0.0 e 1.0.1), que tinham sido divulgadas como minuta, consolidando tudo na versão oficial 1.1.0.</li>
+</ol>
+<p>Objetivo declarado: dar conhecimento aos contribuintes dos regimes específicos para que <strong>comecem a desenvolver e adaptar seus sistemas</strong>. O ato não fixa, ele mesmo, a data em que entregar a DeRE se torna obrigatório — esse calendário veio no Ato Conjunto nº 4/2026 (inciso XVII).</p>
+<h2>2. O que a norma determina</h2>
+<p>O ato tem 5 artigos.</p>
+<h3>Art. 1º — autorização e versão</h3>
+<p>Autoriza a publicação na internet, em domínios públicos próprios do CGIBS e da RFB, do pacote de documentação técnica da DeRE na <strong>versão 1.1.0</strong>.</p>
+<h3>Art. 2º — composição do pacote</h3>
+<p>A documentação técnica é constituída por:</p>
+<ol>
+<li><strong>Manual de Orientação do Usuário da DeRE (MOD)</strong>;</li>
+<li><strong>Leiautes da DeRE (Especificação Técnica dos Eventos)</strong>;</li>
+<li><strong>Anexo I – Tabelas</strong>;</li>
+<li><strong>Anexo II – Regras de Validação</strong>; e</li>
+<li><strong>Arquivos XSD</strong> (XML Schema Definition — em linguagem simples, os arquivos que definem a estrutura/formato válido dos XMLs da declaração).</li>
+</ol>
+<p><strong>Parágrafo único:</strong> integra também a publicação o <strong>pacote técnico direcionado aos desenvolvedores, na versão 1.0.0</strong>, composto por:</p>
+<ol>
+<li>Manual do Desenvolvedor;</li>
+<li>Mensagens de Erro do Sistema; e</li>
+<li>Manual de Integração Técnica – Receita Integra.</li>
+</ol>
+<p><em>Detalhe que merece atenção no estudo:</em> as versões não são iguais — o pacote principal é <strong>1.1.0</strong> e o pacote de desenvolvedores é <strong>1.0.0</strong>. Não é erro de leitura; é o que o art. 2º e seu parágrafo único dizem.</p>
+<h3>Art. 3º — ratificação das versões preliminares</h3>
+<p>Ficam <strong>ratificadas</strong> as publicações das versões <strong>1.0.0 e 1.0.1</strong> do pacote técnico, disponibilizadas anteriormente em caráter preliminar (minuta) para conhecimento inicial da sociedade, restando a documentação técnica, as regras de negócio e os leiautes da DeRE <strong>consolidados na versão oficial 1.1.0</strong>, objeto desta publicação.</p>
+<p>Em linguagem simples: quem já tinha estudado ou começado a desenvolver com base nas minutas não perdeu o trabalho por um ato &quot;novo do zero&quot; — o ato reconhece aquelas versões e declara que a referência oficial consolidada passa a ser a 1.1.0.</p>
+<h3>Art. 4º — propósito e destinatários</h3>
+<p>A publicação tem o propósito de dar conhecimento, para <strong>início do desenvolvimento e da adaptação de seus sistemas corporativos</strong>, aos contribuintes sujeitos aos <strong>regimes específicos de tributação</strong>, notadamente:</p>
+<ul>
+<li>prestadores de serviços financeiros;</li>
+<li>operadoras de planos de assistência à saúde; e</li>
+<li>entidades exploradoras de concursos de prognósticos.</li>
+</ul>
+<p><em>Nota de leitura:</em> o &quot;notadamente&quot; indica que a lista é exemplificativa dos principais destinatários, não necessariamente exaustiva de todos os regimes específicos da LC nº 214/2025. Quem está ou não em regime específico é definição da lei e dos regulamentos, não deste ato.</p>
+<h3>Art. 5º — vigência/efeitos</h3>
+<p>O ato será publicado no DOU e no sítio eletrônico do CGIBS, <strong>produzindo efeitos a partir da data de sua publicação</strong>.</p>
+<h2>3. Quem é afetado</h2>
+<ul>
+<li><strong>Diretamente:</strong> contribuintes sujeitos aos regimes específicos de tributação do IBS/CBS — notadamente serviços financeiros, operadoras de planos de assistência à saúde e entidades exploradoras de concursos de prognósticos (art. 4º) — e suas áreas de tecnologia/contabilidade, que passam a ter a documentação oficial 1.1.0 para desenvolver.</li>
+<li><strong>Indiretamente:</strong> desenvolvedores de software que atendem esses setores (pacote de desenvolvedores 1.0.0, art. 2º, parágrafo único).</li>
+<li><strong>Não é o público deste ato:</strong> o comércio e os serviços em geral, que registram operações por NF-e/NFS-e e demais documentos — a DeRE é declaração de regimes específicos, não documento de venda comum.</li>
+</ul>
+<h2>4. Vigência e prazos</h2>
+<div class="table-card"><table><thead><tr><th>Marco</th><th>Data</th><th>Base</th></tr></thead><tbody>
+<tr><td>Assinatura do ato</td><td>19/06/2026</td><td>Título do ato</td></tr>
+<tr><td>Publicação (DOU, seção 1) e disponibilização no site do CGIBS</td><td>22/06/2026</td><td>Página de Atos Conjuntos do CGIBS; sistema de normas da Receita; transcrição do DOU</td></tr>
+<tr><td>Produção de efeitos</td><td>A partir da publicação</td><td>Art. 5º</td></tr>
+<tr><td>Versão oficial consolidada da documentação</td><td>1.1.0 (pacote principal); 1.0.0 (pacote de desenvolvedores)</td><td>Arts. 1º e 2º</td></tr>
+<tr><td>Data de obrigatoriedade de entrega da DeRE</td><td><strong>Não fixada neste ato</strong> — ver Ato Conjunto nº 4/2026, art. 1º, XVII (eventos de tabela, eventos periódicos mensais e demais eventos, com alterações posteriores do Ato nº 7/2026)</td><td>Ausência no texto; calendário no Ato nº 4</td></tr>
+</tbody></table></div>
+<h2>5. O que NÃO muda / limites</h2>
+<ul>
+<li><strong>Não cria a DeRE nem define quem deve entregá-la</strong>: a DeRE foi anunciada no Ato nº 1/2025 como documento a ser instituído pelos regulamentos, e os regimes específicos são da LC nº 214/2025 (o preâmbulo cita também o art. 305 da lei). Este ato só publica e consolida a documentação técnica.</li>
+<li><strong>Não fixa prazo de entrega, periodicidade nem penalidade</strong>: calendário de eventos está no Ato nº 4/2026; regras de negócio e leiautes estão nos documentos do pacote (MOD, leiautes, tabelas, validações, XSD), que <strong>não foram lidos</strong> para esta análise — portanto, nada aqui afirma conteúdo interno do manual.</li>
+<li><strong>Não congela a documentação para sempre</strong>: ratifica as minutas e consolida a 1.1.0 como oficial nesta publicação; versões futuras dependem de novos atos. Para estudo e desenvolvimento, conferir sempre a versão vigente.</li>
+<li><strong>Não trata de NF-e, NFS-e ou split payment</strong>: temas dos Atos nº 1, 4 e 2, respectivamente.</li>
+<li><strong>Não menciona Simples Nacional nem DAS</strong> (ver seção 8).</li>
+</ul>
+<h2>6. Relação com outros atos</h2>
+<ul>
+<li><strong>Ato Conjunto nº 1/2025, art. 2º, § 2º, II:</strong> anunciou a DeRE entre os documentos a serem instituídos pelos regulamentos. O Ato nº 3 é a etapa de documentação técnica desse documento.</li>
+<li><strong>Ato Conjunto nº 2/2026:</strong> ato &quot;irmão&quot; de autorização de publicação — lá, Manual de Integração e Swagger do split payment; aqui, pacote técnico da DeRE. Diferença: o Ato nº 3 também <strong>ratifica versões preliminares</strong> e numera as versões; o Ato nº 2 não faz nenhuma das duas coisas.</li>
+<li><strong>Ato Conjunto nº 4/2026, art. 1º, XVII:</strong> fixa as datas de início da obrigatoriedade da DeRE por tipo de evento (tabela do contribuinte, periódicos mensais — com a regra de entrega até o dia 15 do mês seguinte no § 5º — e demais eventos), depois alteradas em parte pelo Ato nº 7/2026. Ver análise do Ato nº 4.</li>
+<li><strong>LC nº 214/2025:</strong> fundamento (arts. 60, 305 e 480) e norma dos regimes específicos.</li>
+<li><strong>Atos Técnicos Conjuntos:</strong> série distinta; documentação técnica de outros documentos e atualizações posteriores podem vir por ela — não confundir numeração.</li>
+</ul>
+<h2>7. Leitura prática para estudo (checklist)</h2>
+<ul>
+<li>[ ] Sei que o Ato nº 3 publica documentação (versão 1.1.0) e ratifica minutas (1.0.0/1.0.1), sem fixar data de entrega?</li>
+<li>[ ] Sei listar os 5 itens do pacote principal e os 3 do pacote de desenvolvedores — e que as versões são diferentes (1.1.0 × 1.0.0)?</li>
+<li>[ ] Sei quem são os destinatários do art. 4º e o sentido do &quot;notadamente&quot;?</li>
+<li>[ ] Não confundo DeRE (regimes específicos) com documento de venda do comércio/serviço comum?</li>
+<li>[ ] Para saber quando entregar, vou ao Ato nº 4, XVII — e não a este ato?</li>
+</ul>
+<h2>8. Efeito para empresa do Simples Nacional</h2>
+<ul>
+<li>O ato <strong>não menciona Simples Nacional, DAS nem MEI</strong> em nenhum dos seus 5 artigos. Expressamente: não há regra neste ato ligando a DeRE a empresa do Simples.</li>
+<li><strong>Leitura fundamentada:</strong> a DeRE, pelo art. 4º, é voltada a contribuintes de regimes específicos (serviços financeiros, saúde suplementar, prognósticos). Uma empresa do Simples de comércio/serviço comum não é destinatária deste ato e não tem providência a tomar por causa dele. Se uma empresa concreta, mesmo no Simples, exercesse atividade de regime específico, o enquadramento dependeria da LC nº 214/2025 e dos regulamentos — <strong>não confirmado</strong> e fora do alcance deste ato; seria caso para confirmação específica com o contador, sem presumir nem a obrigação nem a dispensa a partir do Ato nº 3.</li>
+</ul>
+<h2>9. Fontes oficiais</h2>
+<ul>
+<li>CGIBS — página de Atos Conjuntos (ementa e disponibilização em 22/06/2026): <a href="https://cgibs.gov.br/atos-conjuntos">https://cgibs.gov.br/atos-conjuntos</a></li>
+<li>Receita Federal — sistema de normas, texto do Ato Conj. RFB/CGIBS nº 3/2026 (arts. 1º a 5º): <a href="https://normas.receita.fazenda.gov.br/sijut2consulta/link.action?idAto=151927">https://normas.receita.fazenda.gov.br/sijut2consulta/link.action?idAto=151927</a></li>
+</ul>
+<p><em>Observação de fonte:</em> a indicação de DOU de 22/06/2026, seção 1, vem de transcrição do DOU retornada na pesquisa e é coerente com a data de disponibilização no CGIBS e com a listagem do sistema de normas da Receita. O conteúdo interno do pacote técnico da DeRE (MOD, leiautes, XSD etc.) não foi aberto para esta análise.</p></article><div class="pager"><a href="ato-conjunto-02.html">← Manual e Swagger do Split Payment</a><a href="ato-conjunto-04.html">Calendário de obrigatoriedade dos DF-e →</a></div></main>
+<footer><div class="wrap">
+<div class="fname">Atos Conjuntos RFB/CGIBS</div>
+<div class="ftag">IBS · CBS — Reforma Tributária</div>
+<nav>
+<a href="../index.html#atos-conjuntos">Atos Conjuntos</a>
+<a href="../index.html#atos-tecnicos">Atos Técnicos Conjuntos</a>
+<a href="../linha-do-tempo.html">Linha do tempo</a>
+<a href="../glossario.html">Glossário</a>
+<a href="../fontes.html">Fontes</a>
+<a href="https://silvioalbqrq.github.io/manual-emissao-dfe/">Manual de Emissão de DFe</a>
+</nav>
+<div class="fine">Análise didática para estudo — conteúdo informativo, não substitui o texto oficial publicado no DOU e no site do CGIBS.</div>
+</div></footer>
+</body></html>

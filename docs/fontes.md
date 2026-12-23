@@ -1,0 +1,57 @@
+# Fontes consultadas
+
+Consulta realizada em **23/12/2026**. Voltar ao [início](index.html).
+
+## Listas oficiais — ponto de partida de todas as páginas
+
+1. **CGIBS — Atos Conjuntos.** Lista oficial com número, data, ementa e data de
+   publicação/disponibilização de cada Ato Conjunto RFB/CGIBS, do nº 1
+   (22/12/2025) ao nº 23 (18/12/2026, publicado no CGIBS em 22/12/2026) na
+   consulta de 23/12/2026.
+   https://cgibs.gov.br/atos-conjuntos
+2. **CGIBS — Atos Técnicos Conjuntos.** Lista oficial dos Atos Técnicos
+   Conjuntos nº 1 (31/07/2026) a nº 17 (17/12/2026, publicado no CGIBS em
+   21/12/2026). Alguns itens da lista não trazem ementa; nesses casos a página
+   do ato indica onde a ementa foi confirmada ou registra a lacuna.
+   https://www.cgibs.gov.br/atos-tecnicos-conjuntos
+3. **Receita Federal — Atos Técnicos Conjuntos** (página da Reforma Tributária
+   do Consumo no gov.br), com ementas da série técnica.
+   https://www.gov.br/receitafederal/pt-br/acesso-a-informacao/acoes-e-programas/reforma-tributaria-do-consumo/legislacao/atos-tecnicos-conjuntos
+4. **Comunicado Conjunto RFB/CGIBS sobre o adiamento**, de 23/12/2026 —
+   cobrança de CBS, IBS e Imposto Seletivo só a partir de 01/03/2027, destaque
+   em teste até 28/02/2027 e citação do Ato Conjunto nº 27, de 22/12/2026.
+   https://www.cgibs.gov.br/comite-gestor-do-ibs-e-receita-federal-emitem-comunicado-conjunto-sobre-adiamento-da-reforma-tributaria
+
+## Como cada página foi construída
+
+- A **ficha** de cada ato (número, data, ementa, publicação no CGIBS) vem da
+  lista oficial correspondente.
+- O **detalhamento** vem do texto oficial do ato (PDF no CGIBS/DOU) ou de
+  análise prévia conferida contra ele; quando uma data de DOU veio de fonte
+  secundária, a página mantém a ressalva.
+- **Sem inventar:** o que o ato diz, o que ele não regula e o que segue em
+  aberto estão separados em cada página. Lacunas conhecidas em 23/12/2026:
+  Atos Conjuntos nº 24 a 26 não localizados na lista oficial; texto e ementa
+  do nº 27 ainda não publicados na lista; ementas de alguns Atos Técnicos
+  Conjuntos ausentes da lista do CGIBS.
+- Em caso de divergência entre este site e o texto oficial, vale o texto
+  oficial publicado no Diário Oficial da União e no site do CGIBS.
+
+## Normas de fundo citadas nas análises
+
+Citadas a partir das referências dos próprios atos; não substituem a leitura
+delas:
+
+- Lei Complementar nº 214/2025 — Reforma Tributária do Consumo (IBS e CBS).
+- Decreto nº 12.955, de 29 de abril de 2026 — Regulamento da CBS.
+- Resolução CGIBS nº 6, de 30 de abril de 2026 — Regulamento do IBS.
+- Resolução do Senado nº 61/2026 — alíquotas de referência de 2027
+  (CBS 10,4% e IBS 0,1% na cobrança padrão).
+
+## Ressalvas
+
+- Conteúdo informativo, para estudo e leitura posterior. Não substitui a
+  análise do contador nem a orientação da administração tributária.
+- Prazos de 2027 citados nos atos originais devem ser relidos com o marco de
+  01/03/2027 do Comunicado Conjunto de 23/12/2026 e com os ajustes normativos
+  nele anunciados.

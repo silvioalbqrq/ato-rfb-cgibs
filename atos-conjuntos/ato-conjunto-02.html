@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ato Conjunto RFB/CGIBS nº 2, de 27 de maio de 2026 — Manual e Swagger do Split Payment</title>
+<meta name="description" content="Análise didática e detalhada dos Atos Conjuntos RFB/CGIBS e dos Atos Técnicos Conjuntos RFB/CGIBS, desde o nº 1, para estudo e leitura posterior.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/css/style.css">
+</head><body>
+<header class="top"><div class="wrap">
+<a class="brand" href="../index.html"><span class="logo"><svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M6 2h9l5 5v15H6z" fill="#F6F1E5"/><path d="M9 14l2.2 2.2L16 11" stroke="#D98A2B" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>
+<small>Atos RFB / CGIBS · IBS / CBS</small>
+<strong>Atos Conjuntos e Atos Técnicos Conjuntos</strong></span></a>
+<nav class="pills">
+<a href="../index.html">Início</a>
+<a href="../index.html#atos-conjuntos" class="active">Atos Conjuntos</a>
+<a href="../index.html#atos-tecnicos">Atos Técnicos</a>
+<a href="../fontes.html">Fontes</a>
+</nav></div></header>
+<main class="wrap"><div class="crumb"><a href="../index.html">Início</a> · Atos Conjuntos RFB/CGIBS</div><article class="article"><h1>Ato Conjunto RFB/CGIBS nº 2, de 27 de maio de 2026 — Manual e Swagger do Split Payment</h1>
+<h2>Ficha</h2>
+<ul>
+<li><strong>Número e data:</strong> Ato Conjunto RFB/CGIBS nº 2, de 27/05/2026.</li>
+<li><strong>Publicação/disponibilização:</strong> publicado e disponibilizado no site do CGIBS em <strong>03/06/2026</strong> (página de Atos Conjuntos do CGIBS, com PDF do ato assinado). O sistema de normas da Receita também lista o ato com data de 03/06/2026; transcrição desse sistema indica DOU de 03/06/2026, seção 1, página 75 (ver observação de fonte ao final).</li>
+<li><strong>Ementa oficial:</strong> &quot;Dispõe sobre a autorização conjunta da Secretaria Especial da Receita Federal do Brasil (RFB) e do Comitê Gestor do Imposto sobre Bens e Serviços (CGIBS) para publicação na Internet, em domínios públicos próprios da RFB e do CGIBS, do Manual de Integração e do Swagger da solução para a Plataforma Pública do Split Payment.&quot;</li>
+<li><em>Nota de grafia:</em> na página do CGIBS a ementa aparece com &quot;Manual de <strong>Integrado</strong>&quot; (e &quot;ComitÊ Gestor... Servigos&quot;, com erros de digitação). No sistema de normas da Receita, a ementa traz &quot;Manual de <strong>Integração</strong>&quot;, que é a forma usada no art. 1º do próprio ato. Esta análise usa &quot;Manual de Integração&quot;.</li>
+<li><strong>Fundamento citado no preâmbulo:</strong> arts. 60, §§ 2º e 3º, e 480 da Lei Complementar nº 214, de 16/01/2025 (conforme transcrição do sistema de normas da Receita).</li>
+<li><strong>Assinantes:</strong> Secretário Especial da Receita Federal do Brasil e Presidente do Comitê Gestor do IBS.</li>
+</ul>
+<blockquote><p><strong>Como ler esta análise:</strong> o ato é curto (3 artigos) e o conteúdo dele é uma <strong>autorização de publicação</strong>. Explicações sobre o que é split payment e o que é Swagger são contexto didático, marcadas como tal — não são texto do ato.</p></blockquote>
+<h2>1. Em linguagem simples</h2>
+<p>Este ato <strong>não cria imposto, não fixa data de cobrança e não obriga nenhuma empresa a fazer nada</strong>. Ele apenas <strong>autoriza a Receita Federal e o CGIBS a publicarem na internet</strong> dois materiais técnicos:</p>
+<ol>
+<li>o <strong>Manual de Integração</strong> da Plataforma Pública do Split Payment; e</li>
+<li>o <strong>Swagger</strong> dessa solução (em linguagem simples: a documentação interativa das APIs — os &quot;endereços e formatos&quot; que os sistemas dos bancos e das instituições de pagamento vão usar para conversar com a plataforma).</li>
+</ol>
+<p>Para entender o contexto (isto é explicação, não texto do ato): o <strong>split payment</strong> é o mecanismo, previsto na LC nº 214/2025, pelo qual, na liquidação financeira de uma transação de consumo (por exemplo, quando um pagamento é processado), a parcela correspondente ao IBS e à CBS é <strong>segregada</strong> (separada) e recolhida diretamente à RFB (CBS) e ao CGIBS (IBS), em vez de passar inteira pelo vendedor para ele recolher depois. Quem executa essa segregação são os <strong>prestadores de serviços de pagamento eletrônico</strong> e as <strong>instituições operadoras de sistemas de pagamento</strong> — e são eles que precisam do manual e do Swagger para começar a desenvolver seus sistemas. É exatamente esse o objetivo declarado no art. 2º do ato.</p>
+<p>Resumindo: o Ato nº 2 é o &quot;sinal verde oficial&quot; para divulgar o manual técnico do split payment, para o setor de pagamentos começar a programar.</p>
+<h2>2. O que a norma determina</h2>
+<p>O ato tem 3 artigos.</p>
+<h3>Art. 1º — autorização de publicação</h3>
+<p>Autoriza a publicação na internet, em domínios públicos próprios da RFB e do CGIBS, do <strong>Manual de Integração</strong> e do <strong>Swagger</strong> da solução para a Plataforma Pública do Split Payment.</p>
+<h3>Art. 2º — objetivo da publicação</h3>
+<p>A publicação tem o objetivo de <strong>dar conhecimento</strong>, para <strong>início do desenvolvimento de suas soluções</strong>, aos:</p>
+<ul>
+<li>prestadores de serviços de pagamento eletrônico; e</li>
+<li>instituições operadoras de sistemas de pagamento,</li>
+</ul>
+<p>que realizarão a <strong>segregação e o recolhimento</strong> à RFB e ao CGIBS, <strong>na liquidação financeira das transações de consumo</strong>, dos valores de CBS e IBS, conforme previsto na LC nº 214/2025.</p>
+<h3>Art. 3º — vigência/efeitos</h3>
+<p>O ato será publicado no DOU e <strong>produzirá efeitos a partir da data de sua publicação</strong>.</p>
+<h3>O que o texto não contém (conferido nos 3 artigos)</h3>
+<ul>
+<li>Nenhuma data de início de obrigatoriedade do split payment.</li>
+<li>Nenhuma regra sobre quais meios de pagamento entram, em que ordem, ou sobre operações B2B/B2C.</li>
+<li>Nenhuma versão numerada do manual ou do Swagger (o ato não diz &quot;versão 1.0&quot; nem congela um conteúdo — ele autoriza a publicação dos materiais).</li>
+<li>Nenhuma menção a Simples Nacional, DAS ou MEI.</li>
+</ul>
+<h2>3. Quem é afetado</h2>
+<ul>
+<li><strong>Diretamente (destinatários do conhecimento, art. 2º):</strong> prestadores de serviços de pagamento eletrônico e instituições operadoras de sistemas de pagamento — bancos, instituições de pagamento, credenciadoras/adquirentes e congêneres, na medida em que se enquadrem nessas categorias (o ato usa as categorias genéricas, sem listar empresas).</li>
+<li><strong>Indiretamente:</strong> desenvolvedores e fornecedores de tecnologia dessas instituições; e, mais adiante, o comércio e os prestadores de serviço em geral, porque o split payment, quando entrar em operação por normas próprias, mexerá no fluxo de caixa de quem recebe pagamentos. <strong>Mas esse efeito futuro não nasce deste ato</strong> — nasce da LC nº 214/2025 e dos atos que disciplinarem a implantação.</li>
+</ul>
+<h2>4. Vigência e prazos</h2>
+<div class="table-card"><table><thead><tr><th>Marco</th><th>Data</th><th>Base</th></tr></thead><tbody>
+<tr><td>Assinatura do ato</td><td>27/05/2026</td><td>Título do ato</td></tr>
+<tr><td>Publicação no DOU / disponibilização no site do CGIBS</td><td>03/06/2026</td><td>Página de Atos Conjuntos do CGIBS; sistema de normas da Receita</td></tr>
+<tr><td>Produção de efeitos</td><td>A partir da publicação</td><td>Art. 3º</td></tr>
+<tr><td>Prazo para desenvolver, homologar ou entrar em operação</td><td><strong>Não fixado neste ato</strong></td><td>Ausência no texto dos 3 artigos</td></tr>
+</tbody></table></div>
+<h2>5. O que NÃO muda / limites</h2>
+<ul>
+<li><strong>Não institui o split payment</strong>: quem prevê o mecanismo é a LC nº 214/2025 (o art. 2º do ato remete a ela). O ato só autoriza publicar a documentação técnica.</li>
+<li><strong>Não torna o split obrigatório em nenhuma data</strong> e não define cronograma de implantação, meios de pagamento abrangidos nem hipóteses de dispensa.</li>
+<li><strong>Não altera documento fiscal</strong>: nada aqui muda NF-e, NFC-e, NFS-e ou seus campos.</li>
+<li><strong>Não define alíquota nem valor a segregar</strong>: a segregação é &quot;dos valores de CBS e IBS&quot; conforme a LC nº 214/2025; o cálculo não está neste ato.</li>
+<li><strong>Não congela versão do manual</strong>: como o ato não numera versão, atualizações posteriores do Manual de Integração/Swagger dependem de atos próprios (inclusive da série dos Atos Técnicos Conjuntos, que é distinta). Quem estuda deve sempre conferir qual é a versão vigente da documentação, e não presumir que a de junho/2026 é a final.</li>
+<li><strong>Não menciona Simples Nacional nem DAS</strong> (ver seção 8).</li>
+</ul>
+<h2>6. Relação com outros atos</h2>
+<ul>
+<li><strong>LC nº 214/2025:</strong> fundamento do ato (arts. 60, §§ 2º e 3º, e 480) e norma que prevê a segregação/recolhimento na liquidação financeira (remissão do art. 2º).</li>
+<li><strong>Ato Conjunto nº 1/2025:</strong> tratou dos documentos fiscais de 2026; o Ato nº 2 é o primeiro da série a tratar da <strong>infraestrutura de pagamento</strong> (split), tema diferente do documento fiscal em si.</li>
+<li><strong>Ato Conjunto nº 3/2026:</strong> ato &quot;irmão&quot; de autorização de publicação, mas da documentação técnica da DeRE (regimes específicos), não do split payment.</li>
+<li><strong>Atos Técnicos Conjuntos sobre split payment:</strong> a documentação da Plataforma Pública do Split Payment foi depois atualizada/aprovada por atos da série técnica (por exemplo, o Ato Técnico Conjunto nº 17/2026 aprovou novas versões da documentação da plataforma, conforme registros anteriores deste estudo). Série técnica ≠ série dos Atos Conjuntos; os números se repetem entre as séries.</li>
+<li><strong>Cronograma de implantação do split:</strong> <strong>não confirmado</strong> a partir deste ato. Qualquer data de obrigatoriedade (por meio de pagamento, B2B/B2C etc.) precisa ser buscada nos atos e comunicados específicos de implantação — não deduzir do Ato nº 2.</li>
+</ul>
+<h2>7. Leitura prática para estudo (checklist)</h2>
+<ul>
+<li>[ ] Sei que o Ato nº 2 é só autorização de publicação de manual + Swagger, sem obrigatoriedade nem data de split?</li>
+<li>[ ] Sei quem são os destinatários do art. 2º (pagamentos, não o comércio em geral)?</li>
+<li>[ ] Sei explicar, com minhas palavras, o que é segregar IBS/CBS na liquidação financeira?</li>
+<li>[ ] Não confundo &quot;Manual de Integração&quot; (grafia do art. 1º e das normas da Receita) com o &quot;Manual de Integrado&quot; da ementa na página do CGIBS?</li>
+<li>[ ] Se for consultar o manual, conferi a versão vigente em vez de presumir a de junho/2026?</li>
+</ul>
+<h2>8. Efeito para empresa do Simples Nacional</h2>
+<ul>
+<li>O ato <strong>não menciona Simples Nacional, DAS nem MEI</strong> em nenhum dos seus 3 artigos. Expressamente: não há regra neste ato sobre como o split payment tratará, ou não, operações de empresa do Simples.</li>
+<li><strong>Leitura fundamentada:</strong> para a empresa do Simples, o Ato nº 2 não gera providência, prazo nem mudança de procedimento. O interesse prático é apenas de acompanhamento: se e quando o split payment for implantado por normas próprias, a forma de recebimento das vendas (inclusive por marketplace e meios eletrônicos) pode ser afetada no fluxo de caixa — mas isso dependerá dos atos de implantação, que deverão ser lidos quando existirem, sem presumir repasse, retenção ou dispensa para o Simples a partir deste ato.</li>
+</ul>
+<h2>9. Fontes oficiais</h2>
+<ul>
+<li>CGIBS — página de Atos Conjuntos (ementa e disponibilização em 03/06/2026, com PDF do ato assinado): <a href="https://cgibs.gov.br/atos-conjuntos">https://cgibs.gov.br/atos-conjuntos</a></li>
+<li>Receita Federal — sistema de normas, listagem dos Atos Conjuntos RFB/CGIBS (Ato nº 2 com data de 03/06/2026 e ementa com &quot;Manual de Integração&quot;): <a href="https://normas.receita.fazenda.gov.br/pesquisa?tipoPesquisa=formulario&amp;tipoData=dataPublicacao&amp;apenasAtosVigentes=false&amp;apenasAtosInternos=false&amp;publicado=true&amp;internet=true&amp;orgaosSelecionados=RFB%3BCGIBS&amp;tiposAtosSelecionados=100&amp;ordenacaoColuna=publicacao&amp;ordenacaoDirecao=desc&amp;paginacaoPaginaAtual=1&amp;pagin">https://normas.receita.fazenda.gov.br/pesquisa?tipoPesquisa=formulario&amp;tipoData=dataPublicacao&amp;apenasAtosVigentes=false&amp;apenasAtosInternos=false&amp;publicado=true&amp;internet=true&amp;orgaosSelecionados=RFB%3BCGIBS&amp;tiposAtosSelecionados=100&amp;ordenacaoColuna=publicacao&amp;ordenacaoDirecao=desc&amp;paginacaoPaginaAtual=1&amp;pagin</a></li>
+</ul>
+<p><em>Observação de fonte:</em> o texto dos 3 artigos foi conferido em transcrições do sistema de normas da Receita retornadas na pesquisa (incluindo a indicação de DOU de 03/06/2026, seção 1, página 75) e na ementa oficial da página do CGIBS. A página individual do Ato nº 2 no sistema de normas não foi aberta diretamente nesta análise; recomenda-se, para citação formal, abrir o PDF assinado na página do CGIBS ou o DOU.</p></article><div class="pager"><a href="ato-conjunto-01.html">← Obrigações acessórias e documentos de 2026</a><a href="ato-conjunto-03.html">Documentação técnica da DeRE →</a></div></main>
+<footer><div class="wrap">
+<div class="fname">Atos Conjuntos RFB/CGIBS</div>
+<div class="ftag">IBS · CBS — Reforma Tributária</div>
+<nav>
+<a href="../index.html#atos-conjuntos">Atos Conjuntos</a>
+<a href="../index.html#atos-tecnicos">Atos Técnicos Conjuntos</a>
+<a href="../linha-do-tempo.html">Linha do tempo</a>
+<a href="../glossario.html">Glossário</a>
+<a href="../fontes.html">Fontes</a>
+<a href="https://silvioalbqrq.github.io/manual-emissao-dfe/">Manual de Emissão de DFe</a>
+</nav>
+<div class="fine">Análise didática para estudo — conteúdo informativo, não substitui o texto oficial publicado no DOU e no site do CGIBS.</div>
+</div></footer>
+</body></html>

@@ -1,0 +1,68 @@
+# Atos Conjuntos RFB/CGIBS — análise didática
+
+Site de estudo, no mesmo visual do
+[Manual de Emissão de DFe](https://silvioalbqrq.github.io/manual-emissao-dfe/),
+com análise didática e detalhada, para leitura posterior, de:
+
+- **Atos Conjuntos RFB/CGIBS**, desde o nº 1, de 22/12/2025, até o nº 23, de
+  18/12/2026, conforme a lista oficial do CGIBS consultada em 23/12/2026 —
+  mais a página do nº 27, de 22/12/2026, citado no Comunicado Conjunto de
+  23/12/2026, e a página de lacuna dos nº 24 a 26, não localizados na lista
+  oficial nessa data.
+- **Atos Técnicos Conjuntos RFB/CGIBS** (e variantes com SUFIS, SUANA e
+  SUARA/DIRETORIA-EXECUTIVA), desde o nº 1, de 31/07/2026, até o nº 17, de
+  17/12/2026.
+
+Cada página traz ficha do ato, explicação em linguagem simples, detalhamento,
+quem é afetado, vigência e prazos, o que a norma **não** muda, relação com
+outros atos, checklist de estudo, efeito para empresa do Simples Nacional
+(só quando fundamentado) e fontes oficiais. Sem inventar: texto da norma,
+interpretação e lacuna vêm separados.
+
+> Marco de leitura: pelo Comunicado Conjunto RFB/CGIBS de 23/12/2026, a
+> cobrança de CBS, IBS e Imposto Seletivo começa em **01/03/2027**; até
+> 28/02/2027 o destaque nos documentos é apenas em teste, com exceção expressa
+> para o Simples puro. Prazos de 2027 citados nos atos originais devem ser
+> relidos com esse marco.
+
+## Como abrir localmente
+
+Abra `index.html` no navegador. Para regenerar as páginas a partir dos textos
+em `docs/`:
+
+```bash
+python3 tools/build_site.py
+```
+
+## Estrutura
+
+- `index.html` — página inicial, com busca e cards das duas séries.
+- `atos-conjuntos/` e `atos-tecnicos/` — páginas geradas de cada ato.
+- `docs/atos-conjuntos/` e `docs/atos-tecnicos/` — textos-fonte em Markdown.
+- `linha-do-tempo.html`, `glossario.html`, `fontes.html` — páginas de apoio.
+- `assets/css/style.css` — visual (creme `#F6F1E5`, verde-escuro `#123D2C`,
+  vermelho-tijolo `#9B2D23`, Fraunces + Inter), o mesmo do Manual de Emissão
+  de DFe.
+- `.nojekyll` — o site é HTML estático, pronto para GitHub Pages sem Jekyll.
+
+## Publicação
+
+Publicado em 23/12/2026 em
+[github.com/silvioalbqrq/ato-rfb-cgibs](https://github.com/silvioalbqrq/ato-rfb-cgibs),
+com GitHub Pages na branch `main`:
+<https://silvioalbqrq.github.io/ato-rfb-cgibs/>.
+
+## Licença
+
+Texto sob Creative Commons Atribuição 4.0 Internacional (CC BY 4.0) — ver
+[LICENSE](LICENSE). Textos de normas oficiais citados seguem o regime próprio
+dos atos normativos.
+
+## Ressalvas
+
+- Conteúdo informativo, atualizado em 23/12/2026. Não substitui o texto
+  oficial do DOU/CGIBS, a análise do contador nem a orientação da
+  administração tributária.
+- Lacunas registradas nas páginas: Atos Conjuntos nº 24 a 26 não localizados;
+  texto/ementa do nº 27 ainda não na lista oficial; divergências de data de
+  publicação de alguns atos, marcadas onde ocorrem.

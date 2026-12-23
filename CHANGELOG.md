@@ -1,0 +1,14 @@
+# Histórico de alterações
+
+## 23/12/2026 — Versão local inicial
+
+- Site local criado no mesmo visual do Manual de Emissão de DFe (fundo creme,
+  verde-escuro, vermelho-tijolo, títulos serifados, cabeçalho fixo com
+  navegação em pílula, cards e rodapé centralizado).
+- Análise didática e detalhada dos Atos Conjuntos RFB/CGIBS nº 1 a 23, da
+  lacuna nº 24 a 26 (não localizados na lista oficial do CGIBS) e do nº 27
+  citado no Comunicado Conjunto de 23/12/2026.
+- Análise didática e detalhada dos Atos Técnicos Conjuntos nº 1 a 17.
+- Páginas de apoio: linha do tempo das duas séries, glossário e fontes.
+- Busca na página inicial por número, tema ou palavra da ementa.
+- Ainda não publicado no GitHub.
