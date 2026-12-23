@@ -43,6 +43,9 @@ python3 tools/build_site.py
 - `assets/css/style.css` — visual (creme `#F6F1E5`, verde-escuro `#123D2C`,
   vermelho-tijolo `#9B2D23`, Fraunces + Inter), o mesmo do Manual de Emissão
   de DFe.
+- `assets/icon.svg` / `assets/favicon.svg` / `favicon.ico` /
+  `apple-touch-icon.png` / `icon-256.png` — ícone do site: dois documentos
+  (as séries Conjunta e Técnica) com selo vermelho de conferência.
 - `.nojekyll` — o site é HTML estático, pronto para GitHub Pages sem Jekyll.
 
 ## Publicação
