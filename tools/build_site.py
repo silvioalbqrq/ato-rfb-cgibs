@@ -7,6 +7,7 @@ Uso: python3 tools/build_site.py
 import html, re, pathlib
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
+SITE = 'https://silvioalbqrq.github.io/ato-rfb-cgibs/'
 
 def inline(s):
     s = html.escape(s)
@@ -36,7 +37,7 @@ def md2html(md):
             close_lists()
             head = [c.strip() for c in ln.strip().strip('|').split('|')]
             out.append('<div class="table-card"><table><thead><tr>' +
-                       ''.join(f'<th>{inline(c)}</th>' for c in head) + '</tr></thead><tbody>')
+                       ''.join(f'<th scope="col">{inline(c)}</th>' for c in head) + '</tr></thead><tbody>')
             i += 2
             while i < len(lines) and re.match(r'^\|.*\|\s*$', lines[i]):
                 cells = [c.strip() for c in lines[i].strip().strip('|').split('|')]
@@ -72,18 +73,18 @@ def md2html(md):
     close_lists()
     return '\n'.join(out)
 
-LOGO = ('<span class="logo"><svg width="22" height="22" viewBox="0 0 24 24" fill="none">'
+LOGO = ('<span class="logo"><svg aria-hidden="true" focusable="false" width="22" height="22" viewBox="0 0 24 24" fill="none">'
         '<path d="M6 2h9l5 5v15H6z" fill="#F6F1E5"/>'
         '<path d="M9 14l2.2 2.2L16 11" stroke="#D98A2B" stroke-width="2.2" fill="none" '
         'stroke-linecap="round" stroke-linejoin="round"/></svg></span>')
 
 def header(prefix, active):
-    def cls(k): return ' class="active"' if k == active else ''
+    def cls(k): return ' class="active" aria-current="page"' if k == active else ''
     return f'''<header class="top"><div class="wrap">
 <a class="brand" href="{prefix}index.html">{LOGO}<span>
 <small>Atos RFB / CGIBS · IBS / CBS</small>
 <strong>Atos Conjuntos e Atos Técnicos Conjuntos</strong></span></a>
-<nav class="pills">
+<nav class="pills" aria-label="Principal">
 <a href="{prefix}index.html"{cls('inicio')}>Início</a>
 <a href="{prefix}index.html#atos-conjuntos"{cls('conjuntos')}>Atos Conjuntos</a>
 <a href="{prefix}index.html#atos-tecnicos"{cls('tecnicos')}>Atos Técnicos</a>
@@ -94,7 +95,7 @@ def footer(prefix):
     return f'''<footer><div class="wrap">
 <div class="fname">Atos Conjuntos RFB/CGIBS</div>
 <div class="ftag">IBS · CBS — Reforma Tributária</div>
-<nav>
+<nav aria-label="Rodapé">
 <a href="{prefix}index.html#atos-conjuntos">Atos Conjuntos</a>
 <a href="{prefix}index.html#atos-tecnicos">Atos Técnicos Conjuntos</a>
 <a href="{prefix}linha-do-tempo.html">Linha do tempo</a>
@@ -105,18 +106,32 @@ def footer(prefix):
 <div class="fine">Análise didática para estudo — conteúdo informativo, não substitui o texto oficial publicado no DOU e no site do CGIBS.</div>
 </div></footer>'''
 
-def page(title, body, prefix='', active='inicio'):
+def page(title, body, prefix='', active='inicio', desc=None, path=''):
+    if not desc:
+        desc = 'Análise didática e detalhada dos Atos Conjuntos RFB/CGIBS e dos Atos Técnicos Conjuntos RFB/CGIBS, desde o nº 1, para estudo e leitura posterior.'
+    desc = desc[:160].rsplit(' ', 1)[0] if len(desc) > 160 else desc
+    url = SITE + path
+    t, d = html.escape(title), html.escape(desc)
     return f'''<!DOCTYPE html>
 <html lang="pt-BR"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{html.escape(title)}</title>
-<meta name="description" content="Análise didática e detalhada dos Atos Conjuntos RFB/CGIBS e dos Atos Técnicos Conjuntos RFB/CGIBS, desde o nº 1, para estudo e leitura posterior.">
+<title>{t}</title>
+<meta name="description" content="{d}">
+<link rel="canonical" href="{url}">
+<meta property="og:title" content="{t}">
+<meta property="og:description" content="{d}">
+<meta property="og:type" content="website">
+<meta property="og:url" content="{url}">
+<meta property="og:locale" content="pt_BR">
+<link rel="icon" type="image/svg+xml" href="{prefix}assets/favicon.svg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="{prefix}assets/css/style.css">
 </head><body>
+<a class="skip" href="#conteudo">Ir para o conteúdo</a>
 {header(prefix, active)}
-<main class="wrap">{body}</main>
+<main class="wrap" id="conteudo" tabindex="-1">{body}</main>
 {footer(prefix)}
 </body></html>'''
 
@@ -145,6 +160,16 @@ def collect(sub):
         items.append(it)
     return sorted(items, key=lambda x: (x['num'], x['stem']))
 
+def official_link(it):
+    m = re.search(r'##\s*9\. Fontes oficiais(.*)', it['md'], re.S)
+    urls = [u.rstrip(').,;') for u in re.findall(r'https?://[^\s)\]]+', m.group(1) if m else it['md'])]
+    direto = next((u for u in urls if any(k in u for k in ('in.gov.br', 'normas.receita', '/upload/'))), None)
+    url = direto or (urls[0] if urls else '')
+    if not url:
+        url = 'https://cgibs.gov.br/atos-conjuntos' if it['sub'] == 'atos-conjuntos' else 'https://www.cgibs.gov.br/atos-tecnicos-conjuntos'
+    rotulo = 'Texto oficial do ato' if direto else 'Página oficial sobre o ato'
+    return f'<p class="ato-link"><strong>{rotulo}:</strong> <a href="{html.escape(url, quote=True)}" target="_blank" rel="noopener noreferrer">{html.escape(url)}</a></p>'
+
 def build_pages(items, active, label):
     for idx, it in enumerate(items):
         prev = items[idx-1] if idx > 0 else None
@@ -154,10 +179,12 @@ def build_pages(items, active, label):
         pager += f'<a href="{nxt["stem"]}.html">{html.escape(nxt["short"][:60])} →</a>' if nxt else '<span></span>'
         pager += '</div>'
         body = (f'<div class="crumb"><a href="../index.html">Início</a> · {label}</div>'
-                f'<article class="article">{md2html(it["md"])}</article>' + pager)
+                f'<article class="article">{md2html(it["md"])}</article>' + official_link(it) + pager)
         out = ROOT / it['sub'] / f'{it["stem"]}.html'
         out.parent.mkdir(exist_ok=True)
-        out.write_text(page(it['title'], body, prefix='../', active=active), encoding='utf-8')
+        out.write_text(page(it['title'], body, prefix='../', active=active,
+                            desc=f"{it['title']} — {it['ementa']}",
+                            path=f"{it['sub']}/{it['stem']}.html"), encoding='utf-8')
 
 def cards(items, featured_first=False):
     out = []
@@ -183,7 +210,7 @@ def main():
             md = p.read_text(encoding='utf-8')
             t = re.search(r'^#\s+(.*)', md, re.M).group(1)
             body = f'<article class="article">{md2html(md)}</article>'
-            (ROOT / f'{extra}.html').write_text(page(t, body, active='fontes' if extra == 'fontes' else 'inicio'), encoding='utf-8')
+            (ROOT / f'{extra}.html').write_text(page(t, body, active='fontes' if extra == 'fontes' else 'inicio', desc=f'{t} — Atos Conjuntos RFB/CGIBS (IBS/CBS).', path=f'{extra}.html'), encoding='utf-8')
     n_conj = len([c for c in conjuntos if 'nao-confirmados' not in c['stem']])
     body = f'''
 <div class="hero"><div>
@@ -215,7 +242,7 @@ citados nos atos devem ser relidos com esse marco.</p>
 <p class="sec-sub">Regras de fundo e de procedimento assinadas pela Receita Federal e
 pelo CGIBS: documentos fiscais, conformidade, cadastro, importação, regimes
 específicos e recolhimento na transição.</p>
-<div class="search"><input id="busca" type="search" placeholder="Buscar por número, tema ou palavra da ementa… (ex.: split, DeRE, Simples, importação)"></div>
+<div class="search"><label for="busca" class="visually-hidden">Buscar nos atos</label><input id="busca" type="search" aria-describedby="busca-resultado" placeholder="Buscar por número, tema ou palavra da ementa… (ex.: split, DeRE, Simples, importação)"></div><p id="busca-resultado" class="search-count" role="status" aria-live="polite"></p>
 <div class="grid" id="grid-conjuntos">{cards(conjuntos, featured_first=True)}</div>
 </section>
 
@@ -239,10 +266,12 @@ original citava janeiro de 2027. Veja a <a href="linha-do-tempo.html">linha do t
 e as <a href="fontes.html">fontes oficiais</a>.</p>
 </div></section>
 <script>
-const q=document.getElementById('busca');
-q.addEventListener('input',()=>{{const t=q.value.toLowerCase().trim();
+const q=document.getElementById('busca'), out=document.getElementById('busca-resultado');
+const norm=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
+q.addEventListener('input',()=>{{const t=norm(q.value.trim());let n=0;
 document.querySelectorAll('[data-search]').forEach(c=>{{
-c.style.display=(!t||c.dataset.search.includes(t))?'':'none';}});}});
+const ok=!t||norm(c.dataset.search).includes(t);c.style.display=ok?'':'none';if(ok)n++;}});
+out.textContent=t?`${{n}} ${{n===1?'ato encontrado':'atos encontrados'}}`:'';}});
 </script>'''
     (ROOT / 'index.html').write_text(
         page('Atos Conjuntos RFB/CGIBS — IBS e CBS', body, active='inicio'), encoding='utf-8')

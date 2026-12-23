@@ -3,21 +3,30 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Atos Conjuntos RFB/CGIBS — IBS e CBS</title>
 <meta name="description" content="Análise didática e detalhada dos Atos Conjuntos RFB/CGIBS e dos Atos Técnicos Conjuntos RFB/CGIBS, desde o nº 1, para estudo e leitura posterior.">
+<link rel="canonical" href="https://silvioalbqrq.github.io/ato-rfb-cgibs/">
+<meta property="og:title" content="Atos Conjuntos RFB/CGIBS — IBS e CBS">
+<meta property="og:description" content="Análise didática e detalhada dos Atos Conjuntos RFB/CGIBS e dos Atos Técnicos Conjuntos RFB/CGIBS, desde o nº 1, para estudo e leitura posterior.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://silvioalbqrq.github.io/ato-rfb-cgibs/">
+<meta property="og:locale" content="pt_BR">
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/css/style.css">
 </head><body>
+<a class="skip" href="#conteudo">Ir para o conteúdo</a>
 <header class="top"><div class="wrap">
-<a class="brand" href="index.html"><span class="logo"><svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M6 2h9l5 5v15H6z" fill="#F6F1E5"/><path d="M9 14l2.2 2.2L16 11" stroke="#D98A2B" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>
+<a class="brand" href="index.html"><span class="logo"><svg aria-hidden="true" focusable="false" width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M6 2h9l5 5v15H6z" fill="#F6F1E5"/><path d="M9 14l2.2 2.2L16 11" stroke="#D98A2B" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>
 <small>Atos RFB / CGIBS · IBS / CBS</small>
 <strong>Atos Conjuntos e Atos Técnicos Conjuntos</strong></span></a>
-<nav class="pills">
-<a href="index.html" class="active">Início</a>
+<nav class="pills" aria-label="Principal">
+<a href="index.html" class="active" aria-current="page">Início</a>
 <a href="index.html#atos-conjuntos">Atos Conjuntos</a>
 <a href="index.html#atos-tecnicos">Atos Técnicos</a>
 <a href="fontes.html">Fontes</a>
 </nav></div></header>
-<main class="wrap">
+<main class="wrap" id="conteudo" tabindex="-1">
 <div class="hero"><div>
 <p class="eyebrow">Publicado para estudo · Atualizado em 23/12/2026</p>
 <h1>Atos Conjuntos RFB/CGIBS, desde o nº 1</h1>
@@ -47,7 +56,7 @@ citados nos atos devem ser relidos com esse marco.</p>
 <p class="sec-sub">Regras de fundo e de procedimento assinadas pela Receita Federal e
 pelo CGIBS: documentos fiscais, conformidade, cadastro, importação, regimes
 específicos e recolhimento na transição.</p>
-<div class="search"><input id="busca" type="search" placeholder="Buscar por número, tema ou palavra da ementa… (ex.: split, DeRE, Simples, importação)"></div>
+<div class="search"><label for="busca" class="visually-hidden">Buscar nos atos</label><input id="busca" type="search" aria-describedby="busca-resultado" placeholder="Buscar por número, tema ou palavra da ementa… (ex.: split, DeRE, Simples, importação)"></div><p id="busca-resultado" class="search-count" role="status" aria-live="polite"></p>
 <div class="grid" id="grid-conjuntos"><a class="card featured" href="atos-conjuntos/ato-conjunto-01.html" data-search="ato conjunto rfb/cgibs nº 1, de 22 de dezembro de 2025 — obrigações acessórias e documentos de 2026 este é o ato que abriu a série e organizou o ano de 2026 como ano de testes do ibs e da cbs no que diz respeito a documentos fiscais. ele faz três coisas:">
 <div class="num">01</div><h3>Obrigações acessórias e documentos de 2026</h3>
 <p>Este é o ato que abriu a série e organizou o ano de 2026 como ano de testes do IBS e da CBS no que diz respeito a documentos fiscais. Ele faz três coisas:</p>
@@ -279,15 +288,17 @@ original citava janeiro de 2027. Veja a <a href="linha-do-tempo.html">linha do t
 e as <a href="fontes.html">fontes oficiais</a>.</p>
 </div></section>
 <script>
-const q=document.getElementById('busca');
-q.addEventListener('input',()=>{const t=q.value.toLowerCase().trim();
+const q=document.getElementById('busca'), out=document.getElementById('busca-resultado');
+const norm=s=>s.normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase();
+q.addEventListener('input',()=>{const t=norm(q.value.trim());let n=0;
 document.querySelectorAll('[data-search]').forEach(c=>{
-c.style.display=(!t||c.dataset.search.includes(t))?'':'none';});});
+const ok=!t||norm(c.dataset.search).includes(t);c.style.display=ok?'':'none';if(ok)n++;});
+out.textContent=t?`${n} ${n===1?'ato encontrado':'atos encontrados'}`:'';});
 </script></main>
 <footer><div class="wrap">
 <div class="fname">Atos Conjuntos RFB/CGIBS</div>
 <div class="ftag">IBS · CBS — Reforma Tributária</div>
-<nav>
+<nav aria-label="Rodapé">
 <a href="index.html#atos-conjuntos">Atos Conjuntos</a>
 <a href="index.html#atos-tecnicos">Atos Técnicos Conjuntos</a>
 <a href="linha-do-tempo.html">Linha do tempo</a>
