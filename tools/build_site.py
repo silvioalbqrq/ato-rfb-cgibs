@@ -16,6 +16,7 @@ def inline(s):
     s = re.sub(r'(?<!\*)\*([^*\n]+)\*(?!\*)', r'<em>\1</em>', s)
     s = re.sub(r'\[([^\]]+)\]\((https?://[^)\s]+)\)', r'<a href="\2">\1</a>', s)
     s = re.sub(r'\[([^\]]+)\]\(([^)\s]+\.md)\)', lambda m: f'<a href="{m.group(2)[:-3]}.html">{m.group(1)}</a>', s)
+    s = re.sub(r'\[([^\]]+)\]\(([^)\s]+\.html(?:#[^)\s]*)?)\)', r'<a href="\2">\1</a>', s)
     s = re.sub(r'(?<!href=")(?<!>)(https?://[^\s<\)]+)', r'<a href="\1">\1</a>', s)
     return s
 
@@ -59,11 +60,13 @@ def md2html(md):
             if in_ol: out.append('</ol>'); in_ol = False
             if not in_ul: out.append('<ul>'); in_ul = True
             out.append(f'<li>{inline(m.group(1))}</li>'); i += 1; continue
-        m = re.match(r'^\s*\d+[.)]\s+(.*)', ln)
+        m = re.match(r'^\s*(\d+)[.)]\s+(.*)', ln)
         if m:
             if in_ul: out.append('</ul>'); in_ul = False
-            if not in_ol: out.append('<ol>'); in_ol = True
-            out.append(f'<li>{inline(m.group(1))}</li>'); i += 1; continue
+            if not in_ol:
+                start = int(m.group(1))
+                out.append(f'<ol start="{start}">' if start != 1 else '<ol>'); in_ol = True
+            out.append(f'<li>{inline(m.group(2))}</li>'); i += 1; continue
         if not ln.strip():
             close_lists(); i += 1; continue
         close_lists(); buf = [ln.strip()]; i += 1
