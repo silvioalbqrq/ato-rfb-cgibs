@@ -1,13 +1,14 @@
 # Fontes consultadas
 
-Consulta realizada em **23/12/2026**. Voltar ao [início](index.html).
+Consulta realizada em **24/12/2026**. Voltar ao [início](index.html).
 
 ## Listas oficiais — ponto de partida de todas as páginas
 
 1. **CGIBS — Atos Conjuntos.** Lista oficial com número, data, ementa e data de
    publicação/disponibilização de cada Ato Conjunto RFB/CGIBS, do nº 1
-   (22/12/2025) ao nº 23 (18/12/2026, publicado no CGIBS em 22/12/2026) na
-   consulta de 23/12/2026.
+   (22/12/2025) ao nº 27 (22/12/2026, publicado no CGIBS em 23/12/2026) na
+   consulta de 24/12/2026. Para o nº 26, a lista traz a ementa, mas sem PDF
+   linkado do texto integral nessa consulta.
    https://cgibs.gov.br/atos-conjuntos
 2. **CGIBS — Atos Técnicos Conjuntos.** Lista oficial dos Atos Técnicos
    Conjuntos nº 1 (31/07/2026) a nº 17 (17/12/2026, publicado no CGIBS em
@@ -30,10 +31,10 @@ Consulta realizada em **23/12/2026**. Voltar ao [início](index.html).
   análise prévia conferida contra ele; quando uma data de DOU veio de fonte
   secundária, a página mantém a ressalva.
 - **Sem inventar:** o que o ato diz, o que ele não regula e o que segue em
-  aberto estão separados em cada página. Lacunas conhecidas em 23/12/2026:
-  Atos Conjuntos nº 24 a 26 não localizados na lista oficial; texto e ementa
-  do nº 27 ainda não publicados na lista; ementas de alguns Atos Técnicos
-  Conjuntos ausentes da lista do CGIBS.
+  aberto estão separados em cada página. Lacuna conhecida em 24/12/2026:
+  texto integral do Ato Conjunto nº 26 ainda não localizado (só a ementa
+  oficial na lista); ementas de alguns Atos Técnicos Conjuntos ausentes da
+  lista do CGIBS.
 - Em caso de divergência entre este site e o texto oficial, vale o texto
   oficial publicado no Diário Oficial da União e no site do CGIBS.
 

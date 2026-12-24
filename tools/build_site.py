@@ -110,7 +110,7 @@ def footer(prefix):
 <a href="{prefix}fontes.html">Fontes</a>
 <a href="https://silvioalbqrq.github.io/manual-emissao-dfe/">Manual de Emissão de DFe</a>
 </nav>
-<div class="fine">Análise didática para estudo — conteúdo informativo, não substitui o texto oficial publicado no DOU e no site do CGIBS.</div>
+<div class="fine">Análise didática para estudo — conteúdo informativo, não substitui o texto oficial publicado no DOU e no site do CGIBS. Atualizado em 24/12/2026.</div>
 </div></footer>'''
 
 def page(title, body, prefix='', active='inicio', desc=None, path=''):
@@ -224,7 +224,7 @@ def main():
     n_conj = len([c for c in conjuntos if 'nao-confirmados' not in c['stem']])
     body = f'''
 <div class="hero"><div>
-<p class="eyebrow">Publicado para estudo · Atualizado em 23/12/2026</p>
+<p class="eyebrow">Publicado para estudo · Atualizado em 24/12/2026</p>
 <h1>Atos Conjuntos RFB/CGIBS, desde o nº 1</h1>
 <p class="lead">Análise didática e detalhada de cada Ato Conjunto e de cada Ato Técnico
 Conjunto da Receita Federal e do Comitê Gestor do IBS — o que a norma determina,

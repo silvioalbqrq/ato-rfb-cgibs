@@ -1,5 +1,17 @@
 # Histórico de alterações
 
+## 24/12/2026 — Atos Conjuntos nº 24 a 27
+
+- Incluídas as análises dos Atos Conjuntos RFB/CGIBS nº 24, 25, 26 e 27, de
+  22/12/2026, publicados no CGIBS em 23/12/2026 (consulta em 24/12/2026),
+  substituindo a página de lacuna dos nº 24 a 26 e completando a do nº 27,
+  que até então era conhecida só pela citação no Comunicado Conjunto.
+- Nº 27: cronograma de documentos — Simples puro e alíneas "e" a "g" em
+  01/03/2027. Nº 26: análise só com a ementa oficial; texto integral ainda
+  não localizado, lacuna registrada na página.
+- Linha do tempo, fontes e página inicial atualizadas com a data da consulta
+  (24/12/2026); rodapé passa a mostrar a data da última atualização.
+
 ## 23/12/2026 — Publicação e melhorias web
 
 - Publicado em <https://silvioalbqrq.github.io/ato-rfb-cgibs/> (GitHub Pages).

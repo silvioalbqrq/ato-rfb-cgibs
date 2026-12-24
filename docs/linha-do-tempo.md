@@ -1,7 +1,7 @@
 # Linha do tempo — as duas séries
 
 Datas dos atos conforme as listas oficiais do CGIBS consultadas em
-23/12/2026. A data do ato não é necessariamente a data de publicação no DOU
+24/12/2026. A data do ato não é necessariamente a data de publicação no DOU
 nem a de disponibilização no site do CGIBS — cada página traz a ficha
 completa. Voltar ao [início](index.html).
 
@@ -32,8 +32,10 @@ completa. Voltar ao [início](index.html).
 | nº 21 | 18/12/2026 | Recálculo no imobiliário com redutor estimado |
 | nº 22 | 18/12/2026 | Alíquota zero em automóvel: laudo PcD/TEA |
 | nº 23 | 18/12/2026 | Base de cálculo nos seguros |
-| nº 24 a 26 | — | Não localizados na lista oficial em 23/12/2026 |
-| nº 27 | 22/12/2026 | Citado no Comunicado Conjunto: altera o cronograma do Ato nº 4 |
+| nº 24 | 22/12/2026 | Habilitação para suspensão de CBS/IBS na exportação indireta |
+| nº 25 | 22/12/2026 | Valor de mercado de imóvel: percentuais sobre o valor de referência |
+| nº 26 | 22/12/2026 | Suspensão de CBS/IBS em hidrocarbonetos para centrais petroquímicas (ementa oficial; texto integral a localizar) |
+| nº 27 | 22/12/2026 | Cronograma de documentos: Simples puro e alíneas "e" a "g" em 01/03/2027 |
 
 ## Atos Técnicos Conjuntos RFB/CGIBS
 

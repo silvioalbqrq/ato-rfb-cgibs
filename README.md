@@ -4,11 +4,10 @@ Site de estudo, no mesmo visual do
 [Manual de Emissão de DFe](https://silvioalbqrq.github.io/manual-emissao-dfe/),
 com análise didática e detalhada, para leitura posterior, de:
 
-- **Atos Conjuntos RFB/CGIBS**, desde o nº 1, de 22/12/2025, até o nº 23, de
-  18/12/2026, conforme a lista oficial do CGIBS consultada em 23/12/2026 —
-  mais a página do nº 27, de 22/12/2026, citado no Comunicado Conjunto de
-  23/12/2026, e a página de lacuna dos nº 24 a 26, não localizados na lista
-  oficial nessa data.
+- **Atos Conjuntos RFB/CGIBS**, desde o nº 1, de 22/12/2025, até o nº 27, de
+  22/12/2026, conforme a lista oficial do CGIBS consultada em 24/12/2026.
+  Os nº 24 a 27 foram publicados no CGIBS em 23/12/2026; do nº 26, a lista
+  traz a ementa oficial, mas o texto integral ainda não foi localizado.
 - **Atos Técnicos Conjuntos RFB/CGIBS** (e variantes com SUFIS, SUANA e
   SUARA/DIRETORIA-EXECUTIVA), desde o nº 1, de 31/07/2026, até o nº 17, de
   17/12/2026.
@@ -63,9 +62,9 @@ dos atos normativos.
 
 ## Ressalvas
 
-- Conteúdo informativo, atualizado em 23/12/2026. Não substitui o texto
+- Conteúdo informativo, atualizado em 24/12/2026. Não substitui o texto
   oficial do DOU/CGIBS, a análise do contador nem a orientação da
   administração tributária.
-- Lacunas registradas nas páginas: Atos Conjuntos nº 24 a 26 não localizados;
-  texto/ementa do nº 27 ainda não na lista oficial; divergências de data de
+- Lacuna registrada na página do nº 26: texto integral ainda não localizado
+  em 24/12/2026 (análise só com a ementa oficial). Divergências de data de
   publicação de alguns atos, marcadas onde ocorrem.
