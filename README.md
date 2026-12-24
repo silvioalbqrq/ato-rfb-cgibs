@@ -11,6 +11,9 @@ com análise didática e detalhada, para leitura posterior, de:
 - **Atos Técnicos Conjuntos RFB/CGIBS** (e variantes com SUFIS, SUANA e
   SUARA/DIRETORIA-EXECUTIVA), desde o nº 1, de 31/07/2026, até o nº 17, de
   17/12/2026.
+- **Comunicado Conjunto RFB/CGIBS sobre o adiamento**, de 23/12/2026, como
+  página própria incluída em 24/12/2026 — documento de orientação, não é ato
+  conjunto nem ato técnico conjunto e não entra na contagem das séries.
 
 Cada página traz ficha do ato, explicação em linguagem simples, detalhamento,
 quem é afetado, vigência e prazos, o que a norma **não** muda, relação com
@@ -36,8 +39,10 @@ python3 tools/build_site.py
 ## Estrutura
 
 - `index.html` — página inicial, com busca e cards das duas séries.
-- `atos-conjuntos/` e `atos-tecnicos/` — páginas geradas de cada ato.
-- `docs/atos-conjuntos/` e `docs/atos-tecnicos/` — textos-fonte em Markdown.
+- `atos-conjuntos/` e `atos-tecnicos/` — páginas geradas de cada ato;
+  `comunicados/` — página do Comunicado Conjunto do adiamento.
+- `docs/atos-conjuntos/`, `docs/atos-tecnicos/` e `docs/comunicados/` —
+  textos-fonte em Markdown.
 - `linha-do-tempo.html`, `glossario.html`, `fontes.html` — páginas de apoio.
 - `assets/css/style.css` — visual (creme `#F6F1E5`, verde-escuro `#123D2C`,
   vermelho-tijolo `#9B2D23`, Fraunces + Inter), o mesmo do Manual de Emissão

@@ -105,6 +105,7 @@ def footer(prefix):
 <nav aria-label="Rodapé">
 <a href="{prefix}index.html#atos-conjuntos">Atos Conjuntos</a>
 <a href="{prefix}index.html#atos-tecnicos">Atos Técnicos Conjuntos</a>
+<a href="{prefix}index.html#comunicados">Comunicado do adiamento</a>
 <a href="{prefix}linha-do-tempo.html">Linha do tempo</a>
 <a href="{prefix}glossario.html">Glossário</a>
 <a href="{prefix}fontes.html">Fontes</a>
@@ -157,7 +158,7 @@ def meta(md, path):
         if m: ementa = re.sub(r'\*\*', '', m.group(1)).strip()
     if len(ementa) > 200: ementa = ementa[:197].rsplit(' ', 1)[0] + '…'
     data = ''
-    m = re.search(r'\|\s*Número\s*\|\s*([^|]+)\|', md)
+    m = re.search(r'\|\s*(?:Número|Documento)\s*\|\s*([^|]+)\|', md)
     if m: data = re.sub(r'\*\*', '', m.group(1)).strip()
     return dict(title=title, short=short, num=int(num.group(1)) if num else 999,
                 ementa=ementa, data=data, stem=path.stem)
@@ -177,7 +178,7 @@ def official_link(it):
     url = direto or (urls[0] if urls else '')
     if not url:
         url = 'https://cgibs.gov.br/atos-conjuntos' if it['sub'] == 'atos-conjuntos' else 'https://www.cgibs.gov.br/atos-tecnicos-conjuntos'
-    rotulo = 'Texto oficial do ato' if direto else 'Página oficial sobre o ato'
+    rotulo = ('Documento oficial' if it['sub'] == 'comunicados' else 'Texto oficial do ato') if direto else 'Página oficial sobre o documento'
     return f'<p class="ato-link"><strong>{rotulo}:</strong> <a href="{html.escape(url, quote=True)}" target="_blank" rel="noopener noreferrer">{html.escape(url)}</a></p>'
 
 def build_pages(items, active, label):
@@ -201,7 +202,7 @@ def cards(items, featured_first=False):
     for i, it in enumerate(items):
         lacuna = 'nao-confirmados' in it['stem']
         cls = 'card featured' if (featured_first and i == 0) else ('card lacuna' if lacuna else 'card')
-        num = '24–26' if lacuna else f'{it["num"]:02d}'
+        num = '24–26' if lacuna else ('23/12' if it['sub'] == 'comunicados' else f'{it["num"]:02d}')
         out.append(f'''<a class="{cls}" href="{it['sub']}/{it['stem']}.html" data-search="{html.escape((it['title']+' '+it['ementa']).lower())}">
 <div class="num">{num}</div><h3>{html.escape(it['short'])}</h3>
 <p>{html.escape(it['ementa'])}</p>
@@ -212,8 +213,10 @@ def cards(items, featured_first=False):
 def main():
     conjuntos = collect('atos-conjuntos')
     tecnicos = collect('atos-tecnicos')
+    comunicados = collect('comunicados')
     build_pages(conjuntos, 'conjuntos', 'Atos Conjuntos RFB/CGIBS')
     build_pages(tecnicos, 'tecnicos', 'Atos Técnicos Conjuntos RFB/CGIBS')
+    build_pages(comunicados, 'inicio', 'Comunicados — documento relacionado')
     for extra in ['fontes', 'glossario', 'linha-do-tempo']:
         p = ROOT / 'docs' / f'{extra}.md'
         if p.exists():
@@ -246,13 +249,24 @@ citados nos atos devem ser relidos com esse marco.</p>
 <div><b>01</b><span>Desde o primeiro ato</span></div>
 </div></aside></div>
 
+<section id="comunicados">
+<p class="sec-eyebrow">Documento relacionado · incluído em 24/12/2026</p>
+<h2 class="sec">Comunicado Conjunto do adiamento</h2>
+<p class="sec-sub">Não é Ato Conjunto nem Ato Técnico Conjunto e não entra na
+contagem das duas séries: é o comunicado de orientação da RFB e do CGIBS, de
+23/12/2026, que fixa a cobrança de CBS, IBS e Imposto Seletivo a partir de
+<strong>01/03/2027</strong>, o destaque apenas em teste até 28/02/2027 e a
+exceção expressa do Simples puro nesse período.</p>
+<div class="search"><label for="busca" class="visually-hidden">Buscar nos atos e no comunicado</label><input id="busca" type="search" aria-describedby="busca-resultado" placeholder="Buscar por número, tema ou palavra da ementa… (ex.: adiamento, split, DeRE, Simples, importação)"></div><p id="busca-resultado" class="search-count" role="status" aria-live="polite"></p>
+<div class="grid" id="grid-comunicados">{cards(comunicados)}</div>
+</section>
+
 <section id="atos-conjuntos">
 <p class="sec-eyebrow">Série normativa</p>
 <h2 class="sec">Atos Conjuntos RFB/CGIBS</h2>
 <p class="sec-sub">Regras de fundo e de procedimento assinadas pela Receita Federal e
 pelo CGIBS: documentos fiscais, conformidade, cadastro, importação, regimes
 específicos e recolhimento na transição.</p>
-<div class="search"><label for="busca" class="visually-hidden">Buscar nos atos</label><input id="busca" type="search" aria-describedby="busca-resultado" placeholder="Buscar por número, tema ou palavra da ementa… (ex.: split, DeRE, Simples, importação)"></div><p id="busca-resultado" class="search-count" role="status" aria-live="polite"></p>
 <div class="grid" id="grid-conjuntos">{cards(conjuntos, featured_first=True)}</div>
 </section>
 
@@ -281,11 +295,11 @@ const norm=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
 q.addEventListener('input',()=>{{const t=norm(q.value.trim());let n=0;
 document.querySelectorAll('[data-search]').forEach(c=>{{
 const ok=!t||norm(c.dataset.search).includes(t);c.style.display=ok?'':'none';if(ok)n++;}});
-out.textContent=t?`${{n}} ${{n===1?'ato encontrado':'atos encontrados'}}`:'';}});
+out.textContent=t?`${{n}} ${{n===1?'resultado encontrado':'resultados encontrados'}}`:'';}});
 </script>'''
     (ROOT / 'index.html').write_text(
         page('Atos Conjuntos RFB/CGIBS — IBS e CBS', body, active='inicio'), encoding='utf-8')
-    print(f'OK: {len(conjuntos)} atos conjuntos, {len(tecnicos)} atos técnicos -> index.html')
+    print(f'OK: {len(conjuntos)} atos conjuntos, {len(tecnicos)} atos técnicos, {len(comunicados)} comunicado(s) -> index.html')
 
 if __name__ == '__main__':
     main()

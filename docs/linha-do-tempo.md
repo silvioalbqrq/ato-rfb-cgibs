@@ -61,7 +61,9 @@ completa. Voltar ao [início](index.html).
 
 ## Marco que relê os prazos de 2027
 
-- **23/12/2026 — Comunicado Conjunto RFB/CGIBS:** cobrança de CBS, IBS e
+- **23/12/2026 — [Comunicado Conjunto RFB/CGIBS](comunicados/comunicado-conjunto-adiamento-23-12-2026.html)**
+  (documento de orientação, não é ato conjunto nem ato técnico conjunto;
+  análise incluída no site em 24/12/2026): cobrança de CBS, IBS e
   Imposto Seletivo só a partir de **01/03/2027**; até 28/02/2027 seguem
   PIS/Cofins, IPI e IOF-Seguros, com destaque de CBS/IBS apenas em teste
   (alíquotas reais de CBS 10,4% e IBS 0,1% desde 01/01/2027) e exceção

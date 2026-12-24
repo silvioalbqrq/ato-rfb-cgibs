@@ -53,13 +53,28 @@ citados nos atos devem ser relidos com esse marco.</p>
 <div><b>01</b><span>Desde o primeiro ato</span></div>
 </div></aside></div>
 
+<section id="comunicados">
+<p class="sec-eyebrow">Documento relacionado · incluído em 24/12/2026</p>
+<h2 class="sec">Comunicado Conjunto do adiamento</h2>
+<p class="sec-sub">Não é Ato Conjunto nem Ato Técnico Conjunto e não entra na
+contagem das duas séries: é o comunicado de orientação da RFB e do CGIBS, de
+23/12/2026, que fixa a cobrança de CBS, IBS e Imposto Seletivo a partir de
+<strong>01/03/2027</strong>, o destaque apenas em teste até 28/02/2027 e a
+exceção expressa do Simples puro nesse período.</p>
+<div class="search"><label for="busca" class="visually-hidden">Buscar nos atos e no comunicado</label><input id="busca" type="search" aria-describedby="busca-resultado" placeholder="Buscar por número, tema ou palavra da ementa… (ex.: adiamento, split, DeRE, Simples, importação)"></div><p id="busca-resultado" class="search-count" role="status" aria-live="polite"></p>
+<div class="grid" id="grid-comunicados"><a class="card" href="comunicados/comunicado-conjunto-adiamento-23-12-2026.html" data-search="comunicado conjunto rfb/cgibs — adiamento: cobrança de cbs/ibs só a partir de 01/03/2027 cobrança de cbs, ibs e imposto seletivo só a partir de 01/03/2027, de forma definitiva e improrrogável; até 28/02/2027 seguem os tributos e as escriturações atuais, com destaque de cbs/ibs apenas…">
+<div class="num">23/12</div><h3>Adiamento: cobrança de CBS/IBS só a partir de 01/03/2027</h3>
+<p>Cobrança de CBS, IBS e Imposto Seletivo só a partir de 01/03/2027, de forma definitiva e improrrogável; até 28/02/2027 seguem os tributos e as escriturações atuais, com destaque de CBS/IBS apenas…</p>
+<div class="meta">Comunicado Conjunto RFB/CGIBS sobre o adiamento, de 23/12/2026</div>
+<div class="open">Abrir análise →</div></a></div>
+</section>
+
 <section id="atos-conjuntos">
 <p class="sec-eyebrow">Série normativa</p>
 <h2 class="sec">Atos Conjuntos RFB/CGIBS</h2>
 <p class="sec-sub">Regras de fundo e de procedimento assinadas pela Receita Federal e
 pelo CGIBS: documentos fiscais, conformidade, cadastro, importação, regimes
 específicos e recolhimento na transição.</p>
-<div class="search"><label for="busca" class="visually-hidden">Buscar nos atos</label><input id="busca" type="search" aria-describedby="busca-resultado" placeholder="Buscar por número, tema ou palavra da ementa… (ex.: split, DeRE, Simples, importação)"></div><p id="busca-resultado" class="search-count" role="status" aria-live="polite"></p>
 <div class="grid" id="grid-conjuntos"><a class="card featured" href="atos-conjuntos/ato-conjunto-01.html" data-search="ato conjunto rfb/cgibs nº 1, de 22 de dezembro de 2025 — obrigações acessórias e documentos de 2026 este é o ato que abriu a série e organizou o ano de 2026 como ano de testes do ibs e da cbs no que diz respeito a documentos fiscais. ele faz três coisas:">
 <div class="num">01</div><h3>Obrigações acessórias e documentos de 2026</h3>
 <p>Este é o ato que abriu a série e organizou o ano de 2026 como ano de testes do IBS e da CBS no que diz respeito a documentos fiscais. Ele faz três coisas:</p>
@@ -118,7 +133,7 @@ específicos e recolhimento na transição.</p>
 <a class="card" href="atos-conjuntos/ato-conjunto-12.html" data-search="ato conjunto rfb/cgibs nº 12/2026 — emissão dos documentos fiscais eletrônicos (18 documentos) dispõe sobre a emissão dos documentos fiscais eletrônicos recepcionados e instituídos pelos arts. 113, caput, i a xv, e 114, caput, i a iii, do decreto nº 12.955/2026 e da resolução cgibs nº 6/2026">
 <div class="num">12</div><h3>Emissão dos documentos fiscais eletrônicos (18 documentos)</h3>
 <p>Dispõe sobre a emissão dos documentos fiscais eletrônicos recepcionados e instituídos pelos arts. 113, caput, I a XV, e 114, caput, I a III, do Decreto nº 12.955/2026 e da Resolução CGIBS nº 6/2026</p>
-<div class="meta"></div>
+<div class="meta">Substituto?</div>
 <div class="open">Abrir análise →</div></a>
 <a class="card" href="atos-conjuntos/ato-conjunto-13.html" data-search="ato conjunto rfb/cgibs nº 13/2026 — atualização de valores pelo ipca dispõe sobre a aplicação do índice nacional de preços ao consumidor amplo na atualização monetária dos valores previstos nos regulamentos da contribuição social sobre bens e serviços e do imposto…">
 <div class="num">13</div><h3>Atualização de valores pelo IPCA</h3>
@@ -306,7 +321,7 @@ const norm=s=>s.normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase();
 q.addEventListener('input',()=>{const t=norm(q.value.trim());let n=0;
 document.querySelectorAll('[data-search]').forEach(c=>{
 const ok=!t||norm(c.dataset.search).includes(t);c.style.display=ok?'':'none';if(ok)n++;});
-out.textContent=t?`${n} ${n===1?'ato encontrado':'atos encontrados'}`:'';});
+out.textContent=t?`${n} ${n===1?'resultado encontrado':'resultados encontrados'}`:'';});
 </script></main>
 <footer><div class="wrap">
 <div class="fname">Atos Conjuntos RFB/CGIBS</div>
@@ -314,6 +329,7 @@ out.textContent=t?`${n} ${n===1?'ato encontrado':'atos encontrados'}`:'';});
 <nav aria-label="Rodapé">
 <a href="index.html#atos-conjuntos">Atos Conjuntos</a>
 <a href="index.html#atos-tecnicos">Atos Técnicos Conjuntos</a>
+<a href="index.html#comunicados">Comunicado do adiamento</a>
 <a href="linha-do-tempo.html">Linha do tempo</a>
 <a href="glossario.html">Glossário</a>
 <a href="fontes.html">Fontes</a>

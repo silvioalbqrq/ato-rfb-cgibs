@@ -1,5 +1,24 @@
 # Histórico de alterações
 
+## 24/12/2026 — Comunicado Conjunto do adiamento
+
+- Incluída, em 24/12/2026, a análise do Comunicado Conjunto RFB/CGIBS sobre o
+  adiamento, de 23/12/2026, como página própria
+  (`comunicados/comunicado-conjunto-adiamento-23-12-2026.html`), no mesmo
+  padrão das páginas dos atos. O comunicado não é ato conjunto nem ato técnico
+  conjunto: ganhou seção própria na página inicial ("Documento relacionado"),
+  fora dos contadores das duas séries, e o gerador foi adaptado o mínimo
+  necessário para a nova pasta `docs/comunicados/`.
+- Conteúdo: cobrança de CBS/IBS/Imposto Seletivo a partir de 01/03/2027,
+  tributos e escriturações atuais até 28/02/2027, destaque em teste às
+  alíquotas reais (CBS 10,4% e IBS 0,1%) e exceção expressa do Simples puro;
+  DAS de janeiro/fevereiro de 2027, `regApIBSCBSSN`, `cAtvSN` e Release 4 da
+  NT 009 seguem em aberto. Referências ao Ato Conjunto nº 27/2026 atualizadas:
+  texto já publicado e analisado no site.
+- Linha do tempo e fontes atualizadas com link para a página nova e consulta
+  de 24/12/2026; "Atualizado em 24/12/2026" visível na página inicial e no
+  rodapé.
+
 ## 24/12/2026 — Atos Conjuntos nº 24 a 27
 
 - Incluídas as análises dos Atos Conjuntos RFB/CGIBS nº 24, 25, 26 e 27, de

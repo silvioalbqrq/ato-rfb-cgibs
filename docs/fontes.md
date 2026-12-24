@@ -20,7 +20,11 @@ Consulta realizada em **24/12/2026**. Voltar ao [início](index.html).
    https://www.gov.br/receitafederal/pt-br/acesso-a-informacao/acoes-e-programas/reforma-tributaria-do-consumo/legislacao/atos-tecnicos-conjuntos
 4. **Comunicado Conjunto RFB/CGIBS sobre o adiamento**, de 23/12/2026 —
    cobrança de CBS, IBS e Imposto Seletivo só a partir de 01/03/2027, destaque
-   em teste até 28/02/2027 e citação do Ato Conjunto nº 27, de 22/12/2026.
+   em teste até 28/02/2027 e exceção expressa do Simples puro. Não é ato
+   conjunto nem ato técnico conjunto; a análise própria, incluída no site em
+   24/12/2026, está em [Comunicado Conjunto do adiamento](comunicados/comunicado-conjunto-adiamento-23-12-2026.html).
+   O Ato Conjunto nº 27, de 22/12/2026, citado nele, já está publicado e
+   analisado neste site.
    https://www.cgibs.gov.br/comite-gestor-do-ibs-e-receita-federal-emitem-comunicado-conjunto-sobre-adiamento-da-reforma-tributaria
 
 ## Como cada página foi construída
