@@ -106,7 +106,7 @@ def footer(prefix):
 <nav aria-label="Rodapé">
 <a href="{prefix}index.html#atos-conjuntos">Atos Conjuntos</a>
 <a href="{prefix}index.html#atos-tecnicos">Atos Técnicos Conjuntos</a>
-<a href="{prefix}index.html#portarias-conjuntas">Portarias Conjuntas MF/CGIBS</a>
+<a href="{prefix}index.html#portarias-conjuntas">Portarias Conjuntas</a>
 <a href="{prefix}index.html#comunicados">Comunicado do adiamento</a>
 <a href="{prefix}linha-do-tempo.html">Linha do tempo</a>
 <a href="{prefix}glossario.html">Glossário</a>
@@ -118,7 +118,7 @@ def footer(prefix):
 
 def page(title, body, prefix='', active='inicio', desc=None, path=''):
     if not desc:
-        desc = 'Análise didática e detalhada dos Atos Conjuntos e Atos Técnicos Conjuntos RFB/CGIBS e das Portarias Conjuntas MF/CGIBS, para estudo e leitura posterior.'
+        desc = 'Análise didática e detalhada dos Atos Conjuntos e Atos Técnicos Conjuntos RFB/CGIBS e das Portarias Conjuntas da Reforma Tributária, para estudo e leitura posterior.'
     desc = desc[:160].rsplit(' ', 1)[0] if len(desc) > 160 else desc
     url = SITE + path
     t, d = html.escape(title), html.escape(desc)
@@ -220,7 +220,7 @@ def main():
     build_pages(conjuntos, 'conjuntos', 'Atos Conjuntos RFB/CGIBS')
     build_pages(tecnicos, 'tecnicos', 'Atos Técnicos Conjuntos RFB/CGIBS')
     build_pages(comunicados, 'inicio', 'Comunicados — documento relacionado')
-    build_pages(portarias, 'portarias', 'Portarias Conjuntas MF/CGIBS')
+    build_pages(portarias, 'portarias', 'Portarias Conjuntas')
     for extra in ['fontes', 'glossario', 'linha-do-tempo']:
         p = ROOT / 'docs' / f'{extra}.md'
         if p.exists():
@@ -232,10 +232,10 @@ def main():
     body = f'''
 <div class="hero"><div>
 <p class="eyebrow">Publicado para estudo · Atualizado em 25/12/2026</p>
-<h1>Atos Conjuntos RFB/CGIBS, desde o nº 1 — e as Portarias Conjuntas MF/CGIBS</h1>
+<h1>Atos Conjuntos RFB/CGIBS, desde o nº 1 — e as Portarias Conjuntas</h1>
 <p class="lead">Análise didática e detalhada de cada Ato Conjunto e de cada Ato Técnico
 Conjunto da Receita Federal e do Comitê Gestor do IBS e de cada Portaria Conjunta
-do Ministério da Fazenda com o CGIBS — o que a norma determina,
+ligada à Reforma Tributária e à administração tributária — o que a norma determina,
 quem é afetado, vigência, o que ela <strong>não</strong> muda e o efeito para o
 Simples Nacional. Sem inventar: confirmado, interpretação e lacuna vêm separados.</p>
 <div class="seals"><span class="seal">✓ Fonte oficial CGIBS/RFB/DOU</span>
@@ -243,9 +243,10 @@ Simples Nacional. Sem inventar: confirmado, interpretação e lacuna vêm separa
 <span class="seal">◷ Cobrança CBS/IBS: 01/03/2027</span></div>
 </div>
 <aside class="panel"><h3>Regra de leitura</h3>
-<p>Ato Conjunto, Ato Técnico Conjunto e Portaria Conjunta MF/CGIBS são
-<strong>séries diferentes</strong> com numeração própria: o nº 17 de uma não é
-o nº 17 da outra. E, pelo Comunicado Conjunto
+<p>Ato Conjunto, Ato Técnico Conjunto e Portaria Conjunta são
+<strong>séries diferentes</strong>, e a numeração das portarias conjuntas é
+compartilhada por composições variadas de signatários (MF/CGIBS, STN/SOF,
+RFB/PGFN/MF, STN/RFB/MF): o nº 17 de uma não é o nº 17 da outra. E, pelo Comunicado Conjunto
 de 23/12/2026, a cobrança de CBS, IBS e Imposto Seletivo começa em
 <strong style="color:var(--link)">1º de março de 2027</strong> — prazos de 2027
 citados nos atos devem ser relidos com esse marco.</p>
@@ -287,14 +288,17 @@ obrigação nova: dão respaldo oficial à especificação que o ERP deve seguir
 </section>
 
 <section id="portarias-conjuntas">
-<p class="sec-eyebrow">Série do Ministério da Fazenda com o CGIBS · incluída em 25/12/2026</p>
-<h2 class="sec">Portarias Conjuntas MF/CGIBS</h2>
-<p class="sec-sub">Atos assinados pelo Ministro da Fazenda e pelo Presidente do CGIBS,
-da lista oficial de Portarias Conjuntas do CGIBS: disposições comuns dos
-regulamentos, metodologia das alíquotas de combustíveis e percentuais de
-2027 do crédito presumido no frete de autônomo/MEI e nas aquisições de
-produtor rural. Numeração própria — a Portaria Conjunta nº 17 não é o Ato
-Conjunto nº 17 nem o Ato Técnico Conjunto nº 17.</p>
+<p class="sec-eyebrow">Portarias conjuntas da Reforma Tributária e da administração tributária · incluídas em 25/12/2026</p>
+<h2 class="sec">Portarias Conjuntas</h2>
+<p class="sec-sub">Duas composições, sem confundir: as <strong>MF/CGIBS</strong>
+(Ministro da Fazenda + CGIBS), da lista oficial do CGIBS — disposições comuns
+dos regulamentos, metodologia das alíquotas de combustíveis e percentuais de
+2027 do crédito presumido — e as de <strong>outras composições</strong> ligadas
+à Reforma Tributária e à administração tributária, incluídas em 25/12/2026:
+STN/SOF nº 2 (código orçamentário do imposto pós-EC 132/2023), RFB/PGFN/MF
+nº 6 (devedor contumaz) e STN/RFB/MF nº 18 (pré-autorização de pagamentos no
+Siafi). A numeração é compartilhada entre composições: a Portaria Conjunta
+nº 17 não é o Ato Conjunto nº 17 nem o Ato Técnico Conjunto nº 17.</p>
 <div class="grid" id="grid-portarias">{cards(portarias)}</div>
 </section>
 

@@ -1,4 +1,4 @@
-# Linha do tempo — as duas séries
+# Linha do tempo — as séries do site
 
 Datas dos atos conforme as listas oficiais do CGIBS consultadas em
 25/12/2026. A data do ato não é necessariamente a data de publicação no DOU
@@ -59,17 +59,22 @@ completa. Voltar ao [início](index.html).
 | nº 16 | 15/12/2026 | NT 2025.002-RTC v1.61 da NF-e/NFC-e |
 | nº 17 | 17/12/2026 | Plataforma Pública do Split Payment |
 
-## Portarias Conjuntas MF/CGIBS
+## Portarias Conjuntas
 
-Série do Ministério da Fazenda com o CGIBS, de numeração própria, incluída
-neste site em 25/12/2026 a partir da lista oficial do CGIBS.
+Numeração compartilhada por composições variadas de signatários, incluídas
+neste site em 25/12/2026: as MF/CGIBS, da lista oficial do CGIBS, e as de
+outras composições ligadas à Reforma Tributária e à administração
+tributária (STN/SOF, RFB/PGFN/MF e STN/RFB/MF).
 
 | Portaria | Data | Tema em uma linha |
 |---|---|---|
-| nº 7 | 30/04/2026 | Disposições comuns à CBS e ao IBS nos regulamentos (Livro I) |
-| nº 14 | 02/10/2026 | Metodologia das alíquotas de IBS/CBS sobre combustíveis |
-| nº 16 | 16/12/2026 | Crédito presumido de 2027 no frete de autônomo e MEI (CBS 4,48%; IBS 0,054%) |
-| nº 17 | 17/12/2026 | Crédito presumido de 2027 nas aquisições de produtor rural (percentuais por grupo) |
+| STN/SOF nº 2 | 13/03/2026 | Códigos de natureza da receita, incluindo o do imposto pós-EC 132/2023 |
+| RFB/PGFN/MF nº 6 | 26/03/2026 | Qualificação e tratamento do devedor contumaz (LC nº 225/2026) |
+| MF/CGIBS nº 7 | 30/04/2026 | Disposições comuns à CBS e ao IBS nos regulamentos (Livro I) |
+| MF/CGIBS nº 14 | 02/10/2026 | Metodologia das alíquotas de IBS/CBS sobre combustíveis |
+| MF/CGIBS nº 16 | 16/12/2026 | Crédito presumido de 2027 no frete de autônomo e MEI (CBS 4,48%; IBS 0,054%) |
+| MF/CGIBS nº 17 | 17/12/2026 | Crédito presumido de 2027 nas aquisições de produtor rural (percentuais por grupo) |
+| STN/RFB/MF nº 18 | 21/12/2026 | Pré-autorização de pagamentos no Siafi na reforma do consumo |
 
 ## Marco que relê os prazos de 2027
 

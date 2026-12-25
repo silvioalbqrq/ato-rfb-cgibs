@@ -1,5 +1,28 @@
 # Histórico de alterações
 
+## 25/12/2026 — Portarias conjuntas de outras composições (nº 2, 6 e 18)
+
+- Incluídas, em 25/12/2026, as análises de três portarias conjuntas de
+  composições diferentes da MF/CGIBS, ligadas à Reforma Tributária e à
+  administração tributária, a pedido de Silvio: STN/SOF nº 2/2026 (códigos
+  de natureza da receita, incluindo o do imposto instituído após a
+  EC nº 132/2023 — vínculo orçamentário, não regulamenta IBS/CBS);
+  RFB/PGFN/MF nº 6/2026 (qualificação e tratamento do devedor contumaz da
+  LC nº 225/2026, incluída por indicação expressa de Silvio); e
+  STN/RFB/MF nº 18/2026 (pré-autorização de pagamentos no Siafi no âmbito
+  da reforma tributária do consumo, vigência em 01/01/2027). A seção da
+  página inicial passou a se chamar "Portarias Conjuntas", com contador
+  próprio atualizado para 07 e distinção textual entre MF/CGIBS e outras
+  composições; linha do tempo, fontes, glossário, README e navegação
+  atualizados; "Atualizado em 25/12/2026" visível.
+- Critério registrado em fontes e README: entram as portarias conjuntas
+  ligadas à Reforma Tributária e à administração tributária, incluindo a
+  nº 6. Ficaram fora as de outros temas localizadas (nº 1 MEMP/MF, nº 3
+  SOF/STN, nº 12 MMA/MF e nº 15 STN/SOF); os nº 4, 5, 8 a 11 e 13 não
+  foram localizados como portaria conjunta do MF nas buscas em DOU, gov.br
+  e normas da Receita em 25/12/2026 — lacuna registrada, sem inventar.
+  Nenhuma das três menciona Simples Nacional ou DAS.
+
 ## 25/12/2026 — Portarias Conjuntas MF/CGIBS
 
 - Incluídas, em 25/12/2026, as análises das quatro Portarias Conjuntas

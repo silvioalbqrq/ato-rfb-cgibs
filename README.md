@@ -13,12 +13,19 @@ com análise didática e detalhada, para leitura posterior, de:
 - **Atos Técnicos Conjuntos RFB/CGIBS** (e variantes com SUFIS, SUANA e
   SUARA/DIRETORIA-EXECUTIVA), desde o nº 1, de 31/07/2026, até o nº 17, de
   17/12/2026.
-- **Portarias Conjuntas MF/CGIBS** (Ministério da Fazenda + CGIBS), da lista
-  oficial do CGIBS consultada em 25/12/2026: nº 7, de 30/04/2026; nº 14, de
-  02/10/2026; nº 16, de 16/12/2026; e nº 17, de 17/12/2026. Série de
-  numeração própria, sem confundir com as outras duas. As páginas irmãs do
-  CGIBS de Resoluções e de Portarias são atos só do CGIBS, não conjuntos, e
-  não entraram no site.
+- **Portarias Conjuntas** ligadas à Reforma Tributária e à administração
+  tributária, incluídas em 25/12/2026: as **MF/CGIBS** da lista oficial do
+  CGIBS (nº 7, de 30/04/2026; nº 14, de 02/10/2026; nº 16, de 16/12/2026; e
+  nº 17, de 17/12/2026) e as de outras composições — STN/SOF nº 2, de
+  13/03/2026 (código orçamentário do imposto pós-EC 132/2023), RFB/PGFN/MF
+  nº 6, de 26/03/2026 (devedor contumaz, incluída por indicação expressa de
+  Silvio) e STN/RFB/MF nº 18, de 21/12/2026 (pré-autorização de pagamentos
+  no Siafi). A numeração das portarias conjuntas é compartilhada por
+  composições variadas; ficaram fora as de outros temas localizadas
+  (nº 1, 3, 12 e 15) e os nº 4, 5, 8 a 11 e 13 seguem não localizados em
+  fonte oficial nas buscas de 25/12/2026. As páginas irmãs do CGIBS de
+  Resoluções e de Portarias são atos só do CGIBS, não conjuntos, e não
+  entraram no site.
 - **Comunicado Conjunto RFB/CGIBS sobre o adiamento**, de 23/12/2026, como
   página própria incluída em 24/12/2026 — documento de orientação, não é ato
   conjunto nem ato técnico conjunto e não entra na contagem das séries.
@@ -77,7 +84,7 @@ dos atos normativos.
 
 ## Ressalvas
 
-- Conteúdo informativo, atualizado em 24/12/2026. Não substitui o texto
+- Conteúdo informativo, atualizado em 25/12/2026. Não substitui o texto
   oficial do DOU/CGIBS, a análise do contador nem a orientação da
   administração tributária.
 - Lacuna registrada na página do nº 26: texto integral ainda não localizado

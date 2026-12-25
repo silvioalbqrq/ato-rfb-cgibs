@@ -23,9 +23,21 @@ Siglas usadas nas análises. Voltar ao [início](index.html).
 - **NT** — Nota Técnica de um documento fiscal (leiaute, campos, validações).
 - **Portaria Conjunta MF/CGIBS** — ato assinado pelo Ministro da Fazenda e
   pelo Presidente do CGIBS (disposições comuns dos regulamentos, metodologia
-  de alíquotas, percentuais anuais de crédito presumido). Série de numeração
-  própria, incluída neste site em 25/12/2026; mesmo número não significa
-  mesmo assunto que Ato Conjunto ou Ato Técnico Conjunto.
+  de alíquotas, percentuais anuais de crédito presumido). Incluída neste
+  site em 25/12/2026; mesmo número não significa mesmo assunto que Ato
+  Conjunto ou Ato Técnico Conjunto.
+- **Portaria Conjunta (outras composições)** — a numeração das portarias
+  conjuntas é compartilhada por signatários variados. Neste site, além das
+  MF/CGIBS, entram as ligadas à Reforma Tributária e à administração
+  tributária: STN/SOF nº 2/2026, RFB/PGFN/MF nº 6/2026 e STN/RFB/MF
+  nº 18/2026, incluídas em 25/12/2026.
+- **Devedor contumaz** — pessoa jurídica com inadimplência tributária
+  substancial, reiterada e injustificada, nos parâmetros da LC nº 225/2026
+  e da Portaria Conjunta RFB/PGFN/MF nº 6/2026 (piso federal de R$ 15
+  milhões e mais de 100% do patrimônio conhecido).
+- **Siafi** — Sistema Integrado de Administração Financeira do Governo
+  Federal, onde roda a pré-autorização de pagamentos da Portaria Conjunta
+  STN/RFB/MF nº 18/2026.
 - **Crédito presumido** — crédito de IBS/CBS concedido ao adquirente do
   regime regular quando o fornecedor não é contribuinte (ex.: transportador
   autônomo, MEI, produtor rural), calculado por percentual divulgado
