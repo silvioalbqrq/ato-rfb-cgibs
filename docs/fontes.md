@@ -57,6 +57,36 @@ Consulta realizada em **25/12/2026**. Voltar ao [início](index.html).
    25/12/2026 — lacuna registrada, sem inventar; não é prova de
    inexistência.
 
+7. **Normas da Receita Federal — consulta por data (novembro–dezembro/2026).**
+   Em 25/12/2026, a pedido de Silvio, foi feita a varredura por data de
+   publicação no sistema Normas da Receita Federal, cobrindo novembro e
+   dezembro de 2026, com os termos Reforma Tributária, IBS, CBS, Imposto
+   Seletivo, LC nº 214/2025, EC nº 132/2023, CGIBS e Simples Nacional ligado
+   à reforma, cruzada com DOU, gov.br e as listas do CGIBS. Só entraram
+   normas com referência à Reforma Tributária ainda ausentes do site, em
+   seção própria "Outras normas da Reforma Tributária", fora dos contadores
+   das séries: MP nº 1.399/2026 (Imposto Seletivo); Portaria RFB
+   nº 754/2026 (interoperabilidade de dados); Portaria Cotec nº 342/2026
+   (Calculadora de Tributos); Portaria RFB nº 763/2026 (Piloto RTC-CBS);
+   ADE Cocad nº 96/2026 (natureza jurídica 413-8); Portaria MF
+   nº 3.543/2026 (alíquotas da CBS sobre combustíveis); Decreto
+   nº 13.194/2026 e Resolução CGIBS nº 23/2026 (regulamentos da CBS e do
+   IBS); IN RFB nº 2.353/2026 (Dirbi com CBS); e ADI RFB nº 9 e nº 10/2026
+   (habilitações para benefícios da CBS/IS e crédito presumido de estoque
+   do Simples no regime regular). Ficaram fora, por não fazerem referência
+   expressa à reforma, normas do período como IN RFB nº 2.352, 2.354 e
+   2.356/2026 (esta última só de transição consequencial: retira PIS/Cofins
+   da retenção conjunta) e portarias administrativas. Fila registrada, sem
+   análise neste site por ora: atos internos de governança do CGIBS de
+   novembro–dezembro/2026 (Resoluções CGIBS nº 19 a 22 e 24, Portarias
+   CGIBS nº 12, 13 e 15 e Portarias CGIBS/DIREX nº 5 a 8/2026), o
+   Comunicado Cashback Desconto da CBS, de 14/12/2026, e as notas técnicas
+   de NF-e/NFC-e de 23/12/2026 ainda não confirmadas em fonte oficial
+   aberta. A varredura é por índice e listagens oficiais, não leitura
+   integral de cada DOU; lacunas de URL oficial exata estão registradas nas
+   páginas de cada norma.
+   https://normas.receita.fazenda.gov.br/
+
 ## Como cada página foi construída
 
 - A **ficha** de cada ato (número, data, ementa, publicação no CGIBS) vem da

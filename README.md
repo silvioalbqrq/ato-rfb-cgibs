@@ -26,6 +26,15 @@ com análise didática e detalhada, para leitura posterior, de:
   fonte oficial nas buscas de 25/12/2026. As páginas irmãs do CGIBS de
   Resoluções e de Portarias são atos só do CGIBS, não conjuntos, e não
   entraram no site.
+- **Outras normas da Reforma Tributária**, incluídas em 25/12/2026 a partir
+  da consulta por data (novembro–dezembro/2026) do sistema Normas da
+  Receita Federal, a pedido de Silvio: MP nº 1.399/2026, Portaria RFB
+  nº 754/2026, Portaria Cotec nº 342/2026, Portaria RFB nº 763/2026, ADE
+  Cocad nº 96/2026, Portaria MF nº 3.543/2026, Decreto nº 13.194/2026,
+  Resolução CGIBS nº 23/2026, IN RFB nº 2.353/2026 e ADI RFB nº 9 e
+  nº 10/2026. Seção própria, fora dos contadores das séries; normas sem
+  referência à reforma ficaram fora e atos internos do CGIBS ficaram como
+  fila registrada nas fontes.
 - **Comunicado Conjunto RFB/CGIBS sobre o adiamento**, de 23/12/2026, como
   página própria incluída em 24/12/2026 — documento de orientação, não é ato
   conjunto nem ato técnico conjunto e não entra na contagem das séries.
@@ -54,10 +63,12 @@ python3 tools/build_site.py
 ## Estrutura
 
 - `index.html` — página inicial, com busca e cards das três séries e do comunicado.
-- `atos-conjuntos/`, `atos-tecnicos/` e `portarias-conjuntas/` — páginas
+- `atos-conjuntos/`, `atos-tecnicos/`, `portarias-conjuntas/` e
+  `outras-normas/` — páginas
   geradas de cada ato e portaria; `comunicados/` — página do Comunicado
   Conjunto do adiamento.
-- `docs/atos-conjuntos/`, `docs/atos-tecnicos/`, `docs/portarias-conjuntas/`
+- `docs/atos-conjuntos/`, `docs/atos-tecnicos/`, `docs/portarias-conjuntas/`,
+  `docs/outras-normas/`
   e `docs/comunicados/` —
   textos-fonte em Markdown.
 - `linha-do-tempo.html`, `glossario.html`, `fontes.html` — páginas de apoio.

@@ -1,5 +1,25 @@
 # Histórico de alterações
 
+## 25/12/2026 — Outras normas da Reforma Tributária (varredura Normas)
+
+- A pedido de Silvio, consulta por data no sistema Normas da Receita
+  Federal cobrindo novembro e dezembro de 2026 (termos Reforma Tributária,
+  IBS, CBS, Imposto Seletivo, LC nº 214/2025, EC nº 132/2023, CGIBS e
+  Simples ligado à reforma), cruzada com DOU, gov.br e listas do CGIBS.
+  Incluídas 11 análises novas, no padrão existente, em seção própria
+  "Outras normas da Reforma Tributária", fora dos contadores das séries:
+  MP nº 1.399/2026, Portaria RFB nº 754/2026, Portaria Cotec nº 342/2026,
+  Portaria RFB nº 763/2026, ADE Cocad nº 96/2026, Portaria MF
+  nº 3.543/2026, Decreto nº 13.194/2026, Resolução CGIBS nº 23/2026, IN RFB
+  nº 2.353/2026 e ADI RFB nº 9 e nº 10/2026. Navegação, rodapé, linha do
+  tempo, fontes e README atualizados; "Atualizado em 25/12/2026" visível.
+- Fora do critério: normas do período sem referência expressa à reforma
+  (ex.: IN RFB nº 2.352, 2.354 e 2.356/2026). Fila registrada nas fontes:
+  atos internos de governança do CGIBS (Resoluções nº 19 a 22 e 24,
+  Portarias nº 12, 13 e 15, DIREX nº 5 a 8/2026), Comunicado Cashback
+  Desconto da CBS de 14/12/2026 e NTs de NF-e/NFC-e de 23/12/2026 não
+  confirmadas em fonte oficial aberta.
+
 ## 25/12/2026 — Portarias conjuntas de outras composições (nº 2, 6 e 18)
 
 - Incluídas, em 25/12/2026, as análises de três portarias conjuntas de

@@ -76,6 +76,26 @@ tributária (STN/SOF, RFB/PGFN/MF e STN/RFB/MF).
 | MF/CGIBS nº 17 | 17/12/2026 | Crédito presumido de 2027 nas aquisições de produtor rural (percentuais por grupo) |
 | STN/RFB/MF nº 18 | 21/12/2026 | Pré-autorização de pagamentos no Siafi na reforma do consumo |
 
+## Outras normas da Reforma Tributária (varredura Normas, nov.–dez./2026)
+
+Espécies diferentes das três séries acima, incluídas neste site em
+25/12/2026 a partir da consulta por data do sistema Normas da Receita
+Federal. Data = publicação.
+
+| Norma | Data | Tema em uma linha |
+|---|---|---|
+| Medida Provisória nº 1.399/2026 | 04/11/2026 | Alíquotas do Imposto Seletivo para 2027, regime gradual |
+| Portaria RFB nº 754/2026 | 09/11/2026 | Interoperabilidade de dados do ambiente nacional (LC nº 214/2025) |
+| Portaria Cotec nº 342/2026 | 13/11/2026 | Calculadora de Tributos em código aberto (regime regular e Simples) |
+| Portaria RFB nº 763/2026 | 23/11/2026 | Piloto RTC-CBS aberto a qualquer CNPJ |
+| ADE Cocad nº 96/2026 | 30/11/2026 | Natureza jurídica 413-8: pessoas físicas contribuintes da CBS e do IBS |
+| Portaria MF nº 3.543/2026 | 30/11/2026 | Alíquotas específicas da CBS sobre combustíveis, efeitos em 01/03/2027 |
+| Decreto nº 13.194/2026 | 02/12/2026 | Revisão do Regulamento da CBS (Decreto nº 12.955/2026) |
+| Resolução CGIBS nº 23/2026 | 02/12/2026 | Revisão do Regulamento do IBS (Resolução CGIBS nº 6/2026) |
+| IN RFB nº 2.353/2026 | 07/12/2026 | Dirbi ampliada, incluindo a CBS |
+| ADI RFB nº 10/2026 | 16/12/2026 | Crédito presumido de estoque: Simples no regime regular da CBS |
+| ADI RFB nº 9/2026 | 18/12/2026 | Habilitações de PIS/Cofins/IPI valem para benefícios da CBS e do IS |
+
 ## Marco que relê os prazos de 2027
 
 - **23/12/2026 — [Comunicado Conjunto RFB/CGIBS](comunicados/comunicado-conjunto-adiamento-23-12-2026.html)**

@@ -90,12 +90,13 @@ def header(prefix, active):
     return f'''<header class="top"><div class="wrap">
 <a class="brand" href="{prefix}index.html">{LOGO}<span>
 <small>Atos RFB / CGIBS · IBS / CBS</small>
-<strong>Atos Conjuntos, Atos Técnicos e Portarias Conjuntas</strong></span></a>
+<strong>Atos Conjuntos, Atos Técnicos, Portarias Conjuntas e outras normas da reforma</strong></span></a>
 <nav class="pills" aria-label="Principal">
 <a href="{prefix}index.html"{cls('inicio')}>Início</a>
 <a href="{prefix}index.html#atos-conjuntos"{cls('conjuntos')}>Atos Conjuntos</a>
 <a href="{prefix}index.html#atos-tecnicos"{cls('tecnicos')}>Atos Técnicos</a>
 <a href="{prefix}index.html#portarias-conjuntas"{cls('portarias')}>Portarias Conjuntas</a>
+<a href="{prefix}index.html#outras-normas"{cls('outras')}>Outras normas</a>
 <a href="{prefix}fontes.html"{cls('fontes')}>Fontes</a>
 </nav></div></header>'''
 
@@ -107,6 +108,7 @@ def footer(prefix):
 <a href="{prefix}index.html#atos-conjuntos">Atos Conjuntos</a>
 <a href="{prefix}index.html#atos-tecnicos">Atos Técnicos Conjuntos</a>
 <a href="{prefix}index.html#portarias-conjuntas">Portarias Conjuntas</a>
+<a href="{prefix}index.html#outras-normas">Outras normas da reforma</a>
 <a href="{prefix}index.html#comunicados">Comunicado do adiamento</a>
 <a href="{prefix}linha-do-tempo.html">Linha do tempo</a>
 <a href="{prefix}glossario.html">Glossário</a>
@@ -118,7 +120,7 @@ def footer(prefix):
 
 def page(title, body, prefix='', active='inicio', desc=None, path=''):
     if not desc:
-        desc = 'Análise didática e detalhada dos Atos Conjuntos e Atos Técnicos Conjuntos RFB/CGIBS e das Portarias Conjuntas da Reforma Tributária, para estudo e leitura posterior.'
+        desc = 'Análise didática e detalhada dos Atos Conjuntos e Atos Técnicos Conjuntos RFB/CGIBS, das Portarias Conjuntas e de outras normas da Reforma Tributária, para estudo e leitura posterior.'
     desc = desc[:160].rsplit(' ', 1)[0] if len(desc) > 160 else desc
     url = SITE + path
     t, d = html.escape(title), html.escape(desc)
@@ -171,16 +173,16 @@ def collect(sub):
         md = p.read_text(encoding='utf-8')
         it = meta(md, p); it['md'] = md; it['sub'] = sub
         items.append(it)
-    return sorted(items, key=lambda x: (x['num'], x['stem']))
+    return sorted(items, key=lambda x: x['stem']) if sub == 'outras-normas' else sorted(items, key=lambda x: (x['num'], x['stem']))
 
 def official_link(it):
     m = re.search(r'##\s*9\. Fontes oficiais(.*)', it['md'], re.S)
     urls = [u.rstrip(').,;') for u in re.findall(r'https?://[^\s)\]]+', m.group(1) if m else it['md'])]
-    direto = next((u for u in urls if any(k in u for k in ('in.gov.br', 'normas.receita', '/upload/'))), None)
+    direto = next((u for u in urls if any(k in u for k in ('in.gov.br', 'normas.receita', '/upload/', 'planalto.gov.br', 'presidencia.gov.br', 'normas.leg.br'))), None)
     url = direto or (urls[0] if urls else '')
     if not url:
         url = {'atos-conjuntos': 'https://cgibs.gov.br/atos-conjuntos', 'portarias-conjuntas': 'https://www.cgibs.gov.br/portarias-conjuntas'}.get(it['sub'], 'https://www.cgibs.gov.br/atos-tecnicos-conjuntos')
-    rotulo = ('Documento oficial' if it['sub'] == 'comunicados' else 'Texto oficial da portaria' if it['sub'] == 'portarias-conjuntas' else 'Texto oficial do ato') if direto else 'Página oficial sobre o documento'
+    rotulo = ('Documento oficial' if it['sub'] == 'comunicados' else 'Texto oficial da portaria' if it['sub'] == 'portarias-conjuntas' else 'Texto oficial da norma' if it['sub'] == 'outras-normas' else 'Texto oficial do ato') if direto else 'Página oficial sobre o documento'
     return f'<p class="ato-link"><strong>{rotulo}:</strong> <a href="{html.escape(url, quote=True)}" target="_blank" rel="noopener noreferrer">{html.escape(url)}</a></p>'
 
 def build_pages(items, active, label):
@@ -217,10 +219,12 @@ def main():
     tecnicos = collect('atos-tecnicos')
     comunicados = collect('comunicados')
     portarias = collect('portarias-conjuntas')
+    outras = collect('outras-normas')
     build_pages(conjuntos, 'conjuntos', 'Atos Conjuntos RFB/CGIBS')
     build_pages(tecnicos, 'tecnicos', 'Atos Técnicos Conjuntos RFB/CGIBS')
     build_pages(comunicados, 'inicio', 'Comunicados — documento relacionado')
     build_pages(portarias, 'portarias', 'Portarias Conjuntas')
+    build_pages(outras, 'outras', 'Outras normas da Reforma Tributária')
     for extra in ['fontes', 'glossario', 'linha-do-tempo']:
         p = ROOT / 'docs' / f'{extra}.md'
         if p.exists():
@@ -254,6 +258,7 @@ citados nos atos devem ser relidos com esse marco.</p>
 <div><b>{n_conj:02d}</b><span>Atos Conjuntos analisados</span></div>
 <div><b>{len(tecnicos):02d}</b><span>Atos Técnicos analisados</span></div>
 <div><b>{len(portarias):02d}</b><span>Portarias Conjuntas analisadas</span></div>
+<div><b>{len(outras):02d}</b><span>Outras normas da reforma</span></div>
 </div></aside></div>
 
 <section id="comunicados">
@@ -302,6 +307,22 @@ nº 17 não é o Ato Conjunto nº 17 nem o Ato Técnico Conjunto nº 17.</p>
 <div class="grid" id="grid-portarias">{cards(portarias)}</div>
 </section>
 
+<section id="outras-normas">
+<p class="sec-eyebrow">Varredura por data no Normas da Receita · novembro–dezembro/2026 · incluídas em 25/12/2026</p>
+<h2 class="sec">Outras normas da Reforma Tributária</h2>
+<p class="sec-sub">Normas de outras espécies — decreto, resolução do CGIBS,
+medida provisória, instrução normativa, atos declaratórios e portarias da
+Receita e do Ministério da Fazenda — localizadas na consulta por data do
+sistema <strong>Normas da Receita Federal</strong> (novembro e dezembro de
+2026) e incluídas em 25/12/2026 por fazerem referência à Reforma Tributária.
+Não são Atos Conjuntos, Atos Técnicos Conjuntos nem Portarias Conjuntas e
+não entram nos contadores dessas séries. Normas sem referência à reforma
+ficaram fora; atos internos de governança do CGIBS e normas de transição
+apenas consequencial ficaram registrados como fila nas
+<a href="fontes.html">fontes</a>.</p>
+<div class="grid" id="grid-outras">{cards(outras)}</div>
+</section>
+
 <section><div class="band">
 <p class="sec-eyebrow">Antes de aplicar qualquer prazo</p>
 <h2>O relógio mudou: cobrança só em 01/03/2027</h2>
@@ -321,7 +342,7 @@ out.textContent=t?`${{n}} ${{n===1?'resultado encontrado':'resultados encontrado
 </script>'''
     (ROOT / 'index.html').write_text(
         page('Atos Conjuntos e Portarias Conjuntas — IBS e CBS', body, active='inicio'), encoding='utf-8')
-    print(f'OK: {len(conjuntos)} atos conjuntos, {len(tecnicos)} atos técnicos, {len(portarias)} portarias conjuntas, {len(comunicados)} comunicado(s) -> index.html')
+    print(f'OK: {len(conjuntos)} atos conjuntos, {len(tecnicos)} atos técnicos, {len(portarias)} portarias conjuntas, {len(outras)} outras normas, {len(comunicados)} comunicado(s) -> index.html')
 
 if __name__ == '__main__':
     main()
