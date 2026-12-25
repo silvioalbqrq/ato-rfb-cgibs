@@ -1,4 +1,6 @@
-# Atos Conjuntos RFB/CGIBS — análise didática
+# Atos Conjuntos, Atos Técnicos Conjuntos e Portarias Conjuntas — análise didática
+
+Atualizado em 25/12/2026.
 
 Site de estudo, no mesmo visual do
 [Manual de Emissão de DFe](https://silvioalbqrq.github.io/manual-emissao-dfe/),
@@ -11,6 +13,12 @@ com análise didática e detalhada, para leitura posterior, de:
 - **Atos Técnicos Conjuntos RFB/CGIBS** (e variantes com SUFIS, SUANA e
   SUARA/DIRETORIA-EXECUTIVA), desde o nº 1, de 31/07/2026, até o nº 17, de
   17/12/2026.
+- **Portarias Conjuntas MF/CGIBS** (Ministério da Fazenda + CGIBS), da lista
+  oficial do CGIBS consultada em 25/12/2026: nº 7, de 30/04/2026; nº 14, de
+  02/10/2026; nº 16, de 16/12/2026; e nº 17, de 17/12/2026. Série de
+  numeração própria, sem confundir com as outras duas. As páginas irmãs do
+  CGIBS de Resoluções e de Portarias são atos só do CGIBS, não conjuntos, e
+  não entraram no site.
 - **Comunicado Conjunto RFB/CGIBS sobre o adiamento**, de 23/12/2026, como
   página própria incluída em 24/12/2026 — documento de orientação, não é ato
   conjunto nem ato técnico conjunto e não entra na contagem das séries.
@@ -38,10 +46,12 @@ python3 tools/build_site.py
 
 ## Estrutura
 
-- `index.html` — página inicial, com busca e cards das duas séries.
-- `atos-conjuntos/` e `atos-tecnicos/` — páginas geradas de cada ato;
-  `comunicados/` — página do Comunicado Conjunto do adiamento.
-- `docs/atos-conjuntos/`, `docs/atos-tecnicos/` e `docs/comunicados/` —
+- `index.html` — página inicial, com busca e cards das três séries e do comunicado.
+- `atos-conjuntos/`, `atos-tecnicos/` e `portarias-conjuntas/` — páginas
+  geradas de cada ato e portaria; `comunicados/` — página do Comunicado
+  Conjunto do adiamento.
+- `docs/atos-conjuntos/`, `docs/atos-tecnicos/`, `docs/portarias-conjuntas/`
+  e `docs/comunicados/` —
   textos-fonte em Markdown.
 - `linha-do-tempo.html`, `glossario.html`, `fontes.html` — páginas de apoio.
 - `assets/css/style.css` — visual (creme `#F6F1E5`, verde-escuro `#123D2C`,

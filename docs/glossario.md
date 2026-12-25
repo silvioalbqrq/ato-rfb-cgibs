@@ -21,6 +21,16 @@ Siglas usadas nas análises. Voltar ao [início](index.html).
 - **IBS** — Imposto sobre Bens e Serviços (estadual e municipal).
 - **IPCA** — Índice Nacional de Preços ao Consumidor Amplo (IBGE).
 - **NT** — Nota Técnica de um documento fiscal (leiaute, campos, validações).
+- **Portaria Conjunta MF/CGIBS** — ato assinado pelo Ministro da Fazenda e
+  pelo Presidente do CGIBS (disposições comuns dos regulamentos, metodologia
+  de alíquotas, percentuais anuais de crédito presumido). Série de numeração
+  própria, incluída neste site em 25/12/2026; mesmo número não significa
+  mesmo assunto que Ato Conjunto ou Ato Técnico Conjunto.
+- **Crédito presumido** — crédito de IBS/CBS concedido ao adquirente do
+  regime regular quando o fornecedor não é contribuinte (ex.: transportador
+  autônomo, MEI, produtor rural), calculado por percentual divulgado
+  anualmente em portaria conjunta MF/CGIBS.
+- **MF** — Ministério da Fazenda.
 - **PNCT** — Programa Nacional de Conformidade Tributária.
 - **RFB** — Secretaria Especial da Receita Federal do Brasil.
 - **RTS** — Regime de Tributação Simplificada (remessas internacionais).

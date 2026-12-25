@@ -1,13 +1,13 @@
 # Fontes consultadas
 
-Consulta realizada em **24/12/2026**. Voltar ao [início](index.html).
+Consulta realizada em **25/12/2026**. Voltar ao [início](index.html).
 
 ## Listas oficiais — ponto de partida de todas as páginas
 
 1. **CGIBS — Atos Conjuntos.** Lista oficial com número, data, ementa e data de
    publicação/disponibilização de cada Ato Conjunto RFB/CGIBS, do nº 1
    (22/12/2025) ao nº 27 (22/12/2026, publicado no CGIBS em 23/12/2026) na
-   consulta de 24/12/2026. Para o nº 26, a lista traz a ementa, mas sem PDF
+   consulta de 25/12/2026. Para o nº 26, a lista traz a ementa, mas sem PDF
    linkado do texto integral nessa consulta.
    https://cgibs.gov.br/atos-conjuntos
 2. **CGIBS — Atos Técnicos Conjuntos.** Lista oficial dos Atos Técnicos
@@ -26,6 +26,16 @@ Consulta realizada em **24/12/2026**. Voltar ao [início](index.html).
    O Ato Conjunto nº 27, de 22/12/2026, citado nele, já está publicado e
    analisado neste site.
    https://www.cgibs.gov.br/comite-gestor-do-ibs-e-receita-federal-emitem-comunicado-conjunto-sobre-adiamento-da-reforma-tributaria
+5. **CGIBS — Portarias Conjuntas.** Lista oficial das Portarias Conjuntas
+   MF/CGIBS (Ministério da Fazenda + CGIBS), incluídas neste site em
+   25/12/2026: nº 7, de 30/04/2026; nº 14, de 02/10/2026 (publicada no CGIBS
+   em 07/10/2026); nº 16, de 16/12/2026, e nº 17, de 17/12/2026 (ambas
+   publicadas no CGIBS em 18/12/2026, arquivos em formato compactado).
+   Série de numeração própria, sem confundir com Atos Conjuntos nem com
+   Atos Técnicos Conjuntos. Na mesma consulta de 25/12/2026 foram conferidas
+   as páginas irmãs do CGIBS de Resoluções e de Portarias: são atos só do
+   CGIBS, não conjuntos, e por isso não entraram neste site.
+   https://www.cgibs.gov.br/portarias-conjuntas
 
 ## Como cada página foi construída
 
@@ -35,10 +45,11 @@ Consulta realizada em **24/12/2026**. Voltar ao [início](index.html).
   análise prévia conferida contra ele; quando uma data de DOU veio de fonte
   secundária, a página mantém a ressalva.
 - **Sem inventar:** o que o ato diz, o que ele não regula e o que segue em
-  aberto estão separados em cada página. Lacuna conhecida em 24/12/2026:
+  aberto estão separados em cada página. Lacunas conhecidas em 25/12/2026:
   texto integral do Ato Conjunto nº 26 ainda não localizado (só a ementa
   oficial na lista); ementas de alguns Atos Técnicos Conjuntos ausentes da
-  lista do CGIBS.
+  lista do CGIBS; datas de DOU das Portarias Conjuntas nº 14, 16 e 17/2026
+  não confirmadas diretamente (a do nº 7 consta do DOU de 30/04/2026).
 - Em caso de divergência entre este site e o texto oficial, vale o texto
   oficial publicado no Diário Oficial da União e no site do CGIBS.
 

@@ -90,11 +90,12 @@ def header(prefix, active):
     return f'''<header class="top"><div class="wrap">
 <a class="brand" href="{prefix}index.html">{LOGO}<span>
 <small>Atos RFB / CGIBS · IBS / CBS</small>
-<strong>Atos Conjuntos e Atos Técnicos Conjuntos</strong></span></a>
+<strong>Atos Conjuntos, Atos Técnicos e Portarias Conjuntas</strong></span></a>
 <nav class="pills" aria-label="Principal">
 <a href="{prefix}index.html"{cls('inicio')}>Início</a>
 <a href="{prefix}index.html#atos-conjuntos"{cls('conjuntos')}>Atos Conjuntos</a>
 <a href="{prefix}index.html#atos-tecnicos"{cls('tecnicos')}>Atos Técnicos</a>
+<a href="{prefix}index.html#portarias-conjuntas"{cls('portarias')}>Portarias Conjuntas</a>
 <a href="{prefix}fontes.html"{cls('fontes')}>Fontes</a>
 </nav></div></header>'''
 
@@ -105,18 +106,19 @@ def footer(prefix):
 <nav aria-label="Rodapé">
 <a href="{prefix}index.html#atos-conjuntos">Atos Conjuntos</a>
 <a href="{prefix}index.html#atos-tecnicos">Atos Técnicos Conjuntos</a>
+<a href="{prefix}index.html#portarias-conjuntas">Portarias Conjuntas MF/CGIBS</a>
 <a href="{prefix}index.html#comunicados">Comunicado do adiamento</a>
 <a href="{prefix}linha-do-tempo.html">Linha do tempo</a>
 <a href="{prefix}glossario.html">Glossário</a>
 <a href="{prefix}fontes.html">Fontes</a>
 <a href="https://silvioalbqrq.github.io/manual-emissao-dfe/">Manual de Emissão de DFe</a>
 </nav>
-<div class="fine">Análise didática para estudo — conteúdo informativo, não substitui o texto oficial publicado no DOU e no site do CGIBS. Atualizado em 24/12/2026.</div>
+<div class="fine">Análise didática para estudo — conteúdo informativo, não substitui o texto oficial publicado no DOU e no site do CGIBS. Atualizado em 25/12/2026.</div>
 </div></footer>'''
 
 def page(title, body, prefix='', active='inicio', desc=None, path=''):
     if not desc:
-        desc = 'Análise didática e detalhada dos Atos Conjuntos RFB/CGIBS e dos Atos Técnicos Conjuntos RFB/CGIBS, desde o nº 1, para estudo e leitura posterior.'
+        desc = 'Análise didática e detalhada dos Atos Conjuntos e Atos Técnicos Conjuntos RFB/CGIBS e das Portarias Conjuntas MF/CGIBS, para estudo e leitura posterior.'
     desc = desc[:160].rsplit(' ', 1)[0] if len(desc) > 160 else desc
     url = SITE + path
     t, d = html.escape(title), html.escape(desc)
@@ -177,8 +179,8 @@ def official_link(it):
     direto = next((u for u in urls if any(k in u for k in ('in.gov.br', 'normas.receita', '/upload/'))), None)
     url = direto or (urls[0] if urls else '')
     if not url:
-        url = 'https://cgibs.gov.br/atos-conjuntos' if it['sub'] == 'atos-conjuntos' else 'https://www.cgibs.gov.br/atos-tecnicos-conjuntos'
-    rotulo = ('Documento oficial' if it['sub'] == 'comunicados' else 'Texto oficial do ato') if direto else 'Página oficial sobre o documento'
+        url = {'atos-conjuntos': 'https://cgibs.gov.br/atos-conjuntos', 'portarias-conjuntas': 'https://www.cgibs.gov.br/portarias-conjuntas'}.get(it['sub'], 'https://www.cgibs.gov.br/atos-tecnicos-conjuntos')
+    rotulo = ('Documento oficial' if it['sub'] == 'comunicados' else 'Texto oficial da portaria' if it['sub'] == 'portarias-conjuntas' else 'Texto oficial do ato') if direto else 'Página oficial sobre o documento'
     return f'<p class="ato-link"><strong>{rotulo}:</strong> <a href="{html.escape(url, quote=True)}" target="_blank" rel="noopener noreferrer">{html.escape(url)}</a></p>'
 
 def build_pages(items, active, label):
@@ -214,9 +216,11 @@ def main():
     conjuntos = collect('atos-conjuntos')
     tecnicos = collect('atos-tecnicos')
     comunicados = collect('comunicados')
+    portarias = collect('portarias-conjuntas')
     build_pages(conjuntos, 'conjuntos', 'Atos Conjuntos RFB/CGIBS')
     build_pages(tecnicos, 'tecnicos', 'Atos Técnicos Conjuntos RFB/CGIBS')
     build_pages(comunicados, 'inicio', 'Comunicados — documento relacionado')
+    build_pages(portarias, 'portarias', 'Portarias Conjuntas MF/CGIBS')
     for extra in ['fontes', 'glossario', 'linha-do-tempo']:
         p = ROOT / 'docs' / f'{extra}.md'
         if p.exists():
@@ -227,26 +231,28 @@ def main():
     n_conj = len([c for c in conjuntos if 'nao-confirmados' not in c['stem']])
     body = f'''
 <div class="hero"><div>
-<p class="eyebrow">Publicado para estudo · Atualizado em 24/12/2026</p>
-<h1>Atos Conjuntos RFB/CGIBS, desde o nº 1</h1>
+<p class="eyebrow">Publicado para estudo · Atualizado em 25/12/2026</p>
+<h1>Atos Conjuntos RFB/CGIBS, desde o nº 1 — e as Portarias Conjuntas MF/CGIBS</h1>
 <p class="lead">Análise didática e detalhada de cada Ato Conjunto e de cada Ato Técnico
-Conjunto da Receita Federal e do Comitê Gestor do IBS — o que a norma determina,
+Conjunto da Receita Federal e do Comitê Gestor do IBS e de cada Portaria Conjunta
+do Ministério da Fazenda com o CGIBS — o que a norma determina,
 quem é afetado, vigência, o que ela <strong>não</strong> muda e o efeito para o
 Simples Nacional. Sem inventar: confirmado, interpretação e lacuna vêm separados.</p>
 <div class="seals"><span class="seal">✓ Fonte oficial CGIBS/RFB/DOU</span>
-<span class="seal">▦ Duas séries, sem confundir os números</span>
+<span class="seal">▦ Três séries, sem confundir os números</span>
 <span class="seal">◷ Cobrança CBS/IBS: 01/03/2027</span></div>
 </div>
 <aside class="panel"><h3>Regra de leitura</h3>
-<p>Ato Conjunto e Ato Técnico Conjunto são <strong>séries diferentes</strong> com a
-mesma numeração: o nº 13 de uma não é o nº 13 da outra. E, pelo Comunicado Conjunto
+<p>Ato Conjunto, Ato Técnico Conjunto e Portaria Conjunta MF/CGIBS são
+<strong>séries diferentes</strong> com numeração própria: o nº 17 de uma não é
+o nº 17 da outra. E, pelo Comunicado Conjunto
 de 23/12/2026, a cobrança de CBS, IBS e Imposto Seletivo começa em
 <strong style="color:var(--link)">1º de março de 2027</strong> — prazos de 2027
 citados nos atos devem ser relidos com esse marco.</p>
 <div class="stats">
 <div><b>{n_conj:02d}</b><span>Atos Conjuntos analisados</span></div>
 <div><b>{len(tecnicos):02d}</b><span>Atos Técnicos analisados</span></div>
-<div><b>01</b><span>Desde o primeiro ato</span></div>
+<div><b>{len(portarias):02d}</b><span>Portarias Conjuntas analisadas</span></div>
 </div></aside></div>
 
 <section id="comunicados">
@@ -280,6 +286,18 @@ obrigação nova: dão respaldo oficial à especificação que o ERP deve seguir
 <div class="grid" id="grid-tecnicos">{cards(tecnicos)}</div>
 </section>
 
+<section id="portarias-conjuntas">
+<p class="sec-eyebrow">Série do Ministério da Fazenda com o CGIBS · incluída em 25/12/2026</p>
+<h2 class="sec">Portarias Conjuntas MF/CGIBS</h2>
+<p class="sec-sub">Atos assinados pelo Ministro da Fazenda e pelo Presidente do CGIBS,
+da lista oficial de Portarias Conjuntas do CGIBS: disposições comuns dos
+regulamentos, metodologia das alíquotas de combustíveis e percentuais de
+2027 do crédito presumido no frete de autônomo/MEI e nas aquisições de
+produtor rural. Numeração própria — a Portaria Conjunta nº 17 não é o Ato
+Conjunto nº 17 nem o Ato Técnico Conjunto nº 17.</p>
+<div class="grid" id="grid-portarias">{cards(portarias)}</div>
+</section>
+
 <section><div class="band">
 <p class="sec-eyebrow">Antes de aplicar qualquer prazo</p>
 <h2>O relógio mudou: cobrança só em 01/03/2027</h2>
@@ -298,8 +316,8 @@ const ok=!t||norm(c.dataset.search).includes(t);c.style.display=ok?'':'none';if(
 out.textContent=t?`${{n}} ${{n===1?'resultado encontrado':'resultados encontrados'}}`:'';}});
 </script>'''
     (ROOT / 'index.html').write_text(
-        page('Atos Conjuntos RFB/CGIBS — IBS e CBS', body, active='inicio'), encoding='utf-8')
-    print(f'OK: {len(conjuntos)} atos conjuntos, {len(tecnicos)} atos técnicos, {len(comunicados)} comunicado(s) -> index.html')
+        page('Atos Conjuntos e Portarias Conjuntas — IBS e CBS', body, active='inicio'), encoding='utf-8')
+    print(f'OK: {len(conjuntos)} atos conjuntos, {len(tecnicos)} atos técnicos, {len(portarias)} portarias conjuntas, {len(comunicados)} comunicado(s) -> index.html')
 
 if __name__ == '__main__':
     main()

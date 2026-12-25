@@ -1,7 +1,7 @@
 # Linha do tempo — as duas séries
 
 Datas dos atos conforme as listas oficiais do CGIBS consultadas em
-24/12/2026. A data do ato não é necessariamente a data de publicação no DOU
+25/12/2026. A data do ato não é necessariamente a data de publicação no DOU
 nem a de disponibilização no site do CGIBS — cada página traz a ficha
 completa. Voltar ao [início](index.html).
 
@@ -58,6 +58,18 @@ completa. Voltar ao [início](index.html).
 | nº 15 | 09/12/2026 | Documentação técnica da NFS-e |
 | nº 16 | 15/12/2026 | NT 2025.002-RTC v1.61 da NF-e/NFC-e |
 | nº 17 | 17/12/2026 | Plataforma Pública do Split Payment |
+
+## Portarias Conjuntas MF/CGIBS
+
+Série do Ministério da Fazenda com o CGIBS, de numeração própria, incluída
+neste site em 25/12/2026 a partir da lista oficial do CGIBS.
+
+| Portaria | Data | Tema em uma linha |
+|---|---|---|
+| nº 7 | 30/04/2026 | Disposições comuns à CBS e ao IBS nos regulamentos (Livro I) |
+| nº 14 | 02/10/2026 | Metodologia das alíquotas de IBS/CBS sobre combustíveis |
+| nº 16 | 16/12/2026 | Crédito presumido de 2027 no frete de autônomo e MEI (CBS 4,48%; IBS 0,054%) |
+| nº 17 | 17/12/2026 | Crédito presumido de 2027 nas aquisições de produtor rural (percentuais por grupo) |
 
 ## Marco que relê os prazos de 2027
 

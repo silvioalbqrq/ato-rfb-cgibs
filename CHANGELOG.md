@@ -1,5 +1,27 @@
 # Histórico de alterações
 
+## 25/12/2026 — Portarias Conjuntas MF/CGIBS
+
+- Incluídas, em 25/12/2026, as análises das quatro Portarias Conjuntas
+  MF/CGIBS da lista oficial do CGIBS (consulta em 25/12/2026), no mesmo
+  padrão das páginas dos atos, em seção própria na página inicial com
+  contador próprio (04), sem inflar os contadores de Atos Conjuntos (27) e
+  Atos Técnicos Conjuntos (17). Gerador adaptado o mínimo necessário para a
+  nova pasta `docs/portarias-conjuntas/`; navegação, rodapé, linha do tempo,
+  fontes, glossário e README atualizados; "Atualizado em 25/12/2026"
+  visível na página inicial e no rodapé.
+- Nº 7/2026: disposições comuns à CBS e ao IBS (Livro I dos regulamentos).
+  Nº 14/2026: metodologia das alíquotas de IBS/CBS sobre combustíveis.
+  Nº 16/2026: crédito presumido de 2027 no frete de autônomo/MEI (CBS
+  4,48%; IBS 0,054%). Nº 17/2026: crédito presumido de 2027 nas aquisições
+  de produtor rural (percentuais por grupo). Nenhuma menciona Simples
+  Nacional ou DAS; nº 16 e 17 com alerta de releitura dos efeitos de
+  01/01/2027 pelo marco de cobrança em 01/03/2027.
+- Conferidas as páginas irmãs do CGIBS de Resoluções e de Portarias: atos
+  só do CGIBS, não conjuntos, fora do site. Lacunas registradas: datas de
+  DOU dos nº 14, 16 e 17 não confirmadas diretamente; arquivos dos nº 16 e
+  17 em formato compactado na lista oficial.
+
 ## 24/12/2026 — Comunicado Conjunto do adiamento
 
 - Incluída, em 24/12/2026, a análise do Comunicado Conjunto RFB/CGIBS sobre o
