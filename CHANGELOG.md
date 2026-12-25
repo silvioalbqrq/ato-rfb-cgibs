@@ -1,5 +1,22 @@
 # Histórico de alterações
 
+## 25/12/2026 — Notas Técnicas da Reforma Tributária (Portal da NF-e)
+
+- A pedido de Silvio, que indicou a lista de Notas Técnicas do Portal da
+  NF-e, incluídas 15 análises novas em seção própria "Notas Técnicas da
+  Reforma Tributária", fora dos contadores das séries, datadas de
+  25/12/2026: NF-e/NFC-e NT 2025.002-RTC v1.62, NT 2026.005 v1.01 (Simples),
+  NT 2026.006 v1.02 (vinculação de pagamento), NT 2026.007 v1.12
+  (contribuinte exclusivo), NT 2026.008 v1.02 (valor líquido), NT 2026.010
+  v1.10 (DANFE), NT 2026.011 v1.01 (eventos), NT 2026.012 v1.00 (valor
+  final) e NT 2026.013 v1.00 (Imposto Seletivo); outros DF-e NTs 2025.001,
+  2026.001 e 2026.002, NT 2026.004 v1.02, NT 2026.005 v1.02 e NT 2027.001
+  v1.00; NF-e ABI NT 2026.001; e Informes Técnicos de tabelas. Navegação,
+  rodapé, linha do tempo, fontes e README atualizados; fila das NTs de
+  23/12/2026 encerrada. Fora: NTs sem referência à reforma, registradas nas
+  fontes. Lacunas de URL exata de PDF e de ato aprovador das versões de
+  23–24/12/2026 registradas nas páginas.
+
 ## 25/12/2026 — Outras normas da Reforma Tributária (varredura Normas)
 
 - A pedido de Silvio, consulta por data no sistema Normas da Receita

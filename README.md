@@ -35,6 +35,13 @@ com análise didática e detalhada, para leitura posterior, de:
   nº 10/2026. Seção própria, fora dos contadores das séries; normas sem
   referência à reforma ficaram fora e atos internos do CGIBS ficaram como
   fila registrada nas fontes.
+- **Notas Técnicas da Reforma Tributária**, incluídas em 25/12/2026 a partir
+  da lista do Portal da NF-e indicada por Silvio e dos portais dos demais
+  DF-e: NTs da NF-e/NFC-e (2025.002-RTC, 2026.005 a 2026.008, 2026.010 a
+  2026.013), NTs dos outros DF-e (adequação RTC, valor líquido, Simples e
+  valor final), NT da NF-e ABI e Informes Técnicos de tabelas. Seção
+  própria, fora dos contadores das séries; NTs sem referência à reforma
+  ficaram fora, com registro nas fontes.
 - **Comunicado Conjunto RFB/CGIBS sobre o adiamento**, de 23/12/2026, como
   página própria incluída em 24/12/2026 — documento de orientação, não é ato
   conjunto nem ato técnico conjunto e não entra na contagem das séries.

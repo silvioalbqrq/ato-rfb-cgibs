@@ -97,6 +97,7 @@ def header(prefix, active):
 <a href="{prefix}index.html#atos-tecnicos"{cls('tecnicos')}>Atos Técnicos</a>
 <a href="{prefix}index.html#portarias-conjuntas"{cls('portarias')}>Portarias Conjuntas</a>
 <a href="{prefix}index.html#outras-normas"{cls('outras')}>Outras normas</a>
+<a href="{prefix}index.html#notas-tecnicas"{cls('notas')}>Notas Técnicas</a>
 <a href="{prefix}fontes.html"{cls('fontes')}>Fontes</a>
 </nav></div></header>'''
 
@@ -109,6 +110,7 @@ def footer(prefix):
 <a href="{prefix}index.html#atos-tecnicos">Atos Técnicos Conjuntos</a>
 <a href="{prefix}index.html#portarias-conjuntas">Portarias Conjuntas</a>
 <a href="{prefix}index.html#outras-normas">Outras normas da reforma</a>
+<a href="{prefix}index.html#notas-tecnicas">Notas Técnicas da reforma</a>
 <a href="{prefix}index.html#comunicados">Comunicado do adiamento</a>
 <a href="{prefix}linha-do-tempo.html">Linha do tempo</a>
 <a href="{prefix}glossario.html">Glossário</a>
@@ -173,7 +175,7 @@ def collect(sub):
         md = p.read_text(encoding='utf-8')
         it = meta(md, p); it['md'] = md; it['sub'] = sub
         items.append(it)
-    return sorted(items, key=lambda x: x['stem']) if sub == 'outras-normas' else sorted(items, key=lambda x: (x['num'], x['stem']))
+    return sorted(items, key=lambda x: x['stem']) if sub in ('outras-normas','notas-tecnicas') else sorted(items, key=lambda x: (x['num'], x['stem']))
 
 def official_link(it):
     m = re.search(r'##\s*9\. Fontes oficiais(.*)', it['md'], re.S)
@@ -182,7 +184,7 @@ def official_link(it):
     url = direto or (urls[0] if urls else '')
     if not url:
         url = {'atos-conjuntos': 'https://cgibs.gov.br/atos-conjuntos', 'portarias-conjuntas': 'https://www.cgibs.gov.br/portarias-conjuntas'}.get(it['sub'], 'https://www.cgibs.gov.br/atos-tecnicos-conjuntos')
-    rotulo = ('Documento oficial' if it['sub'] == 'comunicados' else 'Texto oficial da portaria' if it['sub'] == 'portarias-conjuntas' else 'Texto oficial da norma' if it['sub'] == 'outras-normas' else 'Texto oficial do ato') if direto else 'Página oficial sobre o documento'
+    rotulo = ('Documento oficial' if it['sub'] == 'comunicados' else 'Texto oficial da portaria' if it['sub'] == 'portarias-conjuntas' else 'Texto oficial da norma' if it['sub'] in ('outras-normas','notas-tecnicas') else 'Texto oficial do ato') if direto else 'Página oficial sobre o documento'
     return f'<p class="ato-link"><strong>{rotulo}:</strong> <a href="{html.escape(url, quote=True)}" target="_blank" rel="noopener noreferrer">{html.escape(url)}</a></p>'
 
 def build_pages(items, active, label):
@@ -206,7 +208,7 @@ def cards(items, featured_first=False):
     for i, it in enumerate(items):
         lacuna = 'nao-confirmados' in it['stem']
         cls = 'card featured' if (featured_first and i == 0) else ('card lacuna' if lacuna else 'card')
-        num = '24–26' if lacuna else ('23/12' if it['sub'] == 'comunicados' else f'{it["num"]:02d}')
+        num = '24–26' if lacuna else ('23/12' if it['sub'] == 'comunicados' else 'NT' if it['sub'] == 'notas-tecnicas' else f'{it["num"]:02d}')
         out.append(f'''<a class="{cls}" href="{it['sub']}/{it['stem']}.html" data-search="{html.escape((it['title']+' '+it['ementa']).lower())}">
 <div class="num">{num}</div><h3>{html.escape(it['short'])}</h3>
 <p>{html.escape(it['ementa'])}</p>
@@ -220,11 +222,13 @@ def main():
     comunicados = collect('comunicados')
     portarias = collect('portarias-conjuntas')
     outras = collect('outras-normas')
+    notas = collect('notas-tecnicas')
     build_pages(conjuntos, 'conjuntos', 'Atos Conjuntos RFB/CGIBS')
     build_pages(tecnicos, 'tecnicos', 'Atos Técnicos Conjuntos RFB/CGIBS')
     build_pages(comunicados, 'inicio', 'Comunicados — documento relacionado')
     build_pages(portarias, 'portarias', 'Portarias Conjuntas')
     build_pages(outras, 'outras', 'Outras normas da Reforma Tributária')
+    build_pages(notas, 'notas', 'Notas Técnicas da Reforma Tributária')
     for extra in ['fontes', 'glossario', 'linha-do-tempo']:
         p = ROOT / 'docs' / f'{extra}.md'
         if p.exists():
@@ -259,6 +263,7 @@ citados nos atos devem ser relidos com esse marco.</p>
 <div><b>{len(tecnicos):02d}</b><span>Atos Técnicos analisados</span></div>
 <div><b>{len(portarias):02d}</b><span>Portarias Conjuntas analisadas</span></div>
 <div><b>{len(outras):02d}</b><span>Outras normas da reforma</span></div>
+<div><b>{len(notas):02d}</b><span>Notas Técnicas da reforma</span></div>
 </div></aside></div>
 
 <section id="comunicados">
@@ -323,6 +328,20 @@ apenas consequencial ficaram registrados como fila nas
 <div class="grid" id="grid-outras">{cards(outras)}</div>
 </section>
 
+<section id="notas-tecnicas">
+<p class="sec-eyebrow">Portal da NF-e e portais DF-e · incluídas em 25/12/2026</p>
+<h2 class="sec">Notas Técnicas da Reforma Tributária</h2>
+<p class="sec-sub">Especificações técnicas dos documentos fiscais eletrônicos —
+leiaute, campos, validações, eventos e tabelas de IBS, CBS e Imposto Seletivo —
+localizadas na lista de Notas Técnicas do <strong>Portal da NF-e</strong> indicada
+por Silvio e nos portais dos demais DF-e, incluídas em 25/12/2026. Nota Técnica
+não é Ato Conjunto nem Ato Técnico Conjunto: é o documento técnico que os atos
+técnicos aprovam. A numeração se repete por documento — a NT 2026.005 da NF-e
+não é a NT 2026.005 do CT-e. NTs sem referência à reforma ficaram fora, com
+registro nas <a href="fontes.html">fontes</a>.</p>
+<div class="grid" id="grid-notas">{cards(notas)}</div>
+</section>
+
 <section><div class="band">
 <p class="sec-eyebrow">Antes de aplicar qualquer prazo</p>
 <h2>O relógio mudou: cobrança só em 01/03/2027</h2>
@@ -342,7 +361,7 @@ out.textContent=t?`${{n}} ${{n===1?'resultado encontrado':'resultados encontrado
 </script>'''
     (ROOT / 'index.html').write_text(
         page('Atos Conjuntos e Portarias Conjuntas — IBS e CBS', body, active='inicio'), encoding='utf-8')
-    print(f'OK: {len(conjuntos)} atos conjuntos, {len(tecnicos)} atos técnicos, {len(portarias)} portarias conjuntas, {len(outras)} outras normas, {len(comunicados)} comunicado(s) -> index.html')
+    print(f'OK: {len(conjuntos)} atos conjuntos, {len(tecnicos)} atos técnicos, {len(portarias)} portarias conjuntas, {len(outras)} outras normas, {len(notas)} notas técnicas, {len(comunicados)} comunicado(s) -> index.html')
 
 if __name__ == '__main__':
     main()

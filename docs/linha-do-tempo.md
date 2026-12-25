@@ -96,6 +96,29 @@ Federal. Data = publicação.
 | ADI RFB nº 10/2026 | 16/12/2026 | Crédito presumido de estoque: Simples no regime regular da CBS |
 | ADI RFB nº 9/2026 | 18/12/2026 | Habilitações de PIS/Cofins/IPI valem para benefícios da CBS e do IS |
 
+## Notas Técnicas da Reforma Tributária (Portal da NF-e, incluídas em 25/12/2026)
+
+Especificações técnicas dos DF-e, fora dos contadores das séries. Data =
+publicação da versão de referência analisada.
+
+| Nota Técnica | Data | Tema em uma linha |
+|---|---|---|
+| NT 2025.002-RTC v1.62 NF-e/NFC-e | 23/12/2026 | Leiaute IBS/CBS e ajuste ao adiamento para 01/03/2027 |
+| NT 2026.005 v1.01 NF-e/NFC-e | 02/12/2026 | Simples Nacional: cAtivSN e gTribSN |
+| NT 2026.006 v1.02 NF-e/NFC-e | 02/12/2026 | Vinculação com transação de pagamento, split |
+| NT 2026.007 v1.12 NF-e | 23/12/2026 | Contribuinte exclusivo IBS/CBS e validações cadastrais |
+| NT 2026.008 v1.02 NF-e/NFC-e | 02/12/2026 | Valor líquido do produto |
+| NT 2026.010 v1.10 | 07/12/2026 | DANFE da Reforma Tributária |
+| NT 2026.011 v1.01 NF-e/NFC-e | 23/12/2026 | Eventos da apuração IBS/CBS |
+| NT 2026.012 v1.00 NF-e/NFC-e | 23/12/2026 | Valor final do produto, preço de gôndola |
+| NT 2026.013 v1.00 NF-e/NFC-e | 18/12/2026 | Imposto Seletivo |
+| NTs 2025.001/2026.001/2026.002 outros DF-e | 2025–2026 | Adequação, vinculação e evolução RTC |
+| NT 2026.004 v1.02 outros DF-e | 02/12/2026 | Valor líquido |
+| NT 2026.005 v1.02 CT-e/BP-e/NFCom | 24/12/2026 | Simples Nacional nesses documentos |
+| NT 2027.001 v1.00 outros DF-e | 23/12/2026 | Valor final e postergação |
+| NT 2026.001 NF-e ABI | 30/10/2026 | Alienação de bens imóveis, modelo 77 |
+| Informes Técnicos de tabelas | 23–24/12/2026 | cClassTrib, alíquotas, meios de pagamento e IS |
+
 ## Marco que relê os prazos de 2027
 
 - **23/12/2026 — [Comunicado Conjunto RFB/CGIBS](comunicados/comunicado-conjunto-adiamento-23-12-2026.html)**

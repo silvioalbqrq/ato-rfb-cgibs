@@ -80,12 +80,30 @@ Consulta realizada em **25/12/2026**. Voltar ao [início](index.html).
    análise neste site por ora: atos internos de governança do CGIBS de
    novembro–dezembro/2026 (Resoluções CGIBS nº 19 a 22 e 24, Portarias
    CGIBS nº 12, 13 e 15 e Portarias CGIBS/DIREX nº 5 a 8/2026), o
-   Comunicado Cashback Desconto da CBS, de 14/12/2026, e as notas técnicas
-   de NF-e/NFC-e de 23/12/2026 ainda não confirmadas em fonte oficial
-   aberta. A varredura é por índice e listagens oficiais, não leitura
+   Comunicado Cashback Desconto da CBS, de 14/12/2026, e atos internos já citados. As notas técnicas de NF-e/NFC-e de
+   23/12/2026 saíram da fila e entraram na seção de Notas Técnicas abaixo. A varredura é por índice e listagens oficiais, não leitura
    integral de cada DOU; lacunas de URL oficial exata estão registradas nas
    páginas de cada norma.
    https://normas.receita.fazenda.gov.br/
+
+5. **Portal da NF-e — lista de Notas Técnicas** indicada por Silvio em
+   25/12/2026, cruzada com avisos do portal, portais do CT-e e DF-e da SVRS
+   e Atos Técnicos Conjuntos do CGIBS. Entraram, em seção própria "Notas
+   Técnicas da Reforma Tributária", fora dos contadores das séries: NT
+   2025.002-RTC v1.62, NT 2026.005 v1.01, NT 2026.006 v1.02, NT 2026.007
+   v1.12, NT 2026.008 v1.02, NT 2026.010 v1.10, NT 2026.011 v1.01, NT
+   2026.012 v1.00 e NT 2026.013 v1.00 da NF-e/NFC-e; NTs 2025.001, 2026.001
+   e 2026.002 de adequação e evolução RTC, NT 2026.004 v1.02 de valor
+   líquido, NT 2026.005 v1.02 do Simples e NT 2027.001 v1.00 de valor final
+   dos outros DF-e; NT 2026.001 da NF-e ABI; e os Informes Técnicos de
+   tabelas. Ficaram fora NTs sem referência à reforma, como NF-e 2026.001
+   (PAA), 2026.003 e 2026.004 (CNPJ alfanumérico), 2026.009 e BP-e 2026.006
+   (confirmação de embarque); a NT 2026.002 do DANFE Simplificado Tipo 2 é
+   fronteira de modelo de emissão e não ganhou página própria. Lacunas:
+   lista do Portal da NF-e com crawl anterior a dezembro nas consultas
+   abertas, URLs exatas de vários PDFs não expostas e atos aprovadores das
+   versões de 23–24/12/2026 não localizados — registrados nas páginas.
+   https://www.nfe.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=04BIflQt1aY=
 
 ## Como cada página foi construída
 
