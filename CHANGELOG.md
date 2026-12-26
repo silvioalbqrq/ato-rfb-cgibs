@@ -1,5 +1,16 @@
 # Histórico de alterações
 
+## 26/12/2026 — Correção de largura das tabelas
+
+- A pedido de Silvio, corrigida a tabela "Tabela por serviço — pagamentos
+  entre empresas privadas" da página da IN RFB nº 2.356/2026, que estourava
+  a largura da página e exigia rolagem horizontal para ver as colunas IR e
+  CSLL. Causa: a regra `td:first-child{white-space:nowrap}` do CSS
+  compartilhado impedia a quebra de linha da primeira coluna. Removida a
+  regra, com quebra de palavras nas células e fonte/padding menores nas
+  tabelas em telas estreitas; vale para todas as tabelas do site, sem
+  alterar conteúdo.
+
 ## 26/12/2026 — IN RFB nº 2.356/2026 nas Outras normas
 
 - A pedido de Silvio, incluída a análise da Instrução Normativa RFB

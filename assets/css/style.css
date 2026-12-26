@@ -94,9 +94,9 @@ h2.sec{font-size:clamp(30px,3.6vw,44px);margin:6px 0 8px;line-height:1.12}
 /* Tabela */
 .table-card{background:#fff;border:1px solid var(--border);border-radius:16px;padding:8px 24px 18px;overflow-x:auto}
 table{border-collapse:collapse;width:100%;font-size:0.9375rem}
-th{text-align:left;padding:14px 10px;border-bottom:2px solid var(--ink)}
-td{padding:12px 10px;border-bottom:1px solid #EDE6D2;vertical-align:top}
-td:first-child{font-weight:700;white-space:nowrap}
+th{text-align:left;padding:14px 10px;border-bottom:2px solid var(--ink);overflow-wrap:break-word}
+td{padding:12px 10px;border-bottom:1px solid #EDE6D2;vertical-align:top;overflow-wrap:break-word}
+td:first-child{font-weight:700}
 
 /* Página de leitura do ato */
 .article{background:#fff;border:1px solid var(--border);border-radius:16px;
@@ -131,6 +131,8 @@ footer .fine{font-size:0.8125rem;color:var(--muted)}
   nav.pills{border-radius:24px;justify-content:center}
   .article{padding:22px 18px}
   .table-card{padding:4px 12px 12px}
-  td:first-child{white-space:normal}
+  table{font-size:0.875rem}
+  th{padding:10px 6px}
+  td{padding:10px 6px}
   .article ul,.article ol{padding-left:22px}
 }
