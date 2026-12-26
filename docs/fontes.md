@@ -35,8 +35,7 @@ Consulta realizada em **25/12/2026**. Voltar ao [início](index.html).
    CGIBS de Resoluções e de Portarias: são atos só do CGIBS, não conjuntos,
    e por isso não entraram neste site.
    https://www.cgibs.gov.br/portarias-conjuntas
-6. **Portarias conjuntas de outras composições, ligadas à Reforma
-   Tributária e à administração tributária**, incluídas neste site em
+6. **Portarias conjuntas de outras composições, ligadas à Reforma Tributária e à administração tributária**, incluídas neste site em
    25/12/2026 a pedido de Silvio, a partir do DOU e de páginas oficiais dos
    órgãos signatários: Portaria Conjunta STN/SOF nº 2, de 13/03/2026
    (DOU de 17/03/2026, códigos de natureza da receita, incluindo o do
@@ -74,9 +73,15 @@ Consulta realizada em **25/12/2026**. Voltar ao [início](index.html).
    IBS); IN RFB nº 2.353/2026 (Dirbi com CBS); e ADI RFB nº 9 e nº 10/2026
    (habilitações para benefícios da CBS/IS e crédito presumido de estoque
    do Simples no regime regular). Ficaram fora, por não fazerem referência
-   expressa à reforma, normas do período como IN RFB nº 2.352, 2.354 e
-   2.356/2026 (esta última só de transição consequencial: retira PIS/Cofins
-   da retenção conjunta) e portarias administrativas. Fila registrada, sem
+   expressa à reforma, normas do período como IN RFB nº 2.352 e 2.354/2026
+   e portarias administrativas. A IN RFB nº 2.356/2026, de 15/12/2026
+   (DOU extra de 16/12/2026), também ficou fora nessa varredura, por ser só
+   de transição consequencial — retira PIS/Cofins da retenção conjunta e
+   consolida as retenções de IR e CSLL —, mas foi incluída na seção em
+   26/12/2026, a pedido de Silvio, a partir de análise preparada na mesma
+   data; a URL oficial exata do texto integral é lacuna registrada na
+   página, e o início prático da regra nova (01/01/2027 no texto da IN,
+   provavelmente 01/03/2027 pelo novo calendário) segue a confirmar. Fila registrada, sem
    análise neste site por ora: atos internos de governança do CGIBS de
    novembro–dezembro/2026 (Resoluções CGIBS nº 19 a 22 e 24, Portarias
    CGIBS nº 12, 13 e 15 e Portarias CGIBS/DIREX nº 5 a 8/2026), o

@@ -321,14 +321,15 @@ nº 17 não é o Ato Conjunto nº 17 nem o Ato Técnico Conjunto nº 17.</p>
 </section>
 
 <section id="outras-normas">
-<p class="sec-eyebrow">Varredura por data no Normas da Receita · novembro–dezembro/2026 · incluídas em 25/12/2026</p>
+<p class="sec-eyebrow">Varredura por data no Normas da Receita · novembro–dezembro/2026 · incluídas em 25/12/2026, IN RFB nº 2.356/2026 em 26/12/2026</p>
 <h2 class="sec">Outras normas da Reforma Tributária</h2>
 <p class="sec-sub">Normas de outras espécies — decreto, resolução do CGIBS,
 medida provisória, instrução normativa, atos declaratórios e portarias da
 Receita e do Ministério da Fazenda — localizadas na consulta por data do
 sistema <strong>Normas da Receita Federal</strong> (novembro e dezembro de
-2026) e incluídas em 25/12/2026 por fazerem referência à Reforma Tributária.
-Não são Atos Conjuntos, Atos Técnicos Conjuntos nem Portarias Conjuntas e
+2026) e incluídas em 25/12/2026 por fazerem referência à Reforma Tributária —
+mais a IN RFB nº 2.356/2026 (retenções de IR e CSLL), incluída em 26/12/2026
+a pedido de Silvio. Não são Atos Conjuntos, Atos Técnicos Conjuntos nem Portarias Conjuntas e
 não entram nos contadores das demais seções. Normas sem referência à reforma
 ficaram fora; atos internos de governança do CGIBS e normas de transição
 apenas consequencial ficaram registrados como fila nas

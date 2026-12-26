@@ -1,5 +1,22 @@
 # Histórico de alterações
 
+## 26/12/2026 — IN RFB nº 2.356/2026 nas Outras normas
+
+- A pedido de Silvio, incluída a análise da Instrução Normativa RFB
+  nº 2.356, de 15/12/2026 (DOU extra de 16/12/2026), na seção "Outras
+  normas da Reforma Tributária", datada de 26/12/2026: consolida as
+  retenções de IR e CSLL sobre serviços, extingue a retenção conjunta de
+  4,65% (código 5952), mantém IR de 1% ou 1,5% e fixa CSLL de 1% no
+  código 5987, com dispensas expressas para o Simples (arts. 22, XI, e
+  27). A norma havia ficado fora da varredura de 25/12/2026 por ser de
+  transição consequencial; o registro nas fontes foi atualizado. Aviso de
+  calendário na página: vigência de 01/01/2027 no texto da IN, mas
+  PIS/Cofins até 28/02/2027 pela homologação no STF — regra nova
+  provavelmente a partir de 01/03/2027, ajuste da Receita a confirmar.
+  Contador de Outras normas: 11 → 12; demais contadores inalterados
+  (27/17/07/17). Lacuna registrada: URL oficial exata do texto integral
+  não consta da análise-fonte.
+
 ## 26/12/2026 — Verificação diária e URLs oficiais de 24/12/2026
 
 - Verificação diária das fontes (listas do CGIBS, DOU, Normas da Receita

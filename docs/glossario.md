@@ -48,5 +48,10 @@ Siglas usadas nas análises. Voltar ao [início](index.html).
 - **RTS** — Regime de Tributação Simplificada (remessas internacionais).
 - **Simples puro** — empresa do Simples Nacional que não optou pelo regime
   regular de IBS/CBS fora do DAS.
+- **Retenção conjunta de 4,65%** — retenção na fonte de CSLL (1%), Cofins
+  (3%) e PIS (0,65%), código 5952, sobre certos serviços entre empresas.
+  A IN RFB nº 2.356/2026 a extingue e deixa IR (1% ou 1,5%) mais CSLL de
+  1% (código 5987); a data prática da troca segue a confirmar pelo novo
+  calendário (provavelmente 01/03/2027).
 - **Split Payment** — recolhimento do IBS/CBS no momento do pagamento da
   operação, por meio da Plataforma Pública do Split Payment.

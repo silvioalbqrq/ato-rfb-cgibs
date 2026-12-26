@@ -80,7 +80,8 @@ tributária (STN/SOF, RFB/PGFN/MF e STN/RFB/MF).
 
 Espécies diferentes das três séries acima, incluídas neste site em
 25/12/2026 a partir da consulta por data do sistema Normas da Receita
-Federal. Data = publicação.
+Federal — mais a IN RFB nº 2.356/2026, incluída em 26/12/2026 a pedido de
+Silvio. Data = publicação.
 
 | Norma | Data | Tema em uma linha |
 |---|---|---|
@@ -94,6 +95,7 @@ Federal. Data = publicação.
 | Resolução CGIBS nº 23/2026 | 02/12/2026 | Revisão do Regulamento do IBS (Resolução CGIBS nº 6/2026) |
 | IN RFB nº 2.353/2026 | 07/12/2026 | Dirbi ampliada, incluindo a CBS |
 | ADI RFB nº 10/2026 | 16/12/2026 | Crédito presumido de estoque: Simples no regime regular da CBS |
+| IN RFB nº 2.356/2026 | 16/12/2026 | Retenções de IR e CSLL: fim dos 4,65%, CSLL de 1% no código 5987 (incluída em 26/12/2026) |
 | ADI RFB nº 9/2026 | 18/12/2026 | Habilitações de PIS/Cofins/IPI valem para benefícios da CBS e do IS |
 
 ## Notas Técnicas da Reforma Tributária (Portal da NF-e, incluídas em 25/12/2026)
