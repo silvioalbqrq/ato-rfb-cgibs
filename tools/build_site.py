@@ -89,8 +89,8 @@ def header(prefix, active):
     def cls(k): return ' class="active" aria-current="page"' if k == active else ''
     return f'''<header class="top"><div class="wrap">
 <a class="brand" href="{prefix}index.html">{LOGO}<span>
-<small>Atos RFB / CGIBS · IBS / CBS</small>
-<strong>Atos Conjuntos, Atos Técnicos, Portarias Conjuntas e outras normas da reforma</strong></span></a>
+<small>Reforma Tributária · IBS / CBS</small>
+<strong>Atos Conjuntos e Técnicos, Portarias, Outras Normas e Notas Técnicas</strong></span></a>
 <nav class="pills" aria-label="Principal">
 <a href="{prefix}index.html"{cls('inicio')}>Início</a>
 <a href="{prefix}index.html#atos-conjuntos"{cls('conjuntos')}>Atos Conjuntos</a>
@@ -103,14 +103,14 @@ def header(prefix, active):
 
 def footer(prefix):
     return f'''<footer><div class="wrap">
-<div class="fname">Atos Conjuntos RFB/CGIBS</div>
+<div class="fname">Atos RFB/CGIBS e demais normas da Reforma Tributária</div>
 <div class="ftag">IBS · CBS — Reforma Tributária</div>
 <nav aria-label="Rodapé">
 <a href="{prefix}index.html#atos-conjuntos">Atos Conjuntos</a>
 <a href="{prefix}index.html#atos-tecnicos">Atos Técnicos Conjuntos</a>
 <a href="{prefix}index.html#portarias-conjuntas">Portarias Conjuntas</a>
 <a href="{prefix}index.html#outras-normas">Outras normas da reforma</a>
-<a href="{prefix}index.html#notas-tecnicas">Notas Técnicas da reforma</a>
+<a href="{prefix}index.html#notas-tecnicas">Notas Técnicas, Informes e Diversos</a>
 <a href="{prefix}index.html#comunicados">Comunicado do adiamento</a>
 <a href="{prefix}linha-do-tempo.html">Linha do tempo</a>
 <a href="{prefix}glossario.html">Glossário</a>
@@ -122,7 +122,7 @@ def footer(prefix):
 
 def page(title, body, prefix='', active='inicio', desc=None, path=''):
     if not desc:
-        desc = 'Análise didática e detalhada dos Atos Conjuntos e Atos Técnicos Conjuntos RFB/CGIBS, das Portarias Conjuntas e de outras normas da Reforma Tributária, para estudo e leitura posterior.'
+        desc = 'Análise didática dos Atos Conjuntos e Técnicos RFB/CGIBS, Portarias Conjuntas, outras normas e Notas Técnicas, Informes e Diversos da Reforma Tributária.'
     desc = desc[:160].rsplit(' ', 1)[0] if len(desc) > 160 else desc
     url = SITE + path
     t, d = html.escape(title), html.escape(desc)
@@ -235,26 +235,34 @@ def main():
             md = p.read_text(encoding='utf-8')
             t = re.search(r'^#\s+(.*)', md, re.M).group(1)
             body = f'<article class="article">{md2html(md)}</article>'
-            (ROOT / f'{extra}.html').write_text(page(t, body, active='fontes' if extra == 'fontes' else 'inicio', desc=f'{t} — Atos Conjuntos RFB/CGIBS (IBS/CBS).', path=f'{extra}.html'), encoding='utf-8')
+            (ROOT / f'{extra}.html').write_text(page(t, body, active='fontes' if extra == 'fontes' else 'inicio', desc=f'{t} — Atos, Portarias, outras normas e Notas Técnicas da Reforma Tributária (IBS/CBS).', path=f'{extra}.html'), encoding='utf-8')
     n_conj = len([c for c in conjuntos if 'nao-confirmados' not in c['stem']])
     body = f'''
 <div class="hero"><div>
 <p class="eyebrow">Publicado para estudo · Atualizado em 26/12/2026</p>
-<h1>Atos Conjuntos RFB/CGIBS, desde o nº 1 — e as Portarias Conjuntas</h1>
-<p class="lead">Análise didática e detalhada de cada Ato Conjunto e de cada Ato Técnico
-Conjunto da Receita Federal e do Comitê Gestor do IBS e de cada Portaria Conjunta
-ligada à Reforma Tributária e à administração tributária — o que a norma determina,
-quem é afetado, vigência, o que ela <strong>não</strong> muda e o efeito para o
-Simples Nacional. Sem inventar: confirmado, interpretação e lacuna vêm separados.</p>
+<h1>Atos Conjuntos e Técnicos RFB/CGIBS — e as demais normas da Reforma Tributária</h1>
+<p class="lead">Análise didática e detalhada, para estudo e leitura posterior, dos
+<strong>Atos Conjuntos RFB/CGIBS nº 1 a 27</strong> e dos <strong>Atos Técnicos
+Conjuntos nº 1 a 17</strong>, das <strong>Portarias Conjuntas</strong> da Reforma
+Tributária e da administração tributária, das <strong>Outras normas da Reforma
+Tributária</strong> e das <strong>Notas Técnicas, Informes Técnicos e Diversos</strong>
+do Portal da NF-e — mais o <strong>Comunicado Conjunto</strong> do adiamento, como
+documento relacionado. Em cada página: o que a norma determina, quem é afetado,
+vigência, o que ela <strong>não</strong> muda e o efeito para o Simples Nacional.
+Sem inventar: confirmado, interpretação e lacuna vêm separados.</p>
 <div class="seals"><span class="seal">✓ Fonte oficial CGIBS/RFB/DOU</span>
-<span class="seal">▦ Três séries, sem confundir os números</span>
+<span class="seal">▦ Cinco seções + documento relacionado, sem confundir os números</span>
 <span class="seal">◷ Cobrança CBS/IBS: 01/03/2027</span></div>
 </div>
 <aside class="panel"><h3>Regra de leitura</h3>
-<p>Ato Conjunto, Ato Técnico Conjunto e Portaria Conjunta são
-<strong>séries diferentes</strong>, e a numeração das portarias conjuntas é
-compartilhada por composições variadas de signatários (MF/CGIBS, STN/SOF,
-RFB/PGFN/MF, STN/RFB/MF): o nº 17 de uma não é o nº 17 da outra. E, pelo Comunicado Conjunto
+<p>Este site reúne <strong>cinco seções</strong> — Atos Conjuntos (nº 1 a 27),
+Atos Técnicos Conjuntos (nº 1 a 17), Portarias Conjuntas, Outras normas da
+Reforma Tributária e Notas Técnicas, Informes Técnicos e Diversos do Portal
+da NF-e — mais o Comunicado Conjunto, documento relacionado fora dos
+contadores. São <strong>séries e espécies diferentes</strong>: a numeração das
+portarias conjuntas é compartilhada por composições variadas de signatários
+(MF/CGIBS, STN/SOF, RFB/PGFN/MF, STN/RFB/MF) e a das notas técnicas se repete
+por documento fiscal — o nº 17 de uma não é o nº 17 da outra. E, pelo Comunicado Conjunto
 de 23/12/2026, a cobrança de CBS, IBS e Imposto Seletivo começa em
 <strong style="color:var(--link)">1º de março de 2027</strong> — prazos de 2027
 citados nos atos devem ser relidos com esse marco.</p>
@@ -263,18 +271,18 @@ citados nos atos devem ser relidos com esse marco.</p>
 <div><b>{len(tecnicos):02d}</b><span>Atos Técnicos analisados</span></div>
 <div><b>{len(portarias):02d}</b><span>Portarias Conjuntas analisadas</span></div>
 <div><b>{len(outras):02d}</b><span>Outras normas da reforma</span></div>
-<div><b>{len(notas):02d}</b><span>Notas Técnicas da reforma</span></div>
+<div><b>{len(notas):02d}</b><span>Notas Técnicas, Informes e Diversos</span></div>
 </div></aside></div>
 
 <section id="comunicados">
 <p class="sec-eyebrow">Documento relacionado · incluído em 24/12/2026</p>
 <h2 class="sec">Comunicado Conjunto do adiamento</h2>
 <p class="sec-sub">Não é Ato Conjunto nem Ato Técnico Conjunto e não entra na
-contagem das duas séries: é o comunicado de orientação da RFB e do CGIBS, de
+contagem das demais seções: é o comunicado de orientação da RFB e do CGIBS, de
 23/12/2026, que fixa a cobrança de CBS, IBS e Imposto Seletivo a partir de
 <strong>01/03/2027</strong>, o destaque apenas em teste até 28/02/2027 e a
 exceção expressa do Simples puro nesse período.</p>
-<div class="search"><label for="busca" class="visually-hidden">Buscar nos atos e no comunicado</label><input id="busca" type="search" aria-describedby="busca-resultado" placeholder="Buscar por número, tema ou palavra da ementa… (ex.: adiamento, split, DeRE, Simples, importação)"></div><p id="busca-resultado" class="search-count" role="status" aria-live="polite"></p>
+<div class="search"><label for="busca" class="visually-hidden">Buscar nas normas e no comunicado</label><input id="busca" type="search" aria-describedby="busca-resultado" placeholder="Buscar por número, tema ou palavra da ementa… (ex.: adiamento, split, DeRE, Simples, importação)"></div><p id="busca-resultado" class="search-count" role="status" aria-live="polite"></p>
 <div class="grid" id="grid-comunicados">{cards(comunicados)}</div>
 </section>
 
@@ -321,7 +329,7 @@ Receita e do Ministério da Fazenda — localizadas na consulta por data do
 sistema <strong>Normas da Receita Federal</strong> (novembro e dezembro de
 2026) e incluídas em 25/12/2026 por fazerem referência à Reforma Tributária.
 Não são Atos Conjuntos, Atos Técnicos Conjuntos nem Portarias Conjuntas e
-não entram nos contadores dessas séries. Normas sem referência à reforma
+não entram nos contadores das demais seções. Normas sem referência à reforma
 ficaram fora; atos internos de governança do CGIBS e normas de transição
 apenas consequencial ficaram registrados como fila nas
 <a href="fontes.html">fontes</a>.</p>
@@ -330,7 +338,7 @@ apenas consequencial ficaram registrados como fila nas
 
 <section id="notas-tecnicas">
 <p class="sec-eyebrow">Portal da NF-e e portais DF-e · incluídas em 25/12/2026, Informes Técnicos e Diversos em 26/12/2026</p>
-<h2 class="sec">Notas Técnicas da Reforma Tributária</h2>
+<h2 class="sec">Notas Técnicas, Informes Técnicos e Diversos</h2>
 <p class="sec-sub">Especificações técnicas dos documentos fiscais eletrônicos —
 leiaute, campos, validações, eventos e tabelas de IBS, CBS e Imposto Seletivo —
 localizadas na lista de Notas Técnicas do <strong>Portal da NF-e</strong> indicada
@@ -360,7 +368,7 @@ const ok=!t||norm(c.dataset.search).includes(t);c.style.display=ok?'':'none';if(
 out.textContent=t?`${{n}} ${{n===1?'resultado encontrado':'resultados encontrados'}}`:'';}});
 </script>'''
     (ROOT / 'index.html').write_text(
-        page('Atos Conjuntos e Portarias Conjuntas — IBS e CBS', body, active='inicio'), encoding='utf-8')
+        page('Atos, Portarias, Outras Normas e Notas Técnicas da Reforma Tributária — IBS/CBS', body, active='inicio'), encoding='utf-8')
     print(f'OK: {len(conjuntos)} atos conjuntos, {len(tecnicos)} atos técnicos, {len(portarias)} portarias conjuntas, {len(outras)} outras normas, {len(notas)} notas técnicas, {len(comunicados)} comunicado(s) -> index.html')
 
 if __name__ == '__main__':

@@ -1,5 +1,20 @@
 # Histórico de alterações
 
+## 26/12/2026 — Textos de apresentação atualizados
+
+- A pedido de Silvio, os textos de apresentação do site foram atualizados
+  para refletir todos os tipos de normas já incluídos, e não só as séries
+  iniciais: título e texto de abertura da página inicial, selo e regra de
+  leitura, `<title>` e meta description/Open Graph da inicial, marca do
+  cabeçalho, rodapé e título do README passam a citar os Atos Conjuntos
+  nº 1 a 27, os Atos Técnicos Conjuntos nº 1 a 17, as Portarias Conjuntas
+  da Reforma Tributária, as Outras normas da Reforma Tributária, as Notas
+  Técnicas, Informes Técnicos e Diversos do Portal da NF-e e o Comunicado
+  Conjunto como documento relacionado. Contadores inalterados: 27 Atos
+  Conjuntos, 17 Atos Técnicos Conjuntos, 07 Portarias Conjuntas, 11 Outras
+  normas e 17 Notas Técnicas/Informes/Diversos. Nenhuma análise, URL ou
+  número foi alterado.
+
 ## 26/12/2026 — Informes Técnicos e Diversos do Portal da NF-e
 
 - A pedido de Silvio, conferida a aba Documentos do Portal da NF-e nas

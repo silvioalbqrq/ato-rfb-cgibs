@@ -1,4 +1,4 @@
-# Atos Conjuntos, Atos Técnicos Conjuntos e Portarias Conjuntas — análise didática
+# Atos Conjuntos e Técnicos, Portarias Conjuntas, Outras Normas e Notas Técnicas da Reforma Tributária — análise didática
 
 Atualizado em 26/12/2026.
 
@@ -73,14 +73,15 @@ python3 tools/build_site.py
 
 ## Estrutura
 
-- `index.html` — página inicial, com busca e cards das três séries e do comunicado.
-- `atos-conjuntos/`, `atos-tecnicos/`, `portarias-conjuntas/` e
-  `outras-normas/` — páginas
-  geradas de cada ato e portaria; `comunicados/` — página do Comunicado
-  Conjunto do adiamento.
+- `index.html` — página inicial, com busca e cards das cinco seções
+  (Atos Conjuntos, Atos Técnicos Conjuntos, Portarias Conjuntas, Outras
+  normas e Notas Técnicas/Informes Técnicos/Diversos) e do comunicado.
+- `atos-conjuntos/`, `atos-tecnicos/`, `portarias-conjuntas/`,
+  `outras-normas/` e `notas-tecnicas/` — páginas geradas de cada ato,
+  portaria, norma e nota técnica/informe; `comunicados/` — página do
+  Comunicado Conjunto do adiamento.
 - `docs/atos-conjuntos/`, `docs/atos-tecnicos/`, `docs/portarias-conjuntas/`,
-  `docs/outras-normas/`
-  e `docs/comunicados/` —
+  `docs/outras-normas/`, `docs/notas-tecnicas/` e `docs/comunicados/` —
   textos-fonte em Markdown.
 - `linha-do-tempo.html`, `glossario.html`, `fontes.html` — páginas de apoio.
 - `assets/css/style.css` — visual (creme `#F6F1E5`, verde-escuro `#123D2C`,
