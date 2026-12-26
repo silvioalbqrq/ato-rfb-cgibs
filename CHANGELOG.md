@@ -1,5 +1,20 @@
 # Histórico de alterações
 
+## 26/12/2026 — Informes Técnicos e Diversos do Portal da NF-e
+
+- A pedido de Silvio, conferida a aba Documentos do Portal da NF-e nas
+  opções Informes Técnicos e Diversos, só com material da Reforma
+  Tributária. Incluídas 2 análises novas na seção de Notas Técnicas,
+  datadas de 26/12/2026: informes complementares (IT 2025.004
+  biocombustível, IT 2026.003 NF-e ABI, IT RT 2024.001 revogado, IT
+  2023.002 CFOP, IT 2024.002 meios de pagamento e IT 2027.001 ajuste de
+  valor negativo) e planilhas de Diversos por família de tabela
+  (cClassTrib/CST, cCredPres, biocombustível, meios de pagamento,
+  alíquotas da CBS, redutor e Imposto Seletivo), sem duplicar a página
+  de informes de tabelas, que ganhou aviso datado. Navegação, linha do
+  tempo, fontes e README atualizados; fora itens sem referência à
+  reforma, com lacunas registradas nas páginas e nas fontes.
+
 ## 25/12/2026 — Notas Técnicas da Reforma Tributária (Portal da NF-e)
 
 - A pedido de Silvio, que indicou a lista de Notas Técnicas do Portal da

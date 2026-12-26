@@ -1,6 +1,6 @@
 # Atos Conjuntos, Atos Técnicos Conjuntos e Portarias Conjuntas — análise didática
 
-Atualizado em 25/12/2026.
+Atualizado em 26/12/2026.
 
 Site de estudo, no mesmo visual do
 [Manual de Emissão de DFe](https://silvioalbqrq.github.io/manual-emissao-dfe/),
@@ -39,9 +39,13 @@ com análise didática e detalhada, para leitura posterior, de:
   da lista do Portal da NF-e indicada por Silvio e dos portais dos demais
   DF-e: NTs da NF-e/NFC-e (2025.002-RTC, 2026.005 a 2026.008, 2026.010 a
   2026.013), NTs dos outros DF-e (adequação RTC, valor líquido, Simples e
-  valor final), NT da NF-e ABI e Informes Técnicos de tabelas. Seção
-  própria, fora dos contadores das séries; NTs sem referência à reforma
-  ficaram fora, com registro nas fontes.
+  valor final), NT da NF-e ABI e Informes Técnicos de tabelas. Em
+  26/12/2026, a aba Documentos do Portal da NF-e foi conferida nas opções
+  Informes Técnicos e Diversos: entraram os informes complementares da
+  reforma (biocombustível, NF-e ABI, CFOP, meios de pagamento e ajuste de
+  valor negativo) e as planilhas de tabelas de Diversos. Seção própria,
+  fora dos contadores das séries; itens sem referência à reforma ficaram
+  fora, com registro nas fontes.
 - **Comunicado Conjunto RFB/CGIBS sobre o adiamento**, de 23/12/2026, como
   página própria incluída em 24/12/2026 — documento de orientação, não é ato
   conjunto nem ato técnico conjunto e não entra na contagem das séries.
@@ -102,7 +106,7 @@ dos atos normativos.
 
 ## Ressalvas
 
-- Conteúdo informativo, atualizado em 25/12/2026. Não substitui o texto
+- Conteúdo informativo, atualizado em 26/12/2026. Não substitui o texto
   oficial do DOU/CGIBS, a análise do contador nem a orientação da
   administração tributária.
 - Lacuna registrada na página do nº 26: texto integral ainda não localizado

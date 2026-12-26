@@ -1,6 +1,6 @@
 # Informes Técnicos da Reforma Tributária — Tabelas de classificação, alíquotas e códigos
 
-> Análise didática incluída em 25/12/2026. Informe Técnico não é Nota Técnica, Ato Conjunto nem Ato Técnico Conjunto: divulga tabelas que as NTs mandam usar.
+> Análise didática incluída em 25/12/2026 e conferida em 26/12/2026 na aba Documentos do Portal da NF-e, opções Informes Técnicos e Diversos: os informes que faltavam entraram em página complementar e as planilhas de Diversos, em página própria, sem duplicar esta. Informe Técnico não é Nota Técnica, Ato Conjunto nem Ato Técnico Conjunto: divulga tabelas que as NTs mandam usar.
 
 ## Ficha do ato
 

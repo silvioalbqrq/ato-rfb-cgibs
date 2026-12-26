@@ -118,6 +118,8 @@ publicação da versão de referência analisada.
 | NT 2027.001 v1.00 outros DF-e | 23/12/2026 | Valor final e postergação |
 | NT 2026.001 NF-e ABI | 30/10/2026 | Alienação de bens imóveis, modelo 77 |
 | Informes Técnicos de tabelas | 23–24/12/2026 | cClassTrib, alíquotas, meios de pagamento e IS |
+| Informes Técnicos complementares | 26/12/2026 | Biocombustível, NF-e ABI, CFOP, meios de pagamento e ajuste |
+| Diversos — tabelas da reforma | 26/12/2026 | Planilhas de cClassTrib, cCredPres, alíquotas, redutor e IS |
 
 ## Marco que relê os prazos de 2027
 

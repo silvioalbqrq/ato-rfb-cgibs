@@ -105,6 +105,20 @@ Consulta realizada em **25/12/2026**. Voltar ao [início](index.html).
    versões de 23–24/12/2026 não localizados — registrados nas páginas.
    https://www.nfe.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=04BIflQt1aY=
 
+6. **Portal da NF-e — Documentos, Informes Técnicos e Diversos**, indicados
+   por Silvio em 26/12/2026. Entraram os informes complementares da reforma
+   que faltavam (IT 2025.004 biocombustível, IT 2026.003 NF-e ABI, IT RT
+   2024.001 revogado, IT 2023.002 CFOP, IT 2024.002 meios de pagamento e
+   IT 2027.001 ajuste de valor negativo) e a página das planilhas de
+   Diversos por família de tabela, sem duplicar os informes de tabelas já
+   analisados. Ficaram fora itens sem referência à reforma, como NCM, FCP,
+   municípios e GTIN. Lacunas: lista aberta com cópia anterior a dezembro,
+   URLs individuais de PDFs e planilhas não expostas, planilha de crédito
+   presumido mais recente localizada em 01/10/2026 e tabela da NF-e ABI não
+   confirmada como item de Diversos.
+   https://www.nfe.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=hXzemuyNHW4=
+   https://www.nfe.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=/NJarYc9nus=
+
 ## Como cada página foi construída
 
 - A **ficha** de cada ato (número, data, ementa, publicação no CGIBS) vem da
