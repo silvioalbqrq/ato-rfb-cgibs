@@ -120,12 +120,27 @@ def footer(prefix):
 <div class="fine">Análise didática para estudo — conteúdo informativo, não substitui o texto oficial publicado no DOU e no site do CGIBS. Atualizado em 26/12/2026.</div>
 </div></footer>'''
 
-def page(title, body, prefix='', active='inicio', desc=None, path=''):
+# Ícone próprio da página da IN RFB nº 2.356/2026 (26/12/2026): percentual
+# creme/vermelho-tijolo sobre verde escuro. Fonte: assets/in-rfb-2356/favicon.svg;
+# os PNG 32/180 vão embutidos em data URI porque o push do conector é só texto.
+IN2356_PNG32 = 'iVBORw0KGgoAAAANSUhEUgAAACAAAAAgBAMAAACBVGfHAAAAMFBMVEX9/PPf3dC8vK+KjX9GUUIWQC8TQC4TPi0SPi0rPS0SPSwRPSxvLSEPOikEMiADDwofBxVnAAABYklEQVR42l2SsU8CMRTGC/wDELyNGAJxMwYQNzxjnDVBY4gQuspE4sBy5BgZTBwcHB2x5C1OhskQZG2cPM9ockaPOweFxZmcr3eNpzRpmvfr+/q+9pV43hR+h+V5xJs3QtB9RXAMf0bXI/NTXDURVHD2h8QFYLUXDK6mAjfJE0D7o4IBLbpIzggmGPnEhtmbpO5NTEHQ3ickWtdPSuNdzQc0Fy0QlWZ4vh6AQXxtllYmKb7k+BJmxFWaU8qlO7UKYcYyKp4BwjOKUiGALqqc80AB0sdmhhdcTQLQnYtvVHzeaBKwmrXNR1uHHekUCc3ygp1ISmMAPRsVaUJWTAkoKtZJNh1zJOgkeeYtOnuP1ALQs1e5Uo45duRS84FQqOUwgxmocOzwDPZQGiuPBlZRZBX9a7RX1Q+kD3xk1txxgFlH1BSP7AqnFm61bsVdmkGjWv4FMO5fE6+x0Mr/zR4iWPgOP8TDInC4JetRAAAAAElFTkSuQmCC'
+IN2356_PNG180 = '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'
+
+def page(title, body, prefix='', active='inicio', desc=None, path='', icon=None):
     if not desc:
         desc = 'Análise didática dos Atos Conjuntos e Técnicos RFB/CGIBS, Portarias Conjuntas, outras normas e Notas Técnicas, Informes e Diversos da Reforma Tributária.'
     desc = desc[:160].rsplit(' ', 1)[0] if len(desc) > 160 else desc
     url = SITE + path
     t, d = html.escape(title), html.escape(desc)
+    if icon == 'in-rfb-2356':
+        icon_tags = (f'<link rel="icon" type="image/svg+xml" href="{prefix}assets/in-rfb-2356/favicon.svg">\n'
+                     f'<link rel="icon" type="image/png" sizes="32x32" href="data:image/png;base64,{IN2356_PNG32}">\n'
+                     f'<link rel="apple-touch-icon" sizes="180x180" href="data:image/png;base64,{IN2356_PNG180}">\n'
+                     '<meta name="theme-color" content="#123D2C">')
+    else:
+        icon_tags = (f'<link rel="icon" href="{prefix}assets/favicon.ico" sizes="16x16 32x32 48x48">\n'
+                     f'<link rel="icon" type="image/svg+xml" href="{prefix}assets/favicon.svg">\n'
+                     f'<link rel="apple-touch-icon" href="{prefix}assets/apple-touch-icon.png">')
     return f'''<!DOCTYPE html>
 <html lang="pt-BR"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -138,9 +153,7 @@ def page(title, body, prefix='', active='inicio', desc=None, path=''):
 <meta property="og:url" content="{url}">
 <meta property="og:locale" content="pt_BR">
 <meta property="og:image" content="{SITE}assets/icon-256.png">
-<link rel="icon" href="{prefix}assets/favicon.ico" sizes="16x16 32x32 48x48">
-<link rel="icon" type="image/svg+xml" href="{prefix}assets/favicon.svg">
-<link rel="apple-touch-icon" href="{prefix}assets/apple-touch-icon.png">
+{icon_tags}
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
@@ -195,13 +208,16 @@ def build_pages(items, active, label):
         pager += f'<a href="{prev["stem"]}.html">← {html.escape(prev["short"][:60])}</a>' if prev else '<span></span>'
         pager += f'<a href="{nxt["stem"]}.html">{html.escape(nxt["short"][:60])} →</a>' if nxt else '<span></span>'
         pager += '</div>'
-        body = (f'<div class="crumb"><a href="../index.html">Início</a> · {label}</div>'
+        seal = ('<img src="../assets/in-rfb-2356/favicon.svg" width="20" height="20" alt="" aria-hidden="true" '
+                'style="vertical-align:-4px;margin-right:6px;border-radius:5px">') if it['stem'] == 'in-rfb-2356-2026' else ''
+        body = (f'<div class="crumb">{seal}<a href="../index.html">Início</a> · {label}</div>'
                 f'<article class="article">{md2html(it["md"])}</article>' + official_link(it) + pager)
         out = ROOT / it['sub'] / f'{it["stem"]}.html'
         out.parent.mkdir(exist_ok=True)
         out.write_text(page(it['title'], body, prefix='../', active=active,
                             desc=f"{it['title']} — {it['ementa']}",
-                            path=f"{it['sub']}/{it['stem']}.html"), encoding='utf-8')
+                            path=f"{it['sub']}/{it['stem']}.html",
+                            icon='in-rfb-2356' if it['stem'] == 'in-rfb-2356-2026' else None), encoding='utf-8')
 
 def cards(items, featured_first=False):
     out = []

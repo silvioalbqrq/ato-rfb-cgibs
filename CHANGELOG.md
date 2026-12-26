@@ -1,5 +1,14 @@
 # Histórico de alterações
 
+## 26/12/2026 — Ícone próprio da página da IN RFB nº 2.356/2026
+
+- A pedido de Silvio, criado ícone e favicon novos só para a página da
+  IN RFB nº 2.356/2026: símbolo de percentual em creme e vermelho-tijolo
+  sobre o verde escuro do site, legível em tamanho pequeno, em
+  `assets/in-rfb-2356/favicon.svg` (com PNG 32/180 embutidos na página).
+  Selo discreto do mesmo desenho junto à trilha de navegação da página.
+  As demais páginas mantêm o favicon atual do site, sem alteração.
+
 ## 26/12/2026 — Correção de largura das tabelas
 
 - A pedido de Silvio, corrigida a tabela "Tabela por serviço — pagamentos
