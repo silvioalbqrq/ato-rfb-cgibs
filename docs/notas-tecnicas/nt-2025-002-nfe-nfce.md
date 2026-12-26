@@ -57,4 +57,5 @@ Direto para o marketplace como leiaute de fundo, mas o preenchimento do Simples 
 - Lista de Notas Técnicas do Portal da NF-e indicada por Silvio: https://www.nfe.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=04BIflQt1aY=
 - Avisos do Portal da NF-e: https://www.nfe.fazenda.gov.br/portal/informe.aspx?AspxAutoDetectCookieSupport=1&ehCTG=false&page=0&pagesize=10
 - Atos Técnicos Conjuntos no CGIBS: https://www.cgibs.gov.br/atos-tecnicos-conjuntos
-- Lacuna: URL exata do PDF da v1.62 e ato aprovador não capturados nesta consulta; detalhamento de regras conferido contra resumos técnicos que declaram leitura do PDF.
+- PDF oficial da v1.62 no Portal da NF-e (publicada em 24/12/2026; URL capturada na verificação de 26/12/2026): https://www.nfe.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=jSbrC2dPO8M=
+- Lacuna: ato aprovador da v1.62 não localizado até 26/12/2026; detalhamento de regras conferido contra resumos técnicos que declaram leitura do PDF.

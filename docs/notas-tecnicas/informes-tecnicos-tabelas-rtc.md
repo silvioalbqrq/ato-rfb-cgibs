@@ -56,3 +56,5 @@ A classificação da operação continua sendo a referência do tratamento, mesm
 - Lista de Notas Técnicas do Portal da NF-e: https://www.nfe.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=04BIflQt1aY=
 - Informes técnicos do Portal Nacional da NF-e: https://www.nfe.fazenda.gov.br/portal/listaConteudo.aspx?AspxAutoDetectCookieSupport=1&tipoConteudo=B%2F6oigHgyAw%3D
 - Ato Técnico Conjunto nº 10/2026: https://www.cgibs.gov.br/upload/arquivos/202610/30102301-atc-10-vf-assinado-assinado-261030-102245.pdf
+- IT 2026.005 v1.00 (24/12/2026): https://www.nfe.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=2k1J1aQ0L4g=
+- IT 2026.002 v2.00 (24/12/2026): https://www.nfe.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=3x5K7eQ9pLM=

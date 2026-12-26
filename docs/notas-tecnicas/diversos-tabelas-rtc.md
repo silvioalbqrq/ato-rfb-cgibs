@@ -60,3 +60,5 @@ A classificação continua sendo a referência do tratamento a partir de 01/03/2
 - Informes Técnicos do Portal da NF-e: https://www.nfe.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=hXzemuyNHW4=
 - Portal DF-e da SVRS: https://dfe-portal.svrs.rs.gov.br/Cff/Documentos
 - Consulta em 26/12/2026. A abertura direta da lista falhou e a cópia indexada era de 30/08/2026; setembro a dezembro foram cruzados com a SVRS e fontes secundárias convergentes. URLs individuais das planilhas não localizadas, entradas duplicadas de outubro e títulos sem data registrados como lacuna, sem inventar.
+- Tabela de Alíquotas da CBS (24/12/2026): https://www.nfe.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=bCVPiKuPsfA=
+- Tabela de Redutor de Compras Governamentais da CBS (24/12/2026): https://www.nfe.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=mrOJwZZAufQ=

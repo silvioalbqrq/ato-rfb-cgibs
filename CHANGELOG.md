@@ -1,5 +1,18 @@
 # Histórico de alterações
 
+## 26/12/2026 — Verificação diária e URLs oficiais de 24/12/2026
+
+- Verificação diária das fontes (listas do CGIBS, DOU, Normas da Receita
+  e Portal da NF-e): nenhum Ato Conjunto além do nº 27, nenhum Ato
+  Técnico Conjunto além do nº 17, nenhuma Portaria Conjunta nova e
+  nenhuma norma nova da Reforma Tributária em 24 a 26/12/2026; DOU sem
+  edição em 25 e 26/12/2026. Os itens de 24/12/2026 do Portal da NF-e
+  (NT 2025.002 v1.62, IT 2026.002 v2.00, IT 2026.005 v1.00 e as tabelas
+  de alíquotas e de redutor de compras governamentais da CBS) já estavam
+  analisados; nesta data foram acrescentadas as URLs oficiais exatas dos
+  arquivos, fechando a lacuna registrada na página da NT 2025.002.
+  Contadores inalterados.
+
 ## 26/12/2026 — Textos de apresentação atualizados
 
 - A pedido de Silvio, os textos de apresentação do site foram atualizados
