@@ -1,5 +1,16 @@
 # Histórico de alterações
 
+## 28/12/2026 — Ícone e favicon próprios da página da IN RFB nº 2.353/2026
+
+- A pedido de Silvio, a página da IN RFB nº 2.353/2026 (Dirbi) ganhou
+  ícone e favicon próprios, no mesmo padrão da página da IN RFB
+  nº 2.356/2026: lista da Dirbi (documento creme com linhas) e selo de
+  conferido verde sobre azul-marinho `#0F2E4D`, em
+  `assets/in-rfb-2353/favicon.svg` e `icon.svg`, PNG 32×32 e
+  apple-touch 180×180 embutidos em data URI, `theme-color` `#0F2E4D` e
+  selo de 20px junto à trilha de navegação. Só essa página mudou; as
+  demais mantêm o favicon do site (a da IN nº 2.356/2026, o dela).
+
 ## 28/12/2026 — Análise aprofundada da IN RFB nº 2.353/2026 (Dirbi) e card no HubFiscal
 
 - A pedido de Silvio, a análise da Instrução Normativa RFB nº 2.353, de
