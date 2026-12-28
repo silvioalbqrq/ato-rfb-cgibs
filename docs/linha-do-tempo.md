@@ -106,7 +106,7 @@ publicação da versão de referência analisada.
 
 | Nota Técnica | Data | Tema em uma linha |
 |---|---|---|
-| NT 2025.002-RTC v1.62 NF-e/NFC-e | 23/12/2026 | Leiaute IBS/CBS e ajuste ao adiamento para 01/03/2027 |
+| NT 2025.002-RTC v1.62 NF-e/NFC-e | 23/12/2026 | Leiaute IBS/CBS e seis regras de validação ajustadas ao adiamento para 01/03/2027 (detalhe datado de 28/12/2026) |
 | NT 2026.005 v1.01 NF-e/NFC-e | 02/12/2026 | Simples Nacional: cAtivSN e gTribSN |
 | NT 2026.006 v1.02 NF-e/NFC-e | 02/12/2026 | Vinculação com transação de pagamento, split |
 | NT 2026.007 v1.12 NF-e | 23/12/2026 | Contribuinte exclusivo IBS/CBS e validações cadastrais |

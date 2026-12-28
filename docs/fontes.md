@@ -111,6 +111,10 @@ texto integral do Ato Conjunto nº 26/2026 no DOU. Voltar ao [início](index.htm
    lista do Portal da NF-e com crawl anterior a dezembro nas consultas
    abertas, URLs exatas de vários PDFs não expostas e atos aprovadores das
    versões de 23–24/12/2026 não localizados — registrados nas páginas.
+   Na reverificação de 28/12/2026 da NT 2025.002-RTC v1.62, a lista seguia
+   defasada e a leitura direta do PDF oficial não respondeu; o
+   detalhamento das seis regras foi conferido contra fontes técnicas que
+   declaram leitura do documento, com a lacuna registrada na página.
    https://www.nfe.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=04BIflQt1aY=
 
 6. **Portal da NF-e — Documentos, Informes Técnicos e Diversos**, indicados

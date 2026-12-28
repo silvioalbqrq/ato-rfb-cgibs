@@ -1,5 +1,22 @@
 # Histórico de alterações
 
+## 28/12/2026 — Detalhamento da NT 2025.002-RTC v1.62
+
+- A pedido de Silvio, a partir de post sobre a v1.62, a página da NT
+  2025.002-RTC (já na v1.62 desde 25/12/2026, com URL oficial do PDF
+  capturada em 26/12/2026) ganhou, datado de 28/12/2026, o detalhamento
+  das seis regras de validação ajustadas ao adiamento para 01/03/2027:
+  B25-80 (rejeição 1001, nota de débito tipo 06 com PIS/Cofins até
+  28/02/2027), UB18-10/UB37-10/UB56-20 (1026/1036/1037, alíquotas de
+  2026 ou 2027 aceitas em produção até 28/02/2027) e UB95a-20/UB100-10
+  (CBS monofásica ad rem só obrigatória em produção em 01/03/2027),
+  implantação imediata em homologação e produção, levas seguintes da
+  v1.60 e efeito no Simples puro (nenhuma providência nova). Lacuna
+  registrada: a lista do Portal da NF-e acessível por busca seguia
+  defasada e a leitura direta do PDF não respondeu na conferência de
+  28/12/2026; data e regras conferidas contra fontes técnicas que
+  declaram leitura do documento. Contadores inalterados (27/17/07/12/17).
+
 ## 28/12/2026 — Texto integral do Ato Conjunto RFB/CGIBS nº 26/2026
 
 - Localizado na verificação diária de 28/12/2026 o texto integral do Ato
