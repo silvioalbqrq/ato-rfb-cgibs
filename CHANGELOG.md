@@ -1,5 +1,17 @@
 # Histórico de alterações
 
+## 28/12/2026 — Complemento da análise da IN RFB nº 2.353/2026 após comparação externa
+
+- A pedido de Silvio, a análise da IN RFB nº 2.353/2026 foi comparada com
+  artigo do escritório Teixeira & Madruga sobre a Dirbi 2027: convergência
+  no essencial e análise do site mais completa. Entraram, datados de
+  28/12/2026 e conferidos no anexo oficial, três pontos úteis do artigo:
+  Repetro (itens 98, 99 e 100) como exemplo de CBS nos itens antigos,
+  prazo da Dirbi de dezembro/2026 em 20/02/2027 e revisão das Dirbi de
+  2026 com retificação no checklist. A afirmação do artigo sobre
+  verificação automática de regularidade do benefício não entrou, por
+  falta de fonte primária no texto comparado.
+
 ## 28/12/2026 — Ícone e favicon próprios da página da IN RFB nº 2.353/2026
 
 - A pedido de Silvio, a página da IN RFB nº 2.353/2026 (Dirbi) ganhou
