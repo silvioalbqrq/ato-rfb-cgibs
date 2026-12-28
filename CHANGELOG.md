@@ -1,5 +1,23 @@
 # Histórico de alterações
 
+## 28/12/2026 — Análise aprofundada da IN RFB nº 2.353/2026 (Dirbi) e card no HubFiscal
+
+- A pedido de Silvio, a análise da Instrução Normativa RFB nº 2.353, de
+  30/11/2026 (DOU de 07/12/2026, edição 229-A, Seção 1 — Extra A, p. 18),
+  incluída em 25/12/2026, foi aprofundada e datada de 28/12/2026: os 38
+  itens novos do Anexo Único da Dirbi (174 a 211) agrupados por tema, a
+  entrada da CBS nos itens antigos, quem entrega e quem está dispensado
+  (Simples e MEI dispensados, exceção da CPRB), prazo, conteúdo,
+  retificação, penalidades e seis exemplos práticos com valores
+  hipotéticos. As lacunas de 25/12/2026 foram fechadas com as fontes
+  primárias (DOU, notícia oficial da Receita e IN RFB nº 2.198/2024).
+  Ponto em aberto registrado: como informar janeiro e fevereiro de 2027
+  nos itens que trocam PIS/Cofins por CBS, diante do marco de cobrança de
+  01/03/2027. Contadores inalterados (27/17/07/12/17). No HubFiscal
+  (`silvioalbqrq/portal-fiscal`), entrou o card da IN na aba Normas,
+  sub-aba 2026, e a aba Normas ganhou sub-abas por ano de publicação
+  (2026 e 2027).
+
 ## 26/12/2026 — Ícone próprio da página da IN RFB nº 2.356/2026
 
 - A pedido de Silvio, criado ícone e favicon novos só para a página da

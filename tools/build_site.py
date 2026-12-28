@@ -117,7 +117,7 @@ def footer(prefix):
 <a href="{prefix}fontes.html">Fontes</a>
 <a href="https://silvioalbqrq.github.io/manual-emissao-dfe/">Manual de Emissão de DFe</a>
 </nav>
-<div class="fine">Análise didática para estudo — conteúdo informativo, não substitui o texto oficial publicado no DOU e no site do CGIBS. Atualizado em 26/12/2026.</div>
+<div class="fine">Análise didática para estudo — conteúdo informativo, não substitui o texto oficial publicado no DOU e no site do CGIBS. Atualizado em 28/12/2026.</div>
 </div></footer>'''
 
 # Ícone próprio da página da IN RFB nº 2.356/2026 (26/12/2026): percentual
@@ -255,7 +255,7 @@ def main():
     n_conj = len([c for c in conjuntos if 'nao-confirmados' not in c['stem']])
     body = f'''
 <div class="hero"><div>
-<p class="eyebrow">Publicado para estudo · Atualizado em 26/12/2026</p>
+<p class="eyebrow">Publicado para estudo · Atualizado em 28/12/2026</p>
 <h1>Atos Conjuntos e Técnicos RFB/CGIBS — e as demais normas da Reforma Tributária</h1>
 <p class="lead">Análise didática e detalhada, para estudo e leitura posterior, dos
 <strong>Atos Conjuntos RFB/CGIBS nº 1 a 27</strong> e dos <strong>Atos Técnicos
@@ -337,7 +337,7 @@ nº 17 não é o Ato Conjunto nº 17 nem o Ato Técnico Conjunto nº 17.</p>
 </section>
 
 <section id="outras-normas">
-<p class="sec-eyebrow">Varredura por data no Normas da Receita · novembro–dezembro/2026 · incluídas em 25/12/2026, IN RFB nº 2.356/2026 em 26/12/2026</p>
+<p class="sec-eyebrow">Varredura por data no Normas da Receita · novembro–dezembro/2026 · incluídas em 25/12/2026, IN RFB nº 2.356/2026 em 26/12/2026, análise da IN RFB nº 2.353/2026 aprofundada em 28/12/2026</p>
 <h2 class="sec">Outras normas da Reforma Tributária</h2>
 <p class="sec-sub">Normas de outras espécies — decreto, resolução do CGIBS,
 medida provisória, instrução normativa, atos declaratórios e portarias da
@@ -345,7 +345,8 @@ Receita e do Ministério da Fazenda — localizadas na consulta por data do
 sistema <strong>Normas da Receita Federal</strong> (novembro e dezembro de
 2026) e incluídas em 25/12/2026 por fazerem referência à Reforma Tributária —
 mais a IN RFB nº 2.356/2026 (retenções de IR e CSLL), incluída em 26/12/2026
-a pedido de Silvio. Não são Atos Conjuntos, Atos Técnicos Conjuntos nem Portarias Conjuntas e
+a pedido de Silvio, e a análise aprofundada da IN RFB nº 2.353/2026 (Dirbi),
+de 28/12/2026, também a pedido dele, com card na aba Normas do HubFiscal. Não são Atos Conjuntos, Atos Técnicos Conjuntos nem Portarias Conjuntas e
 não entram nos contadores das demais seções. Normas sem referência à reforma
 ficaram fora; atos internos de governança do CGIBS e normas de transição
 apenas consequencial ficaram registrados como fila nas
