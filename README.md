@@ -1,6 +1,6 @@
 # Atos Conjuntos e Técnicos, Portarias Conjuntas, Outras Normas e Notas Técnicas da Reforma Tributária — análise didática
 
-Atualizado em 26/12/2026.
+Atualizado em 28/12/2026.
 
 Site de estudo, no mesmo visual do
 [Manual de Emissão de DFe](https://silvioalbqrq.github.io/manual-emissao-dfe/),
@@ -9,7 +9,9 @@ com análise didática e detalhada, para leitura posterior, de:
 - **Atos Conjuntos RFB/CGIBS**, desde o nº 1, de 22/12/2025, até o nº 27, de
   22/12/2026, conforme a lista oficial do CGIBS consultada em 24/12/2026.
   Os nº 24 a 27 foram publicados no CGIBS em 23/12/2026; do nº 26, a lista
-  traz a ementa oficial, mas o texto integral ainda não foi localizado.
+  traz a ementa oficial sem PDF linkado, e o texto integral foi localizado
+  no DOU, edição extra C de 23/12/2026, com a página completada em
+  28/12/2026.
 - **Atos Técnicos Conjuntos RFB/CGIBS** (e variantes com SUFIS, SUANA e
   SUARA/DIRETORIA-EXECUTIVA), desde o nº 1, de 31/07/2026, até o nº 17, de
   17/12/2026.
@@ -110,9 +112,10 @@ dos atos normativos.
 
 ## Ressalvas
 
-- Conteúdo informativo, atualizado em 26/12/2026. Não substitui o texto
+- Conteúdo informativo, atualizado em 28/12/2026. Não substitui o texto
   oficial do DOU/CGIBS, a análise do contador nem a orientação da
   administração tributária.
-- Lacuna registrada na página do nº 26: texto integral ainda não localizado
-  em 24/12/2026 (análise só com a ementa oficial). Divergências de data de
+- A lacuna da página do nº 26 (análise só com a ementa oficial em
+  24/12/2026) foi fechada em 28/12/2026 com o texto integral do DOU, edição
+  extra C de 23/12/2026. Divergências de data de
   publicação de alguns atos, marcadas onde ocorrem.

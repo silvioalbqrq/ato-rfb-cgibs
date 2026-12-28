@@ -1,5 +1,25 @@
 # Histórico de alterações
 
+## 28/12/2026 — Texto integral do Ato Conjunto RFB/CGIBS nº 26/2026
+
+- Localizado na verificação diária de 28/12/2026 o texto integral do Ato
+  Conjunto RFB/CGIBS nº 26, de 22/12/2026, no DOU, edição extra C de
+  23/12/2026 — a lista do CGIBS trazia só a ementa, sem PDF linkado, e a
+  página registrava a lacuna desde 24/12/2026. Com autorização expressa de
+  Silvio, a página foi completada e datada de 28/12/2026 no padrão das
+  demais análises: suspensão de CBS/IBS no fornecimento e na importação de
+  hidrocarbonetos líquidos não combustíveis, inclusive nafta, adquiridos
+  por central petroquímica habilitada (ato declaratório executivo conjunto,
+  autorização vigente da ANP, balanço de massa mensal, uso como insumo em
+  6 meses; desvio obriga recolher com juros e multa de mora desde a
+  aquisição, pelo regime da destinação efetiva). Vigência na publicação,
+  efeitos para fatos geradores a partir de 01/01/2027 no texto, relidos com
+  o marco de cobrança de 01/03/2027 e a exceção do Simples puro até
+  28/02/2027. Sem menção a Simples Nacional/DAS e sem efeito direto no
+  caso. Avisos de lacuna retirados da página, das fontes, da linha do
+  tempo, do README e da página do nº 27. Contadores inalterados
+  (27/17/07/12/17).
+
 ## 28/12/2026 — Complemento da análise da IN RFB nº 2.353/2026 após comparação externa
 
 - A pedido de Silvio, a análise da IN RFB nº 2.353/2026 foi comparada com

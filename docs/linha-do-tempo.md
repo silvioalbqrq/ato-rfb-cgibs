@@ -1,7 +1,8 @@
 # Linha do tempo — as séries do site
 
 Datas dos atos conforme as listas oficiais do CGIBS consultadas em
-25/12/2026. A data do ato não é necessariamente a data de publicação no DOU
+25/12/2026, com o texto integral do Ato Conjunto nº 26/2026 conferido no
+DOU em 28/12/2026. A data do ato não é necessariamente a data de publicação no DOU
 nem a de disponibilização no site do CGIBS — cada página traz a ficha
 completa. Voltar ao [início](index.html).
 
@@ -34,7 +35,7 @@ completa. Voltar ao [início](index.html).
 | nº 23 | 18/12/2026 | Base de cálculo nos seguros |
 | nº 24 | 22/12/2026 | Habilitação para suspensão de CBS/IBS na exportação indireta |
 | nº 25 | 22/12/2026 | Valor de mercado de imóvel: percentuais sobre o valor de referência |
-| nº 26 | 22/12/2026 | Suspensão de CBS/IBS em hidrocarbonetos para centrais petroquímicas (ementa oficial; texto integral a localizar) |
+| nº 26 | 22/12/2026 | Suspensão de CBS/IBS em hidrocarbonetos para centrais petroquímicas habilitadas |
 | nº 27 | 22/12/2026 | Cronograma de documentos: Simples puro e alíneas "e" a "g" em 01/03/2027 |
 
 ## Atos Técnicos Conjuntos RFB/CGIBS

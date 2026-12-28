@@ -1,6 +1,7 @@
 # Fontes consultadas
 
-Consulta realizada em **25/12/2026**. Voltar ao [início](index.html).
+Consulta realizada em **25/12/2026**, atualizada em **28/12/2026** com o
+texto integral do Ato Conjunto nº 26/2026 no DOU. Voltar ao [início](index.html).
 
 ## Listas oficiais — ponto de partida de todas as páginas
 
@@ -8,7 +9,9 @@ Consulta realizada em **25/12/2026**. Voltar ao [início](index.html).
    publicação/disponibilização de cada Ato Conjunto RFB/CGIBS, do nº 1
    (22/12/2025) ao nº 27 (22/12/2026, publicado no CGIBS em 23/12/2026) na
    consulta de 25/12/2026. Para o nº 26, a lista traz a ementa, mas sem PDF
-   linkado do texto integral nessa consulta.
+   linkado do texto integral nessa consulta; o texto integral foi localizado
+   no DOU, edição extra C de 23/12/2026, e conferido em 28/12/2026:
+   https://www.in.gov.br/web/dou/-/ato-conjunto-rfb/cgibs-n-26-de-22-de-dezembro-de-2026-752399083
    https://cgibs.gov.br/atos-conjuntos
 2. **CGIBS — Atos Técnicos Conjuntos.** Lista oficial dos Atos Técnicos
    Conjuntos nº 1 (31/07/2026) a nº 17 (17/12/2026, publicado no CGIBS em
@@ -132,9 +135,9 @@ Consulta realizada em **25/12/2026**. Voltar ao [início](index.html).
   análise prévia conferida contra ele; quando uma data de DOU veio de fonte
   secundária, a página mantém a ressalva.
 - **Sem inventar:** o que o ato diz, o que ele não regula e o que segue em
-  aberto estão separados em cada página. Lacunas conhecidas em 25/12/2026:
-  texto integral do Ato Conjunto nº 26 ainda não localizado (só a ementa
-  oficial na lista); ementas de alguns Atos Técnicos Conjuntos ausentes da
+  aberto estão separados em cada página. Lacunas conhecidas em 25/12/2026,
+  com a do Ato Conjunto nº 26 fechada em 28/12/2026 pelo texto integral no
+  DOU (edição extra C de 23/12/2026): ementas de alguns Atos Técnicos Conjuntos ausentes da
   lista do CGIBS; datas de DOU das Portarias Conjuntas MF/CGIBS nº 14, 16 e
   17/2026 não confirmadas diretamente (a do nº 7 consta do DOU de
   30/04/2026); números 4, 5, 8 a 11 e 13 das portarias conjuntas não

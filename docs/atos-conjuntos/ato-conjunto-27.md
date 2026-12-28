@@ -65,7 +65,7 @@ Pelo Ato nº 4/2026 alterado pelo Ato nº 7/2026, conforme a análise das págin
 
 ## 6. Relação com outros atos
 
-Altera o Ato Conjunto nº 4/2026, na mesma linha do Ato Conjunto nº 7/2026 (que tinha dividido o Simples em duas datas). Dialoga com o Ato nº 12/2026 (regras de emissão dos documentos) e com o Programa de Conformidade (Atos nº 5 e 9/2026), prorrogado até 28/02/2027 segundo o Comunicado Conjunto. Publicado no mesmo lote de 22/12/2026 dos Atos Conjuntos nº 24, 25 e 26/2026 — com o que a lacuna dos nº 24 a 26 registrada neste site em 23/12/2026 ficou resolvida quanto à existência e às ementas (o texto integral do nº 26 segue a localizar).
+Altera o Ato Conjunto nº 4/2026, na mesma linha do Ato Conjunto nº 7/2026 (que tinha dividido o Simples em duas datas). Dialoga com o Ato nº 12/2026 (regras de emissão dos documentos) e com o Programa de Conformidade (Atos nº 5 e 9/2026), prorrogado até 28/02/2027 segundo o Comunicado Conjunto. Publicado no mesmo lote de 22/12/2026 dos Atos Conjuntos nº 24, 25 e 26/2026 — com o que a lacuna dos nº 24 a 26 registrada neste site em 23/12/2026 ficou resolvida quanto à existência e às ementas (o texto integral do nº 26, então só pela ementa, foi localizado no DOU, edição extra C de 23/12/2026, e a página dele foi completada em 28/12/2026).
 
 ## 7. Checklist prático
 
