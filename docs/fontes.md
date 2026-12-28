@@ -84,7 +84,17 @@ texto integral do Ato Conjunto nº 26/2026 no DOU. Voltar ao [início](index.htm
    26/12/2026, a pedido de Silvio, a partir de análise preparada na mesma
    data; a URL oficial exata do texto integral é lacuna registrada na
    página, e o início prático da regra nova (01/01/2027 no texto da IN,
-   provavelmente 01/03/2027 pelo novo calendário) segue a confirmar. Fila registrada, sem
+   provavelmente 01/03/2027 pelo novo calendário) segue a confirmar. Em
+   28/12/2026, a pedido de Silvio, entrou também o Parecer Cosit
+   nº 23/2026, de 28/10/2026 (Boletim de Serviço da RFB de 16/12/2026,
+   seção 1, página 29): interpretação oficial de que débitos e créditos
+   de CBS não se compensam com outros tributos federais, nem de ofício,
+   ressalvadas as exceções da LC nº 214/2025, entre elas o crédito
+   escritural de PIS/Cofins via pedido de utilização de crédito da
+   IN RFB nº 2.355/2026 — norma sem página própria neste site até
+   28/12/2026, lacuna registrada. A seção passou a 13 normas. Consulta
+   oficial em 28/12/2026:
+   https://normas.receita.fazenda.gov.br/sijut2consulta/link.action?idAto=155173 Fila registrada, sem
    análise neste site por ora: atos internos de governança do CGIBS de
    novembro–dezembro/2026 (Resoluções CGIBS nº 19 a 22 e 24, Portarias
    CGIBS nº 12, 13 e 15 e Portarias CGIBS/DIREX nº 5 a 8/2026), o

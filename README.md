@@ -37,8 +37,12 @@ com análise didática e detalhada, para leitura posterior, de:
   nº 10/2026. Em 26/12/2026, a pedido de Silvio, entrou também a IN RFB
   nº 2.356/2026 (retenções de IR e CSLL, fim da retenção conjunta de
   4,65%), que havia ficado fora da varredura por ser de transição
-  consequencial. Seção própria, fora dos contadores das séries; normas sem
-  referência à reforma ficaram fora e atos internos do CGIBS ficaram como
+  consequencial. Em 28/12/2026, a pedido de Silvio, entrou também o Parecer
+  Cosit nº 23/2026 (CBS não compensa com outros tributos federais, nem de
+  ofício; exceção do crédito escritural de PIS/Cofins via PUC da IN RFB
+  nº 2.355/2026), levando a seção a 13 normas. Seção própria, fora dos
+  contadores das séries; normas sem referência à
+  reforma ficaram fora e atos internos do CGIBS ficaram como
   fila registrada nas fontes.
 - **Notas Técnicas da Reforma Tributária**, incluídas em 25/12/2026 a partir
   da lista do Portal da NF-e indicada por Silvio e dos portais dos demais

@@ -1,5 +1,30 @@
 # Histórico de alterações
 
+## 28/12/2026 — Parecer Cosit nº 23/2026 em Outras normas
+
+- A pedido de Silvio, entrou na seção "Outras normas da Reforma
+  Tributária" o Parecer Cosit nº 23, de 28/10/2026 (Boletim de Serviço
+  da RFB de 16/12/2026, seção 1, página 29), datado de 28/12/2026:
+  interpretação oficial da Receita, para subsidiar a atualização da
+  IN RFB nº 2.055/2021, de que a CBS é sistema fechado na
+  LC nº 214/2025 — débito de CBS só compensa com crédito da própria
+  CBS, crédito de CBS não paga outro tributo federal, sem compensação
+  de ofício nos dois sentidos e com declaração fora das hipóteses
+  considerada não declarada. Exceções da própria lei complementar,
+  incluindo o crédito escritural de PIS/Cofins extinguindo débito de
+  CBS pelo pedido de utilização de crédito (PUC) da IN RFB
+  nº 2.355/2026, inclusive reconhecido judicialmente; indébito judicial
+  de PIS/Cofins não paga CBS. Sem efeito direto no Simples puro; só
+  encosta no saldo credor de PIS/Cofins ainda em aberto. Contador de
+  Outras normas 12 → 13 (demais 27/17/07/17). Lacunas registradas:
+  análise salva anterior não localizada nos arquivos do caso, página
+  conferida contra a ementa oficial; IN RFB nº 2.355/2026 sem página
+  própria neste site, com a relação descrita na página do parecer e
+  nas fontes; grafia divergente do decreto do Regulamento da CBS num
+  trecho da ementa oficial (nº 12.055/2026) contra os dispositivos
+  legais (nº 12.955/2026). Sem card novo no HubFiscal e sem alteração
+  no site das Resoluções CGSN, conforme o pedido.
+
 ## 28/12/2026 — Detalhamento da NT 2025.002-RTC v1.62
 
 - A pedido de Silvio, a partir de post sobre a v1.62, a página da NT

@@ -53,5 +53,15 @@ Siglas usadas nas análises. Voltar ao [início](index.html).
   A IN RFB nº 2.356/2026 a extingue e deixa IR (1% ou 1,5%) mais CSLL de
   1% (código 5987); a data prática da troca segue a confirmar pelo novo
   calendário (provavelmente 01/03/2027).
+- **Compensação de CBS** — na interpretação do Parecer Cosit nº 23/2026
+  (incluído neste site em 28/12/2026), débito de CBS só se extingue por
+  compensação com crédito da própria CBS, e crédito de CBS só quita
+  débito de CBS, sem compensação cruzada com outros tributos federais,
+  nem de ofício; declaração fora das exceções da LC nº 214/2025 é
+  considerada não declarada.
+- **PUC** — pedido de utilização de crédito: via, regulamentada pela
+  IN RFB nº 2.355/2026, para o crédito escritural remanescente de
+  PIS/Cofins extinguir débito de CBS (art. 378, III, da LC
+  nº 214/2025); indébito judicial de PIS/Cofins não paga CBS.
 - **Split Payment** — recolhimento do IBS/CBS no momento do pagamento da
   operação, por meio da Plataforma Pública do Split Payment.
