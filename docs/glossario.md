@@ -60,8 +60,14 @@ Siglas usadas nas análises. Voltar ao [início](index.html).
   nem de ofício; declaração fora das exceções da LC nº 214/2025 é
   considerada não declarada.
 - **PUC** — pedido de utilização de crédito: via, regulamentada pela
-  IN RFB nº 2.355/2026, para o crédito escritural remanescente de
-  PIS/Cofins extinguir débito de CBS (art. 378, III, da LC
-  nº 214/2025); indébito judicial de PIS/Cofins não paga CBS.
+  IN RFB nº 2.355/2026 (página incluída neste site em 28/12/2026),
+  para o crédito escritural remanescente de PIS/Cofins extinguir
+  débito de CBS (art. 378, III, da LC nº 214/2025); indébito judicial
+  de PIS/Cofins não paga CBS. Protocolar não extingue o débito: a
+  utilização só vem após o deferimento, pela apuração assistida.
+- **IN RFB nº 2.055/2021** — norma geral da Receita Federal sobre
+  restituição, compensação, ressarcimento e reembolso de tributos
+  federais (página incluída neste site em 28/12/2026); foi nela que
+  a IN RFB nº 2.355/2026 inseriu o PUC, nos arts. 56-A a 56-F.
 - **Split Payment** — recolhimento do IBS/CBS no momento do pagamento da
   operação, por meio da Plataforma Pública do Split Payment.

@@ -347,7 +347,7 @@ nº 17 não é o Ato Conjunto nº 17 nem o Ato Técnico Conjunto nº 17.</p>
 </section>
 
 <section id="outras-normas">
-<p class="sec-eyebrow">Varredura por data no Normas da Receita · novembro–dezembro/2026 · incluídas em 25/12/2026, IN RFB nº 2.356/2026 em 26/12/2026, análise da IN RFB nº 2.353/2026 aprofundada e Parecer Cosit nº 23/2026 em 28/12/2026</p>
+<p class="sec-eyebrow">Varredura por data no Normas da Receita · novembro–dezembro/2026 · incluídas em 25/12/2026, IN RFB nº 2.356/2026 em 26/12/2026, análise da IN RFB nº 2.353/2026 aprofundada, Parecer Cosit nº 23/2026, IN RFB nº 2.055/2021 e IN RFB nº 2.355/2026 em 28/12/2026</p>
 <h2 class="sec">Outras normas da Reforma Tributária</h2>
 <p class="sec-sub">Normas de outras espécies — decreto, resolução do CGIBS,
 medida provisória, instrução normativa, atos declaratórios e portarias da
@@ -358,7 +358,9 @@ mais a IN RFB nº 2.356/2026 (retenções de IR e CSLL), incluída em 26/12/2026
 a pedido de Silvio, a análise aprofundada da IN RFB nº 2.353/2026 (Dirbi),
 de 28/12/2026, também a pedido dele, com card na aba Normas do HubFiscal, e
 o Parecer Cosit nº 23/2026 (CBS não compensa com outros tributos federais),
-incluído em 28/12/2026 a pedido dele. Não são Atos Conjuntos, Atos Técnicos Conjuntos nem Portarias Conjuntas e
+a IN RFB nº 2.055/2021 (restituição, compensação, ressarcimento e reembolso)
+e a IN RFB nº 2.355/2026 (PUC do saldo de PIS/Cofins contra a CBS), incluídos
+em 28/12/2026 a pedido dele. Não são Atos Conjuntos, Atos Técnicos Conjuntos nem Portarias Conjuntas e
 não entram nos contadores das demais seções. Normas sem referência à reforma
 ficaram fora; atos internos de governança do CGIBS e normas de transição
 apenas consequencial ficaram registrados como fila nas

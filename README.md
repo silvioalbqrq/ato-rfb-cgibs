@@ -40,7 +40,10 @@ com análise didática e detalhada, para leitura posterior, de:
   consequencial. Em 28/12/2026, a pedido de Silvio, entrou também o Parecer
   Cosit nº 23/2026 (CBS não compensa com outros tributos federais, nem de
   ofício; exceção do crédito escritural de PIS/Cofins via PUC da IN RFB
-  nº 2.355/2026), levando a seção a 13 normas. Seção própria, fora dos
+  nº 2.355/2026) e, ainda em 28/12/2026, a IN RFB nº 2.055/2021
+  (restituição, compensação, ressarcimento e reembolso) com a sua
+  atualização localizada, a IN RFB nº 2.355/2026 (PUC do saldo de
+  PIS/Cofins contra a CBS), levando a seção a 15 normas. Seção própria, fora dos
   contadores das séries; normas sem referência à
   reforma ficaram fora e atos internos do CGIBS ficaram como
   fila registrada nas fontes.

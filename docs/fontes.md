@@ -91,8 +91,20 @@ texto integral do Ato Conjunto nº 26/2026 no DOU. Voltar ao [início](index.htm
    de CBS não se compensam com outros tributos federais, nem de ofício,
    ressalvadas as exceções da LC nº 214/2025, entre elas o crédito
    escritural de PIS/Cofins via pedido de utilização de crédito da
-   IN RFB nº 2.355/2026 — norma sem página própria neste site até
-   28/12/2026, lacuna registrada. A seção passou a 13 normas. Consulta
+   IN RFB nº 2.355/2026. Ainda em 28/12/2026, a pedido de Silvio,
+   entraram também a IN RFB nº 2.055, de 06/12/2021 (DOU de 08/12/2021;
+   restituição, compensação, ressarcimento e reembolso no âmbito da
+   Receita Federal), com a atualização localizada da IN RFB
+   nº 2.355, de 04/12/2026 (DOU de 11/12/2026, Seção 1, Edição Extra
+   nº 233, página 15), que criou o PUC nos arts. 56-A a 56-F da
+   IN nº 2.055/2021 e ajustou os arts. 1º, 109, 110, 115, 116, 118,
+   119, 140, 146, 151 e 154-A — página da IN nº 2.355/2026 criada a
+   partir de análise salva de 12/12/2026 conferida contra fontes
+   oficiais, fechando a lacuna registrada na inclusão do parecer.
+   Nenhuma outra atualização da IN nº 2.055/2021 foi afirmada sem
+   fonte oficial, e a URL oficial exata do texto integral da
+   IN nº 2.355/2026 segue como lacuna registrada na página dela.
+   A seção passou a 15 normas. Consulta
    oficial em 28/12/2026:
    https://normas.receita.fazenda.gov.br/sijut2consulta/link.action?idAto=155173 Fila registrada, sem
    análise neste site por ora: atos internos de governança do CGIBS de

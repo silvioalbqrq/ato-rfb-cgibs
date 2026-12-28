@@ -1,5 +1,31 @@
 # Histórico de alterações
 
+## 28/12/2026 — IN RFB nº 2.055/2021 e IN RFB nº 2.355/2026 em Outras normas
+
+- A pedido de Silvio, depois do Parecer Cosit nº 23/2026, entraram na
+  seção "Outras normas da Reforma Tributária", datadas de 28/12/2026:
+  a IN RFB nº 2.055, de 06/12/2021 (DOU de 08/12/2021; restituição,
+  compensação, ressarcimento e reembolso no âmbito da Receita
+  Federal) e a sua atualização localizada, a IN RFB nº 2.355, de
+  04/12/2026 (DOU de 11/12/2026, Seção 1, Edição Extra nº 233,
+  página 15), que criou o Pedido de Utilização de Créditos (PUC) do
+  saldo escritural de PIS/Cofins de 31/12/2026 contra a CBS, nos
+  arts. 56-A a 56-F da IN nº 2.055/2021, e ajustou os arts. 1º, 109,
+  110, 115, 116, 118, 119, 140, 146, 151 e 154-A. Página da
+  IN nº 2.355/2026 a partir de análise salva de 12/12/2026 conferida
+  contra fontes oficiais, fechando a lacuna registrada na inclusão
+  do parecer; referências cruzadas entre as três páginas atualizadas
+  na mesma data. Sem efeito direto no Simples puro; só encosta no
+  saldo credor de PIS/Cofins ainda em aberto. Contador de Outras
+  normas 13 → 15 (demais 27/17/07/17). Lacunas registradas: URL
+  oficial exata do texto integral da IN nº 2.355/2026 não localizada
+  nesta inclusão; texto consolidado da IN nº 2.055/2021 a conferir
+  no sistema Normas da Receita, sem outra atualização afirmada sem
+  fonte oficial; créditos de PIS/Cofins de janeiro e fevereiro de
+  2027 diante da data de corte e do marco de 01/03/2027 a confirmar
+  em ato de ajuste da Receita. Card novo tipo norma no HubFiscal
+  para a IN nº 2.055/2021, na sub-aba de 2021.
+
 ## 28/12/2026 — Parecer Cosit nº 23/2026 em Outras normas
 
 - A pedido de Silvio, entrou na seção "Outras normas da Reforma

@@ -82,8 +82,8 @@ tributária (STN/SOF, RFB/PGFN/MF e STN/RFB/MF).
 Espécies diferentes das três séries acima, incluídas neste site em
 25/12/2026 a partir da consulta por data do sistema Normas da Receita
 Federal — mais a IN RFB nº 2.356/2026, incluída em 26/12/2026, e o Parecer
-Cosit nº 23/2026, incluído em 28/12/2026, ambos a pedido de Silvio. Data =
-publicação.
+Cosit nº 23/2026, a IN RFB nº 2.055/2021 e a IN RFB nº 2.355/2026, incluídos
+em 28/12/2026, todos a pedido de Silvio. Data = publicação.
 
 | Norma | Data | Tema em uma linha |
 |---|---|---|
@@ -95,7 +95,9 @@ publicação.
 | Portaria MF nº 3.543/2026 | 30/11/2026 | Alíquotas específicas da CBS sobre combustíveis, efeitos em 01/03/2027 |
 | Decreto nº 13.194/2026 | 02/12/2026 | Revisão do Regulamento da CBS (Decreto nº 12.955/2026) |
 | Resolução CGIBS nº 23/2026 | 02/12/2026 | Revisão do Regulamento do IBS (Resolução CGIBS nº 6/2026) |
+| IN RFB nº 2.055/2021 | 08/12/2021 | Restituição, compensação, ressarcimento e reembolso na Receita Federal; atualização do PUC em 2026 (incluída em 28/12/2026) |
 | IN RFB nº 2.353/2026 | 07/12/2026 | Dirbi ampliada, incluindo a CBS |
+| IN RFB nº 2.355/2026 | 11/12/2026 | PUC: saldo escritural de PIS/Cofins de 31/12/2026 contra a CBS, arts. 56-A a 56-F da IN nº 2.055/2021 (incluída em 28/12/2026) |
 | ADI RFB nº 10/2026 | 16/12/2026 | Crédito presumido de estoque: Simples no regime regular da CBS |
 | IN RFB nº 2.356/2026 | 16/12/2026 | Retenções de IR e CSLL: fim dos 4,65%, CSLL de 1% no código 5987 (incluída em 26/12/2026) |
 | Parecer Cosit nº 23/2026 | 16/12/2026 | CBS não compensa com outros tributos federais; exceção do crédito escritural de PIS/Cofins via PUC (incluído em 28/12/2026) |
