@@ -1,5 +1,22 @@
 # Histórico de alterações
 
+## 28/12/2026 — Declaração de compensação do saldo da retenção de 11% (IN RFB nº 2.055/2021)
+
+- A pedido de Silvio, a seção dos 11% da página da IN RFB
+  nº 2.055/2021 ganhou, datado de 28/12/2026, o bloco "Declaração
+  de compensação do saldo (PER/DCOMP Web)", a partir da orientação
+  oficial da Receita Federal consultada na data: tipo de crédito
+  "RETENÇÃO – LEI Nº 9.711/98" (lei que instituiu o regime
+  alterando a Lei nº 8.212/1991), acesso pelo e-CAC, compensação
+  × restituição do saldo após a dedução na DCTFWeb/EFD-Reinf ou
+  GFIP, exceções ao PER/DCOMP Web (PGD PER/DCOMP e formulários
+  Anexo I/IV em falha comprovada do sistema), art. 67 (compensação
+  formalizada depois dos cinco anos se a restituição foi pedida no
+  prazo) e as duas formulações oficiais coexistentes do marco
+  inicial do prazo de cinco anos, sem tratar uma como definitiva,
+  com conferência com o contador. Item novo no checklist.
+  Contadores inalterados (27/17/07/15/17).
+
 ## 28/12/2026 — Complemento dos 11% na página da IN RFB nº 2.055/2021
 
 - A pedido de Silvio, a página da IN RFB nº 2.055/2021 ganhou, datada
