@@ -1,5 +1,29 @@
 # Histórico de alterações
 
+## 28/12/2026 — Complemento dos 11% na página da IN RFB nº 2.055/2021
+
+- A pedido de Silvio, a página da IN RFB nº 2.055/2021 ganhou, datada
+  de 28/12/2026, seção própria sobre a retenção previdenciária de
+  11% na cessão de mão de obra e na empreitada (art. 31 da
+  Lei nº 8.212/1991): compensação fora do eSocial e dedução na
+  DCTFWeb no eSocial (arts. 90 e 91), restituição do valor não
+  compensado (arts. 32, 33 e 35), destaque na nota e declaração em
+  EFD-Reinf ou GFIP em competências antigas, pedido por PER/DCOMP
+  ou PER/DCOMP Web para quem está no eSocial e prazo de cinco anos
+  do vencimento do recolhimento, pela orientação oficial da
+  Receita. Registrado que a retenção em si, os serviços alcançados
+  e as dispensas estão na IN RFB nº 2.110/2022, arts. 108 a 130,
+  sem reproduzir a lista nesta página. Efeito no Simples sem
+  presumir enquadramento: Anexo IV sofre a retenção nos serviços
+  dos arts. 111 e 112 (art. 166), demais optantes não (art. 167),
+  e contratante do Simples não fica liberada de reter (art. 133);
+  no caso, Anexo III derivado ainda a confirmar pelo contador.
+  Contadores inalterados (27/17/07/15/17). Lacuna registrada: URL
+  oficial exata do texto consolidado da IN RFB nº 2.110/2022 não
+  localizada nesta inclusão, a conferir no sistema Normas da
+  Receita. Descrição do card da IN nº 2.055/2021 no HubFiscal
+  atualizada para mencionar os 11%.
+
 ## 28/12/2026 — IN RFB nº 2.055/2021 e IN RFB nº 2.355/2026 em Outras normas
 
 - A pedido de Silvio, depois do Parecer Cosit nº 23/2026, entraram na
