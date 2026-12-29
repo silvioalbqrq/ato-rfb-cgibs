@@ -104,7 +104,18 @@ texto integral do Ato Conjunto nº 26/2026 no DOU. Voltar ao [início](index.htm
    Nenhuma outra atualização da IN nº 2.055/2021 foi afirmada sem
    fonte oficial, e a URL oficial exata do texto integral da
    IN nº 2.355/2026 segue como lacuna registrada na página dela.
-   A seção passou a 15 normas. Consulta
+   Ainda em 28/12/2026, a pedido de Silvio, entrou também a Súmula
+   Carf nº 250, aprovada em 14/09/2026 no lote nº 246 a 253, com ata
+   no DOU de 21/09/2026, Seção 1, página 31, em vigor desde
+   21/09/2026: o art. 62 da Lei nº 4.502/1964 obriga o adquirente a
+   verificar os elementos substanciais do documento fiscal quando o
+   crédito fiscal incentivado depende de requisito do fornecedor, da
+   classificação fiscal ou de regime específico, inclusive
+   Ex-Tarifário. Não é norma da Reforma Tributária e não trata de
+   IBS/CBS; a inclusão é por indicação expressa, fora do critério da
+   reforma, como a IN RFB nº 2.356/2026. Fonte oficial consultada em
+   28/12/2026: https://www.gov.br/carf/pt-br/jurisprudencia/sumulas-carf
+   A seção passou a 16 normas. Consulta
    oficial em 28/12/2026:
    https://normas.receita.fazenda.gov.br/sijut2consulta/link.action?idAto=155173 Fila registrada, sem
    análise neste site por ora: atos internos de governança do CGIBS de

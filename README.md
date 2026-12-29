@@ -43,7 +43,12 @@ com análise didática e detalhada, para leitura posterior, de:
   nº 2.355/2026) e, ainda em 28/12/2026, a IN RFB nº 2.055/2021
   (restituição, compensação, ressarcimento e reembolso) com a sua
   atualização localizada, a IN RFB nº 2.355/2026 (PUC do saldo de
-  PIS/Cofins contra a CBS), levando a seção a 15 normas. Seção própria, fora dos
+  PIS/Cofins contra a CBS) e, ainda em 28/12/2026, a Súmula Carf
+  nº 250 (dever do adquirente de verificar os elementos substanciais do
+  documento fiscal no crédito incentivado, art. 62 da Lei
+  nº 4.502/1964), incluída por indicação expressa e fora do critério da
+  reforma, pois não trata de IBS/CBS, levando a seção a 16 normas.
+  Seção própria, fora dos
   contadores das séries; normas sem referência à
   reforma ficaram fora e atos internos do CGIBS ficaram como
   fila registrada nas fontes.

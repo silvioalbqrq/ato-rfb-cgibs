@@ -82,14 +82,17 @@ tributária (STN/SOF, RFB/PGFN/MF e STN/RFB/MF).
 Espécies diferentes das três séries acima, incluídas neste site em
 25/12/2026 a partir da consulta por data do sistema Normas da Receita
 Federal — mais a IN RFB nº 2.356/2026, incluída em 26/12/2026, e o Parecer
-Cosit nº 23/2026, a IN RFB nº 2.055/2021 e a IN RFB nº 2.355/2026, incluídos
-em 28/12/2026, todos a pedido de Silvio. Data = publicação.
+Cosit nº 23/2026, a IN RFB nº 2.055/2021, a IN RFB nº 2.355/2026 e a
+Súmula Carf nº 250, incluídos em 28/12/2026, todos a pedido de Silvio —
+a súmula fora do critério da reforma, pois não trata de IBS/CBS.
+Data = publicação.
 
 | Norma | Data | Tema em uma linha |
 |---|---|---|
 | Medida Provisória nº 1.399/2026 | 04/11/2026 | Alíquotas do Imposto Seletivo para 2027, regime gradual |
 | Portaria RFB nº 754/2026 | 09/11/2026 | Interoperabilidade de dados do ambiente nacional (LC nº 214/2025) |
 | Portaria Cotec nº 342/2026 | 13/11/2026 | Calculadora de Tributos em código aberto (regime regular e Simples) |
+| Súmula Carf nº 250 | 21/09/2026 | Adquirente verifica elementos substanciais do documento fiscal no crédito incentivado, art. 62 da Lei nº 4.502/1964; fora da reforma, incluída em 28/12/2026 |
 | Portaria RFB nº 763/2026 | 23/11/2026 | Piloto RTC-CBS aberto a qualquer CNPJ |
 | ADE Cocad nº 96/2026 | 30/11/2026 | Natureza jurídica 413-8: pessoas físicas contribuintes da CBS e do IBS |
 | Portaria MF nº 3.543/2026 | 30/11/2026 | Alíquotas específicas da CBS sobre combustíveis, efeitos em 01/03/2027 |

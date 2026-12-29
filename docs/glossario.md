@@ -69,5 +69,12 @@ Siglas usadas nas análises. Voltar ao [início](index.html).
   restituição, compensação, ressarcimento e reembolso de tributos
   federais (página incluída neste site em 28/12/2026); foi nela que
   a IN RFB nº 2.355/2026 inseriu o PUC, nos arts. 56-A a 56-F.
+- **Súmula Carf nº 250** — enunciado do Carf aprovado em 14/09/2026
+  e em vigor desde 21/09/2026 (incluído neste site em 28/12/2026, fora
+  do critério da reforma): o art. 62 da Lei nº 4.502/1964 obriga o
+  adquirente a verificar também os elementos substanciais do documento
+  fiscal quando o crédito fiscal incentivado depende de requisito do
+  fornecedor, da classificação fiscal ou de regime específico,
+  inclusive Ex-Tarifário. Não trata de IBS/CBS.
 - **Split Payment** — recolhimento do IBS/CBS no momento do pagamento da
   operação, por meio da Plataforma Pública do Split Payment.

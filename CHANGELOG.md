@@ -1,5 +1,25 @@
 # Histórico de alterações
 
+## 28/12/2026 — Súmula Carf nº 250 em Outras normas
+
+- A pedido de Silvio, entrou em "Outras normas" a página da Súmula
+  Carf nº 250, aprovada em 14/09/2026 no lote nº 246 a 253, ata no
+  DOU de 21/09/2026, Seção 1, página 31, em vigor desde 21/09/2026,
+  conferida na página oficial Súmulas CARF: o art. 62 da Lei
+  nº 4.502/1964 impõe ao adquirente verificar não só a regularidade
+  formal do documento fiscal, mas os elementos substanciais, quando
+  o crédito fiscal incentivado depende de requisito do fornecedor,
+  da classificação fiscal ou de regime específico, inclusive
+  Ex-Tarifário. Registrado expressamente na página, nas fontes, na
+  linha do tempo, no glossário e na inicial que não é norma da
+  Reforma Tributária, não trata de IBS/CBS e não tem efeito direto
+  no Simples puro; inclusão por indicação expressa, fora do critério
+  da reforma, como a IN RFB nº 2.356/2026. Card na aba Normas do
+  HubFiscal (anoPublicacao 2026). Contadores: 27/17/07/16/17 (Outras
+  normas 15 → 16). Lacuna registrada: ato específico de efeito
+  vinculante perante toda a administração tributária federal não
+  confirmado na fonte oficial consultada.
+
 ## 28/12/2026 — Declaração de compensação do saldo da retenção de 11% (IN RFB nº 2.055/2021)
 
 - A pedido de Silvio, a seção dos 11% da página da IN RFB
