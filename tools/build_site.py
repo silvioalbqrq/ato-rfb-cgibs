@@ -372,12 +372,12 @@ apenas consequencial ficaram registrados como fila nas
 </section>
 
 <section id="notas-tecnicas">
-<p class="sec-eyebrow">Portal da NF-e e portais DF-e · incluídas em 25/12/2026, Informes Técnicos e Diversos em 26/12/2026</p>
+<p class="sec-eyebrow">Portal da NF-e e portais DF-e · incluídas em 25/12/2026, Informes Técnicos e Diversos em 26/12/2026, Informe Técnico 2025.002 v1.80 em 29/12/2026</p>
 <h2 class="sec">Notas Técnicas, Informes Técnicos e Diversos</h2>
 <p class="sec-sub">Especificações técnicas dos documentos fiscais eletrônicos —
 leiaute, campos, validações, eventos e tabelas de IBS, CBS e Imposto Seletivo —
 localizadas na lista de Notas Técnicas do <strong>Portal da NF-e</strong>
-e nos portais dos demais DF-e, incluídas em 25/12/2026. Em 26/12/2026, a aba Documentos do Portal da NF-e foi conferida nas opções <strong>Informes Técnicos</strong> e <strong>Diversos</strong>: entraram os informes complementares da reforma e as planilhas de tabelas de Diversos, sem duplicar a página de informes de tabelas. Nota Técnica
+e nos portais dos demais DF-e, incluídas em 25/12/2026. Em 26/12/2026, a aba Documentos do Portal da NF-e foi conferida nas opções <strong>Informes Técnicos</strong> e <strong>Diversos</strong>: entraram os informes complementares da reforma e as planilhas de tabelas de Diversos, sem duplicar a página de informes de tabelas. Em 29/12/2026, o <strong>Informe Técnico 2025.002 v1.80</strong> (tabela cClassTrib, 9 códigos novos, implantação até 04/01/2027) ganhou página própria. Nota Técnica
 não é Ato Conjunto nem Ato Técnico Conjunto: é o documento técnico que os atos
 técnicos aprovam. A numeração se repete por documento — a NT 2026.005 da NF-e
 não é a NT 2026.005 do CT-e. NTs sem referência à reforma ficaram fora, com

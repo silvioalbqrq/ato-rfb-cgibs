@@ -164,6 +164,26 @@ texto integral do Ato Conjunto nº 26/2026 no DOU. Voltar ao [início](index.htm
    https://www.nfe.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=hXzemuyNHW4=
    https://www.nfe.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=/NJarYc9nus=
 
+Em 29/12/2026, o Informe Técnico 2025.002 v1.80, divulgado em
+   23/12/2026, ganhou página própria na seção de Notas Técnicas,
+   Informes e Diversos (contador 17 → 18): 9 códigos `cClassTrib` novos
+   (200057 a 200059, 410038, 410039, 510002, 550030, 550031 e 820010),
+   indicadores alterados em 6 códigos (550024 e 550025 na NF-e, 410029
+   na NFCom, 200015 fora da NFC-e, 200032 fora da DIR e 515001 fora da
+   Duimp), tabela de 173 para 182 códigos (179 vigentes), 18 CST sem
+   mudança e implantação em homologação e produção até 04/01/2027, com
+   tabela oficial consultável na SVRS. Nenhum código novo alcança
+   comércio de marketplace nem oficina 14.01; o marco do Simples puro
+   segue 01/03/2027, com exceção até 28/02/2027. Lacuna registrada: na
+   consulta aberta de 29/12/2026, a lista de Informes Técnicos do
+   Portal da NF-e servia cópia anterior a dezembro de 2026 e a leitura
+   direta do PDF oficial da v1.80 não respondeu; endereços exatos e
+   conteúdo conferidos contra fontes técnicas que declaram leitura do
+   documento oficial, e ato aprovador específico da v1.80 não
+   localizado.
+   https://www.nfe.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=RdNyv0aHySw=
+   https://dfe-portal.svrs.rs.gov.br/DFE/TabelaClassificacaoTributaria
+
 ## Como cada página foi construída
 
 - A **ficha** de cada ato (número, data, ementa, publicação no CGIBS) vem da

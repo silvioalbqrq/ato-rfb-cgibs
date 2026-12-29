@@ -1,5 +1,33 @@
 # Histórico de alterações
 
+## 29/12/2026 — Informe Técnico 2025.002 v1.80 em Notas Técnicas, Informes e Diversos
+
+- Entrou, com página própria datada de 29/12/2026, o Informe Técnico
+  2025.002 versão 1.80, divulgado em 23/12/2026: tabela `cClassTrib`
+  de 173 para 182 códigos (179 vigentes), 18 CST sem mudança, 9
+  códigos novos (200057, 200058 e 200059, automóvel nacional a pessoa
+  com deficiência e com transtorno do espectro autista; 410038,
+  incorporação ao ativo imobilizado pelo fabricante; 410039, extração
+  de bem mineral; 510002, diferimento de insumos agropecuários e
+  aquícolas na importação via Duimp; 550030 e 550031, permanência
+  temporária; 820010, contranota de produtor rural), indicadores
+  alterados em 6 códigos (550024 e 550025 passam a valer na NF-e,
+  410029 na NFCom, 200015 sai da NFC-e, 200032 sai da DIR e 515001
+  sai da Duimp), descrições atualizadas e implantação em homologação
+  e produção até 04/01/2027, com tabela oficial consultável na SVRS.
+  Registrado na página, nas fontes, na linha do tempo, no glossário e
+  na inicial: nenhum código novo alcança comércio de marketplace nem
+  oficina 14.01 e o marco do Simples puro segue 01/03/2027, com
+  exceção até 28/02/2027. Referência cruzada datada na página de
+  informes de tabelas, sem duplicar o conteúdo. Card na aba Normas do
+  HubFiscal (anoPublicacao 2026). Contadores: 27/17/07/16/18 (Notas
+  Técnicas, Informes e Diversos 17 → 18). Lacuna registrada: lista de
+  Informes Técnicos do Portal da NF-e com cópia anterior a dezembro de
+  2026 na consulta aberta e leitura direta do PDF oficial sem
+  resposta em 29/12/2026; conteúdo conferido contra fontes técnicas
+  que declaram leitura do documento oficial e ato aprovador
+  específico da v1.80 não localizado.
+
 ## 29/12/2026 — Complemento “CNPJ técnico” por perfil
 
 - A página do Ato Conjunto RFB/CGIBS nº 6/2026 ganhou, datada de

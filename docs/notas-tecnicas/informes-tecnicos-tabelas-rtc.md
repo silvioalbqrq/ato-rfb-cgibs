@@ -17,7 +17,7 @@ São as tabelas oficiais que dizem qual código usar em cada operação. Sem ela
 
 ## 2. O que determina (detalhado)
 
-- IT 2025.002: tabelas de CST, cClassTrib e crédito presumido do IBS/CBS para os DF-e. A v1.71, aprovada pelo Ato Técnico Conjunto nº 10/2026, trazia 18 CST e 173 cClassTrib segundo conferências convergentes; a v1.80, de 23/12/2026, atualiza códigos com implantação até 04/01/2027.
+- IT 2025.002: tabelas de CST, cClassTrib e crédito presumido do IBS/CBS para os DF-e. A v1.71, aprovada pelo Ato Técnico Conjunto nº 10/2026, trazia 18 CST e 173 cClassTrib segundo conferências convergentes; a v1.80, de 23/12/2026, atualiza códigos com implantação até 04/01/2027. Detalhe da v1.80 em página própria incluída em 29/12/2026: [Informe Técnico 2025.002 v1.80](it-2025-002-v180-cclasstrib.html) — 9 códigos novos (200057 a 200059, 410038, 410039, 510002, 550030, 550031 e 820010), indicadores alterados em 6 códigos e tabela de 173 para 182 códigos, sem alcançar marketplace nem oficina 14.01.
 - IT 2026.001: códigos de meios de pagamento para vinculação nota-pagamento.
 - IT 2026.002 v2.00: tabela de alíquotas da CBS, com 10,4% em 2027 segundo fonte secundária.
 - IT 2026.004: códigos de classificação e lista de NCM do Imposto Seletivo, junto com a NT 2026.013.

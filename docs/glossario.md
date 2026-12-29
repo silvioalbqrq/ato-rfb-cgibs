@@ -8,6 +8,12 @@ Siglas usadas nas análises. Voltar ao [início](index.html).
 - **Ato Técnico Conjunto** — ato que aprova ou ratifica documentação técnica
   (notas técnicas, leiautes, manuais, padrões operacionais). Série própria,
   desde o nº 1, de 31/07/2026; mesmo número não significa mesmo assunto.
+- **cClassTrib** — código de classificação tributária do IBS e da CBS,
+  de seis dígitos (os três primeiros repetem o CST), que detalha o
+  motivo do tratamento de cada item e aponta o artigo da LC
+  nº 214/2025; a tabela oficial é divulgada pelo Informe Técnico
+  2025.002 (versão 1.80 incluída neste site em 29/12/2026, com 182
+  códigos e 18 CST).
 - **CBS** — Contribuição Social sobre Bens e Serviços (federal).
 - **CGIBS** — Comitê Gestor do Imposto sobre Bens e Serviços.
 - **DAS** — Documento de Arrecadação do Simples Nacional.

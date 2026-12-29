@@ -59,7 +59,11 @@ com análise didática e detalhada, para leitura posterior, de:
   26/12/2026, a aba Documentos do Portal da NF-e foi conferida nas opções
   Informes Técnicos e Diversos: entraram os informes complementares da
   reforma (biocombustível, NF-e ABI, CFOP, meios de pagamento e ajuste de
-  valor negativo) e as planilhas de tabelas de Diversos. Seção própria,
+  valor negativo) e as planilhas de tabelas de Diversos. Em 29/12/2026,
+  o Informe Técnico 2025.002 v1.80 (tabela cClassTrib: 9 códigos novos,
+  indicadores alterados em 6 códigos, 173 → 182 códigos, implantação
+  até 04/01/2027) ganhou página própria, levando a seção a 18 páginas.
+  Seção própria,
   fora dos contadores das séries; itens sem referência à reforma ficaram
   fora, com registro nas fontes.
 - **Comunicado Conjunto RFB/CGIBS sobre o adiamento**, de 23/12/2026, como
