@@ -69,6 +69,13 @@ Siglas usadas nas análises. Voltar ao [início](index.html).
   restituição, compensação, ressarcimento e reembolso de tributos
   federais (página incluída neste site em 28/12/2026); foi nela que
   a IN RFB nº 2.355/2026 inseriu o PUC, nos arts. 56-A a 56-F.
+- **Crédito incentivado** — crédito de imposto aproveitado por causa de
+  um benefício fiscal, não pela regra comum: existe ou é maior porque uma
+  lei de incentivo permite (crédito presumido, alíquota reduzida ou isenção
+  na compra, como no Ex-Tarifário). Pela Súmula Carf nº 250, quem o
+  aproveita deve verificar a condição do benefício — fornecedor,
+  classificação fiscal ou regime específico —, não só a nota formal.
+  Incluído neste glossário em 28/12/2026.
 - **Súmula Carf nº 250** — enunciado do Carf aprovado em 14/09/2026
   e em vigor desde 21/09/2026 (incluído neste site em 28/12/2026, fora
   do critério da reforma): o art. 62 da Lei nº 4.502/1964 obriga o

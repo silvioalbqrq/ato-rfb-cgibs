@@ -1,6 +1,6 @@
 # Parecer Cosit nº 23/2026 — CBS não compensa com outros tributos federais
 
-> Análise didática para estudo e leitura posterior, incluída no site em 28/12/2026, a pedido de Silvio. Este parecer **não** é Ato Conjunto RFB/CGIBS, Ato Técnico Conjunto nem Portaria Conjunta: é a interpretação oficial da Coordenação-Geral de Tributação (Cosit) da Receita Federal, em consulta interna, para subsidiar a atualização da IN RFB nº 2.055/2021. Sem inventar: texto do parecer, interpretação e lacunas vêm separados.
+> Análise didática para estudo e leitura posterior, incluída no site em 28/12/2026. Este parecer **não** é Ato Conjunto RFB/CGIBS, Ato Técnico Conjunto nem Portaria Conjunta: é a interpretação oficial da Coordenação-Geral de Tributação (Cosit) da Receita Federal, em consulta interna, para subsidiar a atualização da IN RFB nº 2.055/2021. Sem inventar: texto do parecer, interpretação e lacunas vêm separados.
 
 ## Ficha do ato
 
@@ -61,8 +61,8 @@ Lacuna registrada: a ementa oficial consultada não enumera uma a uma essas util
 
 - **LC nº 214/2025, arts. 27, 45, 53 e 378**: fundamento do sistema fechado e da exceção do crédito escritural de PIS/Cofins.
 - **Lei nº 9.430/1996, arts. 73 e 74**: regras gerais de compensação de ofício e a pedido, afastadas para a CBS na interpretação do parecer, inclusive a consequência de declaração não declarada (§ 3º do art. 74).
-- **[IN RFB nº 2.055/2021](in-rfb-2055-2021.md)**: norma de restituição, ressarcimento e compensação cuja atualização o parecer subsidia. Página própria incluída neste site em 28/12/2026, a pedido de Silvio.
-- **[IN RFB nº 2.355/2026](in-rfb-2355-2026.md)**: regulamenta o pedido de utilização de crédito (PUC) do art. 602, parágrafo único, do Regulamento da CBS, via pela qual o crédito escritural de PIS/Cofins extingue débito de CBS. Página própria incluída neste site em 28/12/2026, a pedido de Silvio, fechando a lacuna registrada na inclusão deste parecer.
+- **[IN RFB nº 2.055/2021](in-rfb-2055-2021.md)**: norma de restituição, ressarcimento e compensação cuja atualização o parecer subsidia. Página própria incluída neste site em 28/12/2026.
+- **[IN RFB nº 2.355/2026](in-rfb-2355-2026.md)**: regulamenta o pedido de utilização de crédito (PUC) do art. 602, parágrafo único, do Regulamento da CBS, via pela qual o crédito escritural de PIS/Cofins extingue débito de CBS. Página própria incluída neste site em 28/12/2026, fechando a lacuna registrada na inclusão deste parecer.
 - **Decreto nº 12.955/2026**: Regulamento da CBS citado nos dispositivos legais do parecer. Registro de fonte: num trecho da ementa consultada, o decreto aparece grafado como nº 12.055/2026; nos dispositivos legais consta nº 12.955/2026, que é o regulamento da CBS — divergência de grafia na fonte, sem presumir correção oficial.
 - **Comunicado Conjunto RFB/CGIBS de 23/12/2026**: marco de cobrança em 01/03/2027, a reler junto com qualquer compensação de CBS.
 
@@ -82,4 +82,4 @@ Para o **Simples puro** do caso (marketplace com NF-e e oficina com NFS-e, sem r
 ## 9. Fontes oficiais
 
 - Texto no sistema Normas da Receita Federal (Boletim de Serviço da RFB de 16/12/2026, seção 1, página 29; consultado em 28/12/2026): https://normas.receita.fazenda.gov.br/sijut2consulta/link.action?idAto=155173
-- Lacunas registradas em 28/12/2026: análise salva anterior do parecer não foi localizada nos arquivos do caso, então esta página foi conferida contra a ementa oficial acima; o texto integral além da ementa e a enumeração detalhada das utilizações excepcionais de créditos de CBS seguem em aberto, sem inventar. Atualização de 28/12/2026: as páginas próprias da [IN RFB nº 2.055/2021](in-rfb-2055-2021.md) e da [IN RFB nº 2.355/2026](in-rfb-2355-2026.md) entraram neste site no mesmo dia, a pedido de Silvio.
+- Lacunas registradas em 28/12/2026: análise salva anterior do parecer não foi localizada nos arquivos do caso, então esta página foi conferida contra a ementa oficial acima; o texto integral além da ementa e a enumeração detalhada das utilizações excepcionais de créditos de CBS seguem em aberto, sem inventar. Atualização de 28/12/2026: as páginas próprias da [IN RFB nº 2.055/2021](in-rfb-2055-2021.md) e da [IN RFB nº 2.355/2026](in-rfb-2355-2026.md) entraram neste site no mesmo dia.

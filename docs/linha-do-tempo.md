@@ -83,7 +83,7 @@ Espécies diferentes das três séries acima, incluídas neste site em
 25/12/2026 a partir da consulta por data do sistema Normas da Receita
 Federal — mais a IN RFB nº 2.356/2026, incluída em 26/12/2026, e o Parecer
 Cosit nº 23/2026, a IN RFB nº 2.055/2021, a IN RFB nº 2.355/2026 e a
-Súmula Carf nº 250, incluídos em 28/12/2026, todos a pedido de Silvio —
+Súmula Carf nº 250, incluídos em 28/12/2026 —
 a súmula fora do critério da reforma, pois não trata de IBS/CBS.
 Data = publicação.
 

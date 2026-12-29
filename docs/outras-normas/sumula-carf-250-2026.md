@@ -1,6 +1,6 @@
 # Súmula Carf nº 250 — adquirente deve verificar também os elementos substanciais do documento fiscal
 
-> Análise didática para estudo e leitura posterior, incluída no site em 28/12/2026, a pedido de Silvio. **Esta súmula não é norma da Reforma Tributária**: não trata de IBS nem de CBS, não é Ato Conjunto RFB/CGIBS, Ato Técnico Conjunto nem Portaria Conjunta. É enunciado de súmula do Conselho Administrativo de Recursos Fiscais (Carf), sobre o art. 62 da Lei nº 4.502/1964, incluído nesta seção por indicação expressa de Silvio, fora do critério da reforma — como a IN RFB nº 2.356/2026 em 26/12/2026. Sem inventar: texto do enunciado, interpretação e lacunas vêm separados.
+> Análise didática para estudo e leitura posterior, incluída no site em 28/12/2026. **Esta súmula não é norma da Reforma Tributária**: não trata de IBS nem de CBS, não é Ato Conjunto RFB/CGIBS, Ato Técnico Conjunto nem Portaria Conjunta. É enunciado de súmula do Conselho Administrativo de Recursos Fiscais (Carf), sobre o art. 62 da Lei nº 4.502/1964, incluído nesta seção em 28/12/2026, fora do critério da reforma — como a IN RFB nº 2.356/2026 em 26/12/2026. Sem inventar: texto do enunciado, interpretação e lacunas vêm separados.
 
 ## Ficha do ato
 
@@ -16,6 +16,12 @@
 ## 1. Em linguagem simples
 
 Quem compra mercadoria e aproveita **crédito fiscal incentivado** não pode se defender dizendo que a nota fiscal estava formalmente em ordem. Para o Carf, o art. 62 da Lei nº 4.502/1964 obriga o adquirente a verificar também os **elementos substanciais** do documento — isto é, se os requisitos que sustentam o crédito são verdadeiros: as condições ligadas ao **fornecedor**, a **classificação fiscal** da mercadoria e o enquadramento em **regime específico**, inclusive a condição de **Ex-Tarifário**. Se um desses elementos não se confirma, o risco do crédito é de quem o aproveitou, e não só de quem emitiu o documento.
+
+### O que é crédito incentivado (incluído em 28/12/2026)
+
+**Crédito incentivado** é o crédito de imposto aproveitado por causa de um benefício fiscal, não pela regra comum. No crédito comum, a compra com imposto destacado no documento gera crédito que abate o imposto da venda. No incentivado, o crédito existe ou é maior porque uma lei de incentivo permite — por exemplo, crédito presumido, alíquota reduzida ou isenção na compra, como no Ex-Tarifário, em que o bem entra com imposto menor por decisão do governo.
+
+É por isso que a súmula exige verificar a condição do benefício — requisito do fornecedor, classificação fiscal ou regime específico — e não só a regularidade formal da nota. Se o fornecedor não tinha direito ao benefício, quem creditou pode perder o crédito. Para o **Simples puro**, sem efeito direto: na apuração pelo DAS não se aproveita crédito dessa forma.
 
 ## 2. O que determina (detalhado)
 
@@ -60,7 +66,7 @@ A Lei nº 4.502/1964 é a lei do Imposto sobre Produtos Industrializados (IPI). 
 
 - **Lei nº 4.502/1964, art. 62**: fundamento do dever de exame do adquirente, com a comunicação em oito dias (§ 1º) e a vedação de receber sem documento de procedência (§ 2º).
 - **Processo administrativo fiscal**: o enunciado orienta os julgamentos das Delegacias da Receita Federal de Julgamento e do Carf sobre glosa de crédito fiscal incentivado; os acórdãos precedentes estão listados na ficha.
-- **Reforma Tributária (LC nº 214/2025)**: sem relação direta. O enunciado é anterior ao marco de cobrança de 01/03/2027 e não trata de IBS/CBS; a inclusão nesta seção, em 28/12/2026, foi por indicação expressa de Silvio, fora do critério da reforma, registrada também nas [fontes](../fontes.html).
+- **Reforma Tributária (LC nº 214/2025)**: sem relação direta. O enunciado é anterior ao marco de cobrança de 01/03/2027 e não trata de IBS/CBS; a inclusão nesta seção, em 28/12/2026, está fora do critério da reforma, registrada também nas [fontes](../fontes.html).
 
 ## 7. Checklist prático de estudo
 
@@ -72,7 +78,7 @@ A Lei nº 4.502/1964 é a lei do Imposto sobre Produtos Industrializados (IPI). 
 
 ## 8. Efeito para empresa do Simples Nacional
 
-Para o **Simples puro** do caso (marketplace com NF-e e oficina com NFS-e, sem regime regular de IBS/CBS no 1º semestre de 2027), a súmula **não tem efeito direto**: ela não trata de IBS/CBS, não menciona Simples Nacional nem DAS e o crédito de que fala é o fiscal incentivado condicionado a requisito, fora da apuração do DAS. O marco prático de documentos com CBS/IBS segue sendo 01/03/2027, pelo Ato Conjunto RFB/CGIBS nº 27/2026 e pelo Comunicado Conjunto de 23/12/2026. O registro aqui é de estudo, por indicação de Silvio: se um dia a empresa aproveitar crédito incentivado dessa natureza, a conferência da nota de entrada terá de alcançar os elementos substanciais.
+Para o **Simples puro** do caso (marketplace com NF-e e oficina com NFS-e, sem regime regular de IBS/CBS no 1º semestre de 2027), a súmula **não tem efeito direto**: ela não trata de IBS/CBS, não menciona Simples Nacional nem DAS e o crédito de que fala é o fiscal incentivado condicionado a requisito, fora da apuração do DAS. O marco prático de documentos com CBS/IBS segue sendo 01/03/2027, pelo Ato Conjunto RFB/CGIBS nº 27/2026 e pelo Comunicado Conjunto de 23/12/2026. O registro aqui é de estudo: se um dia a empresa aproveitar crédito incentivado dessa natureza, a conferência da nota de entrada terá de alcançar os elementos substanciais.
 
 ## 9. Fontes oficiais
 

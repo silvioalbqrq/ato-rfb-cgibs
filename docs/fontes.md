@@ -39,12 +39,12 @@ texto integral do Ato Conjunto nº 26/2026 no DOU. Voltar ao [início](index.htm
    e por isso não entraram neste site.
    https://www.cgibs.gov.br/portarias-conjuntas
 6. **Portarias conjuntas de outras composições, ligadas à Reforma Tributária e à administração tributária**, incluídas neste site em
-   25/12/2026 a pedido de Silvio, a partir do DOU e de páginas oficiais dos
+   25/12/2026, a partir do DOU e de páginas oficiais dos
    órgãos signatários: Portaria Conjunta STN/SOF nº 2, de 13/03/2026
    (DOU de 17/03/2026, códigos de natureza da receita, incluindo o do
    imposto instituído após a EC nº 132/2023); Portaria Conjunta
    RFB/PGFN/MF nº 6, de 26/03/2026 (DOU de 27/03/2026, devedor contumaz da
-   LC nº 225/2026, incluída por indicação expressa de Silvio); e Portaria
+   LC nº 225/2026, incluída em 25/12/2026); e Portaria
    Conjunta STN/RFB/MF nº 18, de 21/12/2026 (DOU extra de 22/12/2026,
    pré-autorização de pagamentos no Siafi no âmbito da reforma tributária
    do consumo). A numeração das portarias conjuntas é compartilhada por
@@ -60,7 +60,7 @@ texto integral do Ato Conjunto nº 26/2026 no DOU. Voltar ao [início](index.htm
    inexistência.
 
 7. **Normas da Receita Federal — consulta por data (novembro–dezembro/2026).**
-   Em 25/12/2026, a pedido de Silvio, foi feita a varredura por data de
+   Em 25/12/2026, foi feita a varredura por data de
    publicação no sistema Normas da Receita Federal, cobrindo novembro e
    dezembro de 2026, com os termos Reforma Tributária, IBS, CBS, Imposto
    Seletivo, LC nº 214/2025, EC nº 132/2023, CGIBS e Simples Nacional ligado
@@ -81,17 +81,17 @@ texto integral do Ato Conjunto nº 26/2026 no DOU. Voltar ao [início](index.htm
    (DOU extra de 16/12/2026), também ficou fora nessa varredura, por ser só
    de transição consequencial — retira PIS/Cofins da retenção conjunta e
    consolida as retenções de IR e CSLL —, mas foi incluída na seção em
-   26/12/2026, a pedido de Silvio, a partir de análise preparada na mesma
+   26/12/2026, a partir de análise preparada na mesma
    data; a URL oficial exata do texto integral é lacuna registrada na
    página, e o início prático da regra nova (01/01/2027 no texto da IN,
    provavelmente 01/03/2027 pelo novo calendário) segue a confirmar. Em
-   28/12/2026, a pedido de Silvio, entrou também o Parecer Cosit
+   28/12/2026, entrou também o Parecer Cosit
    nº 23/2026, de 28/10/2026 (Boletim de Serviço da RFB de 16/12/2026,
    seção 1, página 29): interpretação oficial de que débitos e créditos
    de CBS não se compensam com outros tributos federais, nem de ofício,
    ressalvadas as exceções da LC nº 214/2025, entre elas o crédito
    escritural de PIS/Cofins via pedido de utilização de crédito da
-   IN RFB nº 2.355/2026. Ainda em 28/12/2026, a pedido de Silvio,
+   IN RFB nº 2.355/2026. Ainda em 28/12/2026,
    entraram também a IN RFB nº 2.055, de 06/12/2021 (DOU de 08/12/2021;
    restituição, compensação, ressarcimento e reembolso no âmbito da
    Receita Federal), com a atualização localizada da IN RFB
@@ -104,7 +104,7 @@ texto integral do Ato Conjunto nº 26/2026 no DOU. Voltar ao [início](index.htm
    Nenhuma outra atualização da IN nº 2.055/2021 foi afirmada sem
    fonte oficial, e a URL oficial exata do texto integral da
    IN nº 2.355/2026 segue como lacuna registrada na página dela.
-   Ainda em 28/12/2026, a pedido de Silvio, entrou também a Súmula
+   Ainda em 28/12/2026, entrou também a Súmula
    Carf nº 250, aprovada em 14/09/2026 no lote nº 246 a 253, com ata
    no DOU de 21/09/2026, Seção 1, página 31, em vigor desde
    21/09/2026: o art. 62 da Lei nº 4.502/1964 obriga o adquirente a
@@ -112,7 +112,7 @@ texto integral do Ato Conjunto nº 26/2026 no DOU. Voltar ao [início](index.htm
    crédito fiscal incentivado depende de requisito do fornecedor, da
    classificação fiscal ou de regime específico, inclusive
    Ex-Tarifário. Não é norma da Reforma Tributária e não trata de
-   IBS/CBS; a inclusão é por indicação expressa, fora do critério da
+   IBS/CBS; a inclusão, em 28/12/2026, está fora do critério da
    reforma, como a IN RFB nº 2.356/2026. Fonte oficial consultada em
    28/12/2026: https://www.gov.br/carf/pt-br/jurisprudencia/sumulas-carf
    A seção passou a 16 normas. Consulta
@@ -127,7 +127,7 @@ texto integral do Ato Conjunto nº 26/2026 no DOU. Voltar ao [início](index.htm
    páginas de cada norma.
    https://normas.receita.fazenda.gov.br/
 
-5. **Portal da NF-e — lista de Notas Técnicas** indicada por Silvio em
+5. **Portal da NF-e — lista de Notas Técnicas**, consultada em
    25/12/2026, cruzada com avisos do portal, portais do CT-e e DF-e da SVRS
    e Atos Técnicos Conjuntos do CGIBS. Entraram, em seção própria "Notas
    Técnicas da Reforma Tributária", fora dos contadores das séries: NT
@@ -150,8 +150,8 @@ texto integral do Ato Conjunto nº 26/2026 no DOU. Voltar ao [início](index.htm
    declaram leitura do documento, com a lacuna registrada na página.
    https://www.nfe.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=04BIflQt1aY=
 
-6. **Portal da NF-e — Documentos, Informes Técnicos e Diversos**, indicados
-   por Silvio em 26/12/2026. Entraram os informes complementares da reforma
+6. **Portal da NF-e — Documentos, Informes Técnicos e Diversos**,
+   consultados em 26/12/2026. Entraram os informes complementares da reforma
    que faltavam (IT 2025.004 biocombustível, IT 2026.003 NF-e ABI, IT RT
    2024.001 revogado, IT 2023.002 CFOP, IT 2024.002 meios de pagamento e
    IT 2027.001 ajuste de valor negativo) e a página das planilhas de

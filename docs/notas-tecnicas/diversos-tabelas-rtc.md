@@ -1,6 +1,6 @@
 # Diversos do Portal da NF-e — tabelas da Reforma Tributária
 
-> Análise didática incluída em 26/12/2026, a partir da aba Documentos, opção Diversos, do Portal da NF-e, indicada por Silvio. Diversos é onde ficam as planilhas das tabelas; o documento que as divulga é o Informe Técnico correspondente.
+> Análise didática incluída em 26/12/2026, a partir da aba Documentos, opção Diversos, do Portal da NF-e. Diversos é onde ficam as planilhas das tabelas; o documento que as divulga é o Informe Técnico correspondente.
 
 ## Ficha do ato
 

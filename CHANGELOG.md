@@ -1,8 +1,22 @@
 # Histórico de alterações
 
+## 28/12/2026 — Definição de crédito incentivado e textos neutros
+
+- A página da Súmula Carf nº 250 ganhou, datada de 28/12/2026, a
+  definição em linguagem simples de crédito incentivado — crédito
+  aproveitado por benefício fiscal, não pela regra comum, como crédito
+  presumido, alíquota reduzida ou isenção, a exemplo do Ex-Tarifário —,
+  com a consequência prática da súmula e a ausência de efeito direto no
+  Simples puro. O termo entrou também no glossário, na mesma data.
+- Os textos públicos do site foram neutralizados na mesma data:
+  referências pessoais foram retiradas das páginas, das fontes, da linha
+  do tempo, do README e deste histórico, mantidas as datas de inclusão e
+  o registro de itens fora do critério da reforma. Contadores
+  inalterados (27/17/07/16/17).
+
 ## 28/12/2026 — Súmula Carf nº 250 em Outras normas
 
-- A pedido de Silvio, entrou em "Outras normas" a página da Súmula
+- Entrou em "Outras normas" a página da Súmula
   Carf nº 250, aprovada em 14/09/2026 no lote nº 246 a 253, ata no
   DOU de 21/09/2026, Seção 1, página 31, em vigor desde 21/09/2026,
   conferida na página oficial Súmulas CARF: o art. 62 da Lei
@@ -13,7 +27,7 @@
   Ex-Tarifário. Registrado expressamente na página, nas fontes, na
   linha do tempo, no glossário e na inicial que não é norma da
   Reforma Tributária, não trata de IBS/CBS e não tem efeito direto
-  no Simples puro; inclusão por indicação expressa, fora do critério
+  no Simples puro; inclusão em 28/12/2026, fora do critério
   da reforma, como a IN RFB nº 2.356/2026. Card na aba Normas do
   HubFiscal (anoPublicacao 2026). Contadores: 27/17/07/16/17 (Outras
   normas 15 → 16). Lacuna registrada: ato específico de efeito
@@ -22,7 +36,7 @@
 
 ## 28/12/2026 — Declaração de compensação do saldo da retenção de 11% (IN RFB nº 2.055/2021)
 
-- A pedido de Silvio, a seção dos 11% da página da IN RFB
+- A seção dos 11% da página da IN RFB
   nº 2.055/2021 ganhou, datado de 28/12/2026, o bloco "Declaração
   de compensação do saldo (PER/DCOMP Web)", a partir da orientação
   oficial da Receita Federal consultada na data: tipo de crédito
@@ -39,7 +53,7 @@
 
 ## 28/12/2026 — Complemento dos 11% na página da IN RFB nº 2.055/2021
 
-- A pedido de Silvio, a página da IN RFB nº 2.055/2021 ganhou, datada
+- A página da IN RFB nº 2.055/2021 ganhou, datada
   de 28/12/2026, seção própria sobre a retenção previdenciária de
   11% na cessão de mão de obra e na empreitada (art. 31 da
   Lei nº 8.212/1991): compensação fora do eSocial e dedução na
@@ -63,7 +77,7 @@
 
 ## 28/12/2026 — IN RFB nº 2.055/2021 e IN RFB nº 2.355/2026 em Outras normas
 
-- A pedido de Silvio, depois do Parecer Cosit nº 23/2026, entraram na
+- Depois do Parecer Cosit nº 23/2026, entraram na
   seção "Outras normas da Reforma Tributária", datadas de 28/12/2026:
   a IN RFB nº 2.055, de 06/12/2021 (DOU de 08/12/2021; restituição,
   compensação, ressarcimento e reembolso no âmbito da Receita
@@ -89,7 +103,7 @@
 
 ## 28/12/2026 — Parecer Cosit nº 23/2026 em Outras normas
 
-- A pedido de Silvio, entrou na seção "Outras normas da Reforma
+- Entrou na seção "Outras normas da Reforma
   Tributária" o Parecer Cosit nº 23, de 28/10/2026 (Boletim de Serviço
   da RFB de 16/12/2026, seção 1, página 29), datado de 28/12/2026:
   interpretação oficial da Receita, para subsidiar a atualização da
@@ -110,11 +124,11 @@
   nas fontes; grafia divergente do decreto do Regulamento da CBS num
   trecho da ementa oficial (nº 12.055/2026) contra os dispositivos
   legais (nº 12.955/2026). Sem card novo no HubFiscal e sem alteração
-  no site das Resoluções CGSN, conforme o pedido.
+  no site das Resoluções CGSN, .
 
 ## 28/12/2026 — Detalhamento da NT 2025.002-RTC v1.62
 
-- A pedido de Silvio, a partir de post sobre a v1.62, a página da NT
+- A partir de post sobre a v1.62, a página da NT
   2025.002-RTC (já na v1.62 desde 25/12/2026, com URL oficial do PDF
   capturada em 26/12/2026) ganhou, datado de 28/12/2026, o detalhamento
   das seis regras de validação ajustadas ao adiamento para 01/03/2027:
@@ -134,8 +148,7 @@
 - Localizado na verificação diária de 28/12/2026 o texto integral do Ato
   Conjunto RFB/CGIBS nº 26, de 22/12/2026, no DOU, edição extra C de
   23/12/2026 — a lista do CGIBS trazia só a ementa, sem PDF linkado, e a
-  página registrava a lacuna desde 24/12/2026. Com autorização expressa de
-  Silvio, a página foi completada e datada de 28/12/2026 no padrão das
+  página registrava a lacuna desde 24/12/2026. A página foi completada e datada de 28/12/2026 no padrão das
   demais análises: suspensão de CBS/IBS no fornecimento e na importação de
   hidrocarbonetos líquidos não combustíveis, inclusive nafta, adquiridos
   por central petroquímica habilitada (ato declaratório executivo conjunto,
@@ -151,7 +164,7 @@
 
 ## 28/12/2026 — Complemento da análise da IN RFB nº 2.353/2026 após comparação externa
 
-- A pedido de Silvio, a análise da IN RFB nº 2.353/2026 foi comparada com
+- A análise da IN RFB nº 2.353/2026 foi comparada com
   artigo do escritório Teixeira & Madruga sobre a Dirbi 2027: convergência
   no essencial e análise do site mais completa. Entraram, datados de
   28/12/2026 e conferidos no anexo oficial, três pontos úteis do artigo:
@@ -163,7 +176,7 @@
 
 ## 28/12/2026 — Ícone e favicon próprios da página da IN RFB nº 2.353/2026
 
-- A pedido de Silvio, a página da IN RFB nº 2.353/2026 (Dirbi) ganhou
+- A página da IN RFB nº 2.353/2026 (Dirbi) ganhou
   ícone e favicon próprios, no mesmo padrão da página da IN RFB
   nº 2.356/2026: lista da Dirbi (documento creme com linhas) e selo de
   conferido verde sobre azul-marinho `#0F2E4D`, em
@@ -174,7 +187,7 @@
 
 ## 28/12/2026 — Análise aprofundada da IN RFB nº 2.353/2026 (Dirbi) e card no HubFiscal
 
-- A pedido de Silvio, a análise da Instrução Normativa RFB nº 2.353, de
+- A análise da Instrução Normativa RFB nº 2.353, de
   30/11/2026 (DOU de 07/12/2026, edição 229-A, Seção 1 — Extra A, p. 18),
   incluída em 25/12/2026, foi aprofundada e datada de 28/12/2026: os 38
   itens novos do Anexo Único da Dirbi (174 a 211) agrupados por tema, a
@@ -192,7 +205,7 @@
 
 ## 26/12/2026 — Ícone próprio da página da IN RFB nº 2.356/2026
 
-- A pedido de Silvio, criado ícone e favicon novos só para a página da
+- Criado ícone e favicon novos só para a página da
   IN RFB nº 2.356/2026: símbolo de percentual em creme e vermelho-tijolo
   sobre o verde escuro do site, legível em tamanho pequeno, em
   `assets/in-rfb-2356/favicon.svg` (com PNG 32/180 embutidos na página).
@@ -201,7 +214,7 @@
 
 ## 26/12/2026 — Correção de largura das tabelas
 
-- A pedido de Silvio, corrigida a tabela "Tabela por serviço — pagamentos
+- Corrigida a tabela "Tabela por serviço — pagamentos
   entre empresas privadas" da página da IN RFB nº 2.356/2026, que estourava
   a largura da página e exigia rolagem horizontal para ver as colunas IR e
   CSLL. Causa: a regra `td:first-child{white-space:nowrap}` do CSS
@@ -212,7 +225,7 @@
 
 ## 26/12/2026 — IN RFB nº 2.356/2026 nas Outras normas
 
-- A pedido de Silvio, incluída a análise da Instrução Normativa RFB
+- Incluída a análise da Instrução Normativa RFB
   nº 2.356, de 15/12/2026 (DOU extra de 16/12/2026), na seção "Outras
   normas da Reforma Tributária", datada de 26/12/2026: consolida as
   retenções de IR e CSLL sobre serviços, extingue a retenção conjunta de
@@ -242,7 +255,7 @@
 
 ## 26/12/2026 — Textos de apresentação atualizados
 
-- A pedido de Silvio, os textos de apresentação do site foram atualizados
+- Os textos de apresentação do site foram atualizados
   para refletir todos os tipos de normas já incluídos, e não só as séries
   iniciais: título e texto de abertura da página inicial, selo e regra de
   leitura, `<title>` e meta description/Open Graph da inicial, marca do
@@ -257,7 +270,7 @@
 
 ## 26/12/2026 — Informes Técnicos e Diversos do Portal da NF-e
 
-- A pedido de Silvio, conferida a aba Documentos do Portal da NF-e nas
+- Conferida a aba Documentos do Portal da NF-e nas
   opções Informes Técnicos e Diversos, só com material da Reforma
   Tributária. Incluídas 2 análises novas na seção de Notas Técnicas,
   datadas de 26/12/2026: informes complementares (IT 2025.004
@@ -272,7 +285,7 @@
 
 ## 25/12/2026 — Notas Técnicas da Reforma Tributária (Portal da NF-e)
 
-- A pedido de Silvio, que indicou a lista de Notas Técnicas do Portal da
+- A partir da lista de Notas Técnicas do Portal da
   NF-e, incluídas 15 análises novas em seção própria "Notas Técnicas da
   Reforma Tributária", fora dos contadores das séries, datadas de
   25/12/2026: NF-e/NFC-e NT 2025.002-RTC v1.62, NT 2026.005 v1.01 (Simples),
@@ -289,7 +302,7 @@
 
 ## 25/12/2026 — Outras normas da Reforma Tributária (varredura Normas)
 
-- A pedido de Silvio, consulta por data no sistema Normas da Receita
+- Consulta por data no sistema Normas da Receita
   Federal cobrindo novembro e dezembro de 2026 (termos Reforma Tributária,
   IBS, CBS, Imposto Seletivo, LC nº 214/2025, EC nº 132/2023, CGIBS e
   Simples ligado à reforma), cruzada com DOU, gov.br e listas do CGIBS.
@@ -311,11 +324,11 @@
 
 - Incluídas, em 25/12/2026, as análises de três portarias conjuntas de
   composições diferentes da MF/CGIBS, ligadas à Reforma Tributária e à
-  administração tributária, a pedido de Silvio: STN/SOF nº 2/2026 (códigos
+  administração tributária: STN/SOF nº 2/2026 (códigos
   de natureza da receita, incluindo o do imposto instituído após a
   EC nº 132/2023 — vínculo orçamentário, não regulamenta IBS/CBS);
   RFB/PGFN/MF nº 6/2026 (qualificação e tratamento do devedor contumaz da
-  LC nº 225/2026, incluída por indicação expressa de Silvio); e
+  LC nº 225/2026, incluída em 25/12/2026); e
   STN/RFB/MF nº 18/2026 (pré-autorização de pagamentos no Siafi no âmbito
   da reforma tributária do consumo, vigência em 01/01/2027). A seção da
   página inicial passou a se chamar "Portarias Conjuntas", com contador

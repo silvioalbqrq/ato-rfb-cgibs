@@ -20,8 +20,7 @@ com análise didática e detalhada, para leitura posterior, de:
   CGIBS (nº 7, de 30/04/2026; nº 14, de 02/10/2026; nº 16, de 16/12/2026; e
   nº 17, de 17/12/2026) e as de outras composições — STN/SOF nº 2, de
   13/03/2026 (código orçamentário do imposto pós-EC 132/2023), RFB/PGFN/MF
-  nº 6, de 26/03/2026 (devedor contumaz, incluída por indicação expressa de
-  Silvio) e STN/RFB/MF nº 18, de 21/12/2026 (pré-autorização de pagamentos
+  nº 6, de 26/03/2026 (devedor contumaz, incluída em 25/12/2026) e STN/RFB/MF nº 18, de 21/12/2026 (pré-autorização de pagamentos
   no Siafi). A numeração das portarias conjuntas é compartilhada por
   composições variadas; ficaram fora as de outros temas localizadas
   (nº 1, 3, 12 e 15) e os nº 4, 5, 8 a 11 e 13 seguem não localizados em
@@ -30,14 +29,14 @@ com análise didática e detalhada, para leitura posterior, de:
   entraram no site.
 - **Outras normas da Reforma Tributária**, incluídas em 25/12/2026 a partir
   da consulta por data (novembro–dezembro/2026) do sistema Normas da
-  Receita Federal, a pedido de Silvio: MP nº 1.399/2026, Portaria RFB
+  Receita Federal: MP nº 1.399/2026, Portaria RFB
   nº 754/2026, Portaria Cotec nº 342/2026, Portaria RFB nº 763/2026, ADE
   Cocad nº 96/2026, Portaria MF nº 3.543/2026, Decreto nº 13.194/2026,
   Resolução CGIBS nº 23/2026, IN RFB nº 2.353/2026 e ADI RFB nº 9 e
-  nº 10/2026. Em 26/12/2026, a pedido de Silvio, entrou também a IN RFB
+  nº 10/2026. Em 26/12/2026, entrou também a IN RFB
   nº 2.356/2026 (retenções de IR e CSLL, fim da retenção conjunta de
   4,65%), que havia ficado fora da varredura por ser de transição
-  consequencial. Em 28/12/2026, a pedido de Silvio, entrou também o Parecer
+  consequencial. Em 28/12/2026, entrou também o Parecer
   Cosit nº 23/2026 (CBS não compensa com outros tributos federais, nem de
   ofício; exceção do crédito escritural de PIS/Cofins via PUC da IN RFB
   nº 2.355/2026) e, ainda em 28/12/2026, a IN RFB nº 2.055/2021
@@ -46,14 +45,14 @@ com análise didática e detalhada, para leitura posterior, de:
   PIS/Cofins contra a CBS) e, ainda em 28/12/2026, a Súmula Carf
   nº 250 (dever do adquirente de verificar os elementos substanciais do
   documento fiscal no crédito incentivado, art. 62 da Lei
-  nº 4.502/1964), incluída por indicação expressa e fora do critério da
+  nº 4.502/1964), incluída em 28/12/2026 e fora do critério da
   reforma, pois não trata de IBS/CBS, levando a seção a 16 normas.
   Seção própria, fora dos
   contadores das séries; normas sem referência à
   reforma ficaram fora e atos internos do CGIBS ficaram como
   fila registrada nas fontes.
 - **Notas Técnicas da Reforma Tributária**, incluídas em 25/12/2026 a partir
-  da lista do Portal da NF-e indicada por Silvio e dos portais dos demais
+  da lista do Portal da NF-e e dos portais dos demais
   DF-e: NTs da NF-e/NFC-e (2025.002-RTC, 2026.005 a 2026.008, 2026.010 a
   2026.013), NTs dos outros DF-e (adequação RTC, valor líquido, Simples e
   valor final), NT da NF-e ABI e Informes Técnicos de tabelas. Em

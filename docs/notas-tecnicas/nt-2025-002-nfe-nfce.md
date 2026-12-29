@@ -1,6 +1,6 @@
 # Nota Técnica 2025.002-RTC v1.62 — Adequações da NF-e e da NFC-e ao IBS e à CBS
 
-> Análise didática incluída em 25/12/2026, a partir da lista indicada por Silvio no Portal da NF-e. **Atualizado em 28/12/2026**: verificação da v1.62 a partir de post trazido por Silvio, com o detalhamento das seis regras de validação ajustadas ao adiamento para 01/03/2027. Nota Técnica não é Ato Conjunto nem Ato Técnico Conjunto: é a especificação técnica aprovada/ratificada por atos técnicos. Sem inventar: lacunas vêm registradas.
+> Análise didática incluída em 25/12/2026, a partir da lista do Portal da NF-e. **Atualizado em 28/12/2026**: verificação da v1.62, com o detalhamento das seis regras de validação ajustadas ao adiamento para 01/03/2027. Nota Técnica não é Ato Conjunto nem Ato Técnico Conjunto: é a especificação técnica aprovada/ratificada por atos técnicos. Sem inventar: lacunas vêm registradas.
 
 ## Ficha do ato
 
@@ -69,9 +69,9 @@ Para o caso acompanhado — Simples puro, sem regime regular no 1º semestre de 
 
 ## 9. Fontes oficiais
 
-- Lista de Notas Técnicas do Portal da NF-e indicada por Silvio: https://www.nfe.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=04BIflQt1aY=
+- Lista de Notas Técnicas do Portal da NF-e: https://www.nfe.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=04BIflQt1aY=
 - Avisos do Portal da NF-e: https://www.nfe.fazenda.gov.br/portal/informe.aspx?AspxAutoDetectCookieSupport=1&ehCTG=false&page=0&pagesize=10
 - Atos Técnicos Conjuntos no CGIBS: https://www.cgibs.gov.br/atos-tecnicos-conjuntos
 - PDF oficial da v1.62 no Portal da NF-e (publicada em 24/12/2026; URL capturada na verificação de 26/12/2026): https://www.nfe.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=jSbrC2dPO8M=
 - Lacuna: ato aprovador da v1.62 não localizado até 26/12/2026; detalhamento de regras conferido contra resumos técnicos que declaram leitura do PDF.
-- Verificação de 28/12/2026, a partir de post trazido por Silvio: a lista do Portal da NF-e acessível por busca seguia defasada (última versão visível anterior à v1.62) e a leitura direta do PDF oficial não respondeu nesta conferência. A data de 23/12/2026 e as seis regras constam de fontes técnicas que declaram leitura do documento (Migrate, TOTVS), datadas de 23 a 28/12/2026; a URL do PDF acima foi capturada na verificação de 26/12/2026. Confirmação direta no portal, nesta data, segue como lacuna registrada — sem inventar.
+- Verificação de 28/12/2026, a partir de post sobre a v1.62: a lista do Portal da NF-e acessível por busca seguia defasada (última versão visível anterior à v1.62) e a leitura direta do PDF oficial não respondeu nesta conferência. A data de 23/12/2026 e as seis regras constam de fontes técnicas que declaram leitura do documento (Migrate, TOTVS), datadas de 23 a 28/12/2026; a URL do PDF acima foi capturada na verificação de 26/12/2026. Confirmação direta no portal, nesta data, segue como lacuna registrada — sem inventar.

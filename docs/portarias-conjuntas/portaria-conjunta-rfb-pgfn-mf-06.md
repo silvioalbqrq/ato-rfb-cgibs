@@ -1,6 +1,6 @@
 # Portaria Conjunta RFB/PGFN/MF nº 6/2026 — Qualificação e tratamento do devedor contumaz
 
-> Análise didática para estudo e leitura posterior, incluída no site em 25/12/2026 a pedido expresso de Silvio. Esta portaria **não** é Portaria Conjunta MF/CGIBS e não consta da lista oficial de Portarias Conjuntas do CGIBS, porque o CGIBS não é signatário: é ato da Secretaria Especial da Receita Federal do Brasil (RFB) com a Procuradoria-Geral da Fazenda Nacional (PGFN), no âmbito do Ministério da Fazenda, sobre o devedor contumaz da Lei Complementar nº 225/2026 — tema de administração tributária, não de IBS/CBS. Sem inventar: texto da norma, interpretação e lacunas vêm separados.
+> Análise didática para estudo e leitura posterior, incluída no site em 25/12/2026. Esta portaria **não** é Portaria Conjunta MF/CGIBS e não consta da lista oficial de Portarias Conjuntas do CGIBS, porque o CGIBS não é signatário: é ato da Secretaria Especial da Receita Federal do Brasil (RFB) com a Procuradoria-Geral da Fazenda Nacional (PGFN), no âmbito do Ministério da Fazenda, sobre o devedor contumaz da Lei Complementar nº 225/2026 — tema de administração tributária, não de IBS/CBS. Sem inventar: texto da norma, interpretação e lacunas vêm separados.
 
 ## Ficha do ato
 

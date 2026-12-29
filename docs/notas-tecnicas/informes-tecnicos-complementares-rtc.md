@@ -1,6 +1,6 @@
 # Informes Técnicos complementares da Reforma Tributária — biocombustível, NF-e ABI, CFOP, meios de pagamento e ajuste
 
-> Análise didática incluída em 26/12/2026, a partir da aba Documentos do Portal da NF-e, opções Informes Técnicos e Diversos, indicada por Silvio. Complementa a página de Informes Técnicos de tabelas, sem duplicá-la. Informe Técnico não é Nota Técnica, Ato Conjunto nem Ato Técnico Conjunto.
+> Análise didática incluída em 26/12/2026, a partir da aba Documentos do Portal da NF-e, opções Informes Técnicos e Diversos. Complementa a página de Informes Técnicos de tabelas, sem duplicá-la. Informe Técnico não é Nota Técnica, Ato Conjunto nem Ato Técnico Conjunto.
 
 ## Ficha do ato
 

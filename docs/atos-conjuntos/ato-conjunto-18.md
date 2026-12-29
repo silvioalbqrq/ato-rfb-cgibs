@@ -120,7 +120,7 @@ Tema aduaneiro/portuário, vizinho aos Atos nº 16, 17 e 19/2026.
 
 ## 8. Efeito no Simples Nacional
 
-Caso: comércio optante do Simples Nacional, já no Simples em 2026 o ano todo (confirmado por Silvio em 17/12/2026), que vende por marketplace e presta serviços de oficina com NFS-e pelo Emissor Nacional web. NFS-e com IBS/CBS a partir de 01/01/2027; NF-e/NFC-e de mercadorias a partir de 01/03/2027. Opção pelo regime regular não confirmada, com cancelamento eventual só até 20/12/2026.
+Caso: comércio optante do Simples Nacional, já no Simples em 2026 o ano todo (confirmado em 17/12/2026), que vende por marketplace e presta serviços de oficina com NFS-e pelo Emissor Nacional web. NFS-e com IBS/CBS a partir de 01/01/2027; NF-e/NFC-e de mercadorias a partir de 01/03/2027. Opção pelo regime regular não confirmada, com cancelamento eventual só até 20/12/2026.
 
 - **Simples puro (IBS/CBS dentro do DAS):** nenhum efeito direto. O ato não menciona Simples nem DAS e pressupõe bem adquirido ou importado ao amparo do Reporto, regime de incentivo à estrutura portuária. Não é o perfil descrito no caso (comércio por marketplace e oficina).
 - **Simples com opção pelo regime regular (híbrido):** também nenhum efeito direto nas operações descritas. Optar pelo regime regular não habilita ninguém no Reporto nem cria bem com tributo suspenso por esse regime. O ato não muda valor, crédito nem a decisão sobre eventual cancelamento da opção até 20/12/2026.
