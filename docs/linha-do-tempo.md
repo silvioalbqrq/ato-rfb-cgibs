@@ -95,6 +95,7 @@ Data = publicação.
 | Súmula Carf nº 250 | 21/09/2026 | Adquirente verifica elementos substanciais do documento fiscal no crédito incentivado, art. 62 da Lei nº 4.502/1964; fora da reforma, incluída em 28/12/2026 |
 | Portaria RFB nº 763/2026 | 23/11/2026 | Piloto RTC-CBS aberto a qualquer CNPJ |
 | ADE Cocad nº 96/2026 | 30/11/2026 | Natureza jurídica 413-8: pessoas físicas contribuintes da CBS e do IBS |
+| Complemento “CNPJ técnico” por perfil | 29/12/2026 | Quadro por perfil, critérios do nanoempreendedor, PFAE/PRPF, comparativo com MEI e alíquotas de 2027 na página do Ato Conjunto nº 6/2026, seção 9, com remissão na do nº 8/2026; calendário corrigido: regularização até 28/02/2027, cobrança só em 01/03/2027 |
 | Portaria MF nº 3.543/2026 | 30/11/2026 | Alíquotas específicas da CBS sobre combustíveis, efeitos em 01/03/2027 |
 | Decreto nº 13.194/2026 | 02/12/2026 | Revisão do Regulamento da CBS (Decreto nº 12.955/2026) |
 | Resolução CGIBS nº 23/2026 | 02/12/2026 | Revisão do Regulamento do IBS (Resolução CGIBS nº 6/2026) |

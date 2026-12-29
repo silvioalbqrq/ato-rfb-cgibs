@@ -190,7 +190,124 @@ nanoempreendedor, MEI e Simples está em outras normas e **não foi
 confirmada** nesta análise a partir de fonte oficial — não presumir
 equivalência de perfis.
 
-## 9. Fontes oficiais (URLs exatas retornadas na pesquisa)
+
+## 9. Complemento de 29/12/2026 — o “CNPJ técnico” por perfil
+
+Bloco incluído em 29/12/2026, a partir de material de estudo conferido
+contra as fontes oficiais citadas ao final desta seção. Onde a fonte
+oficial lida não confirmou o ponto, ele está marcado como
+**não confirmado**; as lacunas e divergências já registradas nesta
+página e na do Ato Conjunto nº 8/2026 permanecem.
+
+“CNPJ técnico” é a expressão corrente para a inscrição da pessoa
+física contribuinte da CBS e do IBS no CNPJ. A obrigação de cadastro
+com identificação única está no art. 59 da LC nº 214/2025; o art. 105
+do Decreto nº 12.955/2026 define esse cadastro como o CNPJ. A natureza
+jurídica própria foi instituída pelo Ato Declaratório Executivo Cocad
+nº 96, de 27/11/2026 (DOU de 30/11/2026): código **413-8**, “Pessoas
+físicas contribuintes da CBS e do IBS”, para a pessoa física obrigada
+à inscrição exclusivamente em razão da legislação da CBS e do IBS,
+desde que não compreendida em outra natureza jurídica específica.
+A inscrição é cadastral: não abre empresa, não transforma a pessoa
+física em pessoa jurídica nem em MEI, e o CPF continua existindo.
+
+### Quadro por perfil
+
+| Perfil | Regra prática |
+|---|---|
+| Profissional liberal em atividade vedada ao MEI | Obrigado à inscrição mesmo com receita baixa: sem ocupação permitida ao MEI, não há enquadramento como nanoempreendedor, qualquer que seja o faturamento |
+| Titular ou interino de cartório (serventia extrajudicial) | Contribuinte em nome próprio, com inscrição ligada ao CPF do responsável, sem se confundir com o CNPJ da serventia; a regra de uma inscrição por serventia consta de material de estudo e segue **não confirmada** em fonte oficial lida nesta inclusão |
+| Locador de imóveis | Contribuinte quando reúne os dois requisitos: mais de três imóveis distintos (quatro ou mais) e receita anual acima de R$ 240 mil, valor atualizado pelo IPCA — referência de R$ 260,5 mil até outubro de 2026 |
+| Produtor rural pessoa física | Acima de R$ 3,6 milhões de receita anual, ou optante pelo regime regular, é contribuinte e se inscreve; abaixo desse limite e fora do regime regular, vale a dispensa temporária do Ato Conjunto nº 8/2026 até 31/12/2028 |
+| Nanoempreendedor | Dispensado da inscrição e dos documentos fiscais de IBS/CBS até 31/12/2028 por este Ato nº 6, salvo opção pelo regime regular |
+
+### Critérios do nanoempreendedor
+
+Pela LC nº 214/2025, nanoempreendedor é a pessoa física com receita
+bruta inferior a 50% do limite do MEI que não aderiu a esse regime.
+Com o teto do MEI de R$ 110 mil em 2027 (abaixo), o limite prático de
+2027 fica **abaixo de R$ 55 mil** no ano. Na orientação oficial
+consultada, a dispensa pressupõe ainda **ocupação permitida ao MEI**:
+ganhar pouco não basta se a atividade não estiver na lista do MEI.
+O critério adicional de não ter outra empresa consta de material de
+estudo e segue **não confirmado** em fonte oficial lida nesta
+inclusão. Para motorista e entregador de aplicativo, só **25% da
+receita bruta** conta para o limite — o que corresponde, em 2027, a
+receita bruta efetiva de até cerca de **R$ 220 mil** no ano sem perder
+o enquadramento pelo critério de receita.
+
+### Sistemas e pedido
+
+O serviço de inscrição da Pessoa Física com Atividade Econômica
+(**PFAE**) foi liberado em **30/11/2026**, no Portal de Serviços da
+Receita Federal, com conta Gov.br de nível prata ou ouro, sem custo.
+O cadastro do produtor rural pessoa física (**PRPF**) segue sistema
+próprio; a data de liberação em 30/11/2026 consta de material de
+estudo e segue **não confirmada** em fonte oficial lida nesta
+inclusão. É possível ter **mais de um CNPJ técnico por CPF**, para
+categorias ou ocupações diferentes, mas não dois ativos com a mesma
+ocupação no mesmo endereço; ter empresa ou outro CNPJ não impede a
+inscrição da pessoa física.
+
+### Comparativo: CNPJ técnico × MEI × nanoempreendedor
+
+| Ponto | CNPJ técnico (PFAE/PRPF) | MEI | Nanoempreendedor |
+|---|---|---|---|
+| Quem é | Pessoa física contribuinte da CBS/IBS | Empresário individual no regime do Simples | Pessoa física de receita baixa, fora do MEI |
+| Limite de receita | Sem teto próprio; depende do perfil | R$ 110 mil em 2027 e R$ 140 mil a partir de 2028 (LC nº 238/2026, com a condição orçamentária do art. 3º) | Abaixo de 50% do limite do MEI: abaixo de R$ 55 mil em 2027 |
+| CNPJ | Inscrição cadastral 413-8, sem abrir empresa | CNPJ próprio de empresa | Dispensado até 31/12/2028, salvo regime regular |
+| Documento fiscal de IBS/CBS | Emite como contribuinte | No DAS, sem destaque próprio no Simples puro | Dispensado até 31/12/2028, salvo regime regular |
+| Tributo | CBS/IBS do regime regular, com crédito | DAS mensal fixo | Não contribuinte enquanto enquadrado |
+
+### Alíquotas de 2027 e reduções
+
+Em 2027, a cobrança padrão é CBS de **10,4%** mais IBS de **0,1%**
+(Resolução do Senado Federal nº 61/2026), com as reduções da
+LC nº 214/2025 aplicadas sobre as duas alíquotas, conforme o
+enquadramento da operação: **30%** para as profissões intelectuais
+regulamentadas do art. 127 (CBS de 7,28% e IBS de 0,07%); **60%** para
+os serviços de saúde e educação e demais grupos dos arts. 128 a 142
+(CBS de 4,16% e IBS de 0,04%); e **70%** para locação, cessão onerosa
+e arrendamento de imóveis do art. 261, parágrafo único (CBS de 3,12%
+e IBS de 0,03%). A redução não decorre do nome da profissão ou do
+serviço: depende dos requisitos e das listas da lei complementar.
+
+### Calendário corrigido
+
+Pelo Comunicado Conjunto RFB/CGIBS de 23/12/2026, os sistemas de
+cadastro ficam abertos para **regularização até 28/02/2027**, sem
+penalidade, e a **cobrança de CBS/IBS começa só em 01/03/2027** — não
+em 01/01/2027. Até 28/02/2027 seguem os tributos atuais, com destaque
+de CBS/IBS apenas em teste, e vale a exceção expressa do Simples
+puro, que não precisa modificar procedimentos nem destacar CBS/IBS
+nesse período. As dispensas deste Ato nº 6 e do Ato nº 8/2026, até
+31/12/2028, não são encurtadas pelo comunicado: são regras de perfis
+diferentes. Separação de camadas: o calendário de cobrança é fato do
+comunicado; a obrigação cadastral de cada perfil continua a dos
+regulamentos e dos atos de dispensa.
+
+### Efeito no Simples Nacional
+
+Nenhum direto para empresa do Simples puro, que já tem CNPJ e segue
+no DAS, com a exceção até 28/02/2027 e a data única de 01/03/2027. O
+cadastro alcança a pessoa física contribuinte do IBS/CBS; quem compra
+ou contrata de nanoempreendedor, produtor rural ou transportador
+autônomo dispensado convive, no período, com fornecedor sem CNPJ
+técnico e, no caso do nanoempreendedor, sem documento fiscal de
+IBS/CBS, sem presumir irregularidade só por isso.
+
+### Fontes oficiais deste complemento (consultadas em 29/12/2026)
+
+- ADE Cocad nº 96/2026 (DOU de 30/11/2026):
+  https://www.in.gov.br/web/dou/-/ato-declaratorio-executivo-cocad-n-96-de-27-de-novembro-de-2026-747115753
+- Página da RFB sobre normas do CNPJ da pessoa física:
+  https://www.gov.br/receitafederal/pt-br/acesso-a-informacao/acoes-e-programas/programas-e-atividades/cnpj-da-pessoa-fisica/normas
+- LC nº 214/2025, texto compilado (Planalto):
+  https://www.planalto.gov.br/ccivil_03/LEIS/LCP/Lcp214compilado.htm
+- Comunicado Conjunto de 23/12/2026 (CGIBS):
+  https://www.cgibs.gov.br/comite-gestor-do-ibs-e-receita-federal-emitem-comunicado-conjunto-sobre-adiamento-da-reforma-tributaria
+
+## 10. Fontes oficiais (URLs exatas retornadas na pesquisa)
 
 - Texto do ato — Normas da Receita Federal:
   https://normas.receita.fazenda.gov.br/sijut2consulta/link.action?idAto=153216

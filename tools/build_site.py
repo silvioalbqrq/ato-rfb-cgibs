@@ -117,7 +117,7 @@ def footer(prefix):
 <a href="{prefix}fontes.html">Fontes</a>
 <a href="https://silvioalbqrq.github.io/manual-emissao-dfe/">Manual de Emissão de DFe</a>
 </nav>
-<div class="fine">Análise didática para estudo — conteúdo informativo, não substitui o texto oficial publicado no DOU e no site do CGIBS. Atualizado em 28/12/2026.</div>
+<div class="fine">Análise didática para estudo — conteúdo informativo, não substitui o texto oficial publicado no DOU e no site do CGIBS. Atualizado em 29/12/2026.</div>
 </div></footer>'''
 
 # Ícone próprio da página da IN RFB nº 2.356/2026 (26/12/2026): percentual
@@ -265,7 +265,7 @@ def main():
     n_conj = len([c for c in conjuntos if 'nao-confirmados' not in c['stem']])
     body = f'''
 <div class="hero"><div>
-<p class="eyebrow">Publicado para estudo · Atualizado em 28/12/2026</p>
+<p class="eyebrow">Publicado para estudo · Atualizado em 29/12/2026</p>
 <h1>Atos Conjuntos e Técnicos RFB/CGIBS — e as demais normas da Reforma Tributária</h1>
 <p class="lead">Análise didática e detalhada, para estudo e leitura posterior, dos
 <strong>Atos Conjuntos RFB/CGIBS nº 1 a 27</strong> e dos <strong>Atos Técnicos

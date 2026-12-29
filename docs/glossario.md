@@ -85,3 +85,18 @@ Siglas usadas nas análises. Voltar ao [início](index.html).
   inclusive Ex-Tarifário. Não trata de IBS/CBS.
 - **Split Payment** — recolhimento do IBS/CBS no momento do pagamento da
   operação, por meio da Plataforma Pública do Split Payment.
+- **CNPJ técnico** — expressão corrente, sem existência formal nos
+  atos, para a inscrição da pessoa física contribuinte da CBS e do
+  IBS no CNPJ (natureza jurídica 413-8, ADE Cocad nº 96/2026), pelo
+  serviço PFAE ou, para o produtor rural, PRPF. É cadastro, não
+  abertura de empresa, e não substitui o CPF nem o MEI.
+  Nanoempreendedor e, temporariamente, produtor rural pessoa física
+  e transportador autônomo de carga estão dispensados até
+  31/12/2028 (Atos Conjuntos nº 6 e nº 8/2026). Quadro por perfil na
+  página do Ato Conjunto nº 6/2026, seção 9, incluído em 29/12/2026.
+- **Nanoempreendedor** — pessoa física com receita bruta inferior a
+  50% do limite do MEI que não aderiu a esse regime (LC nº 214/2025);
+  em 2027, abaixo de R$ 55 mil, com ocupação permitida ao MEI.
+  Dispensado de CNPJ técnico e de documentos fiscais de IBS/CBS até
+  31/12/2028, salvo opção pelo regime regular (Ato Conjunto
+  nº 6/2026). Incluído neste glossário em 29/12/2026.

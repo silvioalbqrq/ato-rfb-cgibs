@@ -198,6 +198,16 @@ nova da empresa do Simples criada por este ato. Qualquer relação entre
 TAC, MEI e Simples está em outras normas e **não foi confirmada** nesta
 análise a partir de fonte oficial.
 
+
+**Complemento de 29/12/2026:** o quadro por perfil do chamado
+“CNPJ técnico” — profissional liberal, cartório, locador, produtor
+rural e nanoempreendedor —, os critérios do nanoempreendedor, os
+sistemas PFAE/PRPF, o comparativo com MEI e as alíquotas de 2027
+entraram, datados, na página do Ato Conjunto nº 6/2026, seção 9, com
+o calendário corrigido pelo Comunicado Conjunto de 23/12/2026
+(regularização até 28/02/2027, cobrança só em 01/03/2027). As
+divergências e lacunas registradas nesta página permanecem.
+
 ## 9. Fontes oficiais (URLs exatas retornadas na pesquisa)
 
 - Texto assinado do ato — CGIBS (PDF oficial, disponibilizado em

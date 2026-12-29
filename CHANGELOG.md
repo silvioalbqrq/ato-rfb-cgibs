@@ -1,5 +1,31 @@
 # Histórico de alterações
 
+## 29/12/2026 — Complemento “CNPJ técnico” por perfil
+
+- A página do Ato Conjunto RFB/CGIBS nº 6/2026 ganhou, datada de
+  29/12/2026, a seção 9 com o quadro por perfil do chamado
+  “CNPJ técnico” (profissional liberal em atividade vedada ao MEI,
+  cartório, locador com quatro ou mais imóveis e receita acima do
+  limite atualizado, produtor rural acima de R$ 3,6 milhões e
+  nanoempreendedor), critérios do nanoempreendedor (abaixo de
+  R$ 55 mil em 2027, ocupação permitida ao MEI, regra dos 25% para
+  aplicativos), sistemas PFAE/PRPF e pedido pelo Portal de Serviços
+  com Gov.br prata ou ouro, mais de um CNPJ técnico por CPF sem
+  repetir ocupação e endereço, comparativo CNPJ técnico × MEI ×
+  nanoempreendedor, teto do MEI de R$ 110 mil em 2027 e R$ 140 mil
+  em 2028 pela LC nº 238/2026, alíquotas de 2027 com reduções de
+  30%, 60% e 70% e natureza jurídica 413-8 do ADE Cocad
+  nº 96/2026. Remissão datada na página do Ato Conjunto nº 8/2026 e
+  termos novos no glossário.
+- Calendário corrigido pelo Comunicado Conjunto de 23/12/2026:
+  regularização até 28/02/2027 e cobrança só em 01/03/2027, com a
+  exceção do Simples puro até 28/02/2027. Lacunas e divergências já
+  marcadas nas páginas dos Atos Conjuntos nº 6 e nº 8/2026 mantidas;
+  pontos não confirmados em fonte oficial lida nesta inclusão
+  marcados na página (uma inscrição por serventia, critério de não
+  ter outra empresa e data de liberação do PRPF). Contadores
+  inalterados (27/17/07/16/17), sem página nova.
+
 ## 28/12/2026 — Definição de crédito incentivado e textos neutros
 
 - A página da Súmula Carf nº 250 ganhou, datada de 28/12/2026, a

@@ -1,6 +1,6 @@
 # Atos Conjuntos e Técnicos, Portarias Conjuntas, Outras Normas e Notas Técnicas da Reforma Tributária — análise didática
 
-Atualizado em 28/12/2026.
+Atualizado em 29/12/2026.
 
 Site de estudo, no mesmo visual do
 [Manual de Emissão de DFe](https://silvioalbqrq.github.io/manual-emissao-dfe/),
@@ -130,3 +130,13 @@ dos atos normativos.
   24/12/2026) foi fechada em 28/12/2026 com o texto integral do DOU, edição
   extra C de 23/12/2026. Divergências de data de
   publicação de alguns atos, marcadas onde ocorrem.
+
+Em 29/12/2026, a página do Ato Conjunto RFB/CGIBS nº 6/2026 ganhou,
+datada, a seção 9 com o quadro por perfil do chamado “CNPJ técnico”
+(profissional liberal, cartório, locador, produtor rural e
+nanoempreendedor), critérios do nanoempreendedor, sistemas PFAE/PRPF,
+comparativo com MEI, teto do MEI pela LC nº 238/2026 e alíquotas de
+2027 com reduções de 30%, 60% e 70%, com remissão na página do Ato
+Conjunto nº 8/2026 e termos no glossário. Calendário corrigido pelo
+Comunicado Conjunto de 23/12/2026: regularização até 28/02/2027,
+cobrança só em 01/03/2027. Contadores inalterados (27/17/07/16/17).
