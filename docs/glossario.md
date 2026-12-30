@@ -14,6 +14,11 @@ Siglas usadas nas análises. Voltar ao [início](index.html).
   nº 214/2025; a tabela oficial é divulgada pelo Informe Técnico
   2025.002 (versão 1.80 incluída neste site em 29/12/2026, com 182
   códigos e 18 CST).
+- **Alíquota de referência × aplicável (2027)** — a referência da CBS em
+  2027 é 10,5% (Resolução do Senado Federal nº 61/2026); a aplicável é a
+  referência reduzida em 0,1 ponto percentual, ou seja, 10,4%, pelo Ato
+  Conjunto RFB/CGIBS nº 29/2026, incluído neste site em 30/12/2026. O IBS
+  de 2027 é 0,05% estadual + 0,05% municipal.
 - **CBS** — Contribuição Social sobre Bens e Serviços (federal).
 - **CGIBS** — Comitê Gestor do Imposto sobre Bens e Serviços.
 - **DAS** — Documento de Arrecadação do Simples Nacional.

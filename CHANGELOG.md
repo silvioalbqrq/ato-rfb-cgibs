@@ -1,5 +1,28 @@
 # Histórico de alterações
 
+## 30/12/2026 — Atos Conjuntos nº 28 e 29/2026
+
+- Entraram, com páginas próprias datadas de 30/12/2026, os Atos
+  Conjuntos RFB/CGIBS nº 28 e 29, ambos de 29/12/2026 e
+  disponibilizados no site do CGIBS em 29/12/2026, localizados na
+  verificação diária de 30/12/2026 na lista oficial de Atos Conjuntos.
+  O nº 28 estende a aplicação do Ato Conjunto nº 5/2026 (Programa
+  Nacional de Conformidade Tributária de 2026) ao período de
+  01/01/2027 a 28/02/2027, enquanto perdurarem os efeitos da decisão
+  homologatória nas ADIs nº 8.053/DF e nº 8.071/DF, e fixa em
+  28/02/2027 o prazo de retificação das inconsistências comunicadas.
+  O nº 29 fixa as alíquotas de 2027: CBS de referência de 10,5%
+  (Resolução do Senado Federal nº 61/2026), aplicável de 10,4% após a
+  redução de 0,1 ponto percentual; IBS de 0,05% estadual e 0,05%
+  municipal; divisão das alíquotas agregadas de serviços financeiros,
+  FGTS, incorporação imobiliária, parcelamento do solo e locação de
+  imóvel optantes; redutor de 39,7% da administração pública; e
+  arredondamento ao milésimo de ponto percentual. Registrado nas
+  páginas, na inicial, na linha do tempo, nas fontes e no glossário,
+  com o alerta do marco de cobrança em 01/03/2027 e da exceção do
+  Simples puro até 28/02/2027. Contadores: 29/17/07/16/18 (Atos
+  Conjuntos 27 → 29). Publicação no DOU: edição extra B da Seção 1 de 29/12/2026 (página não confirmada na consulta).
+
 ## 29/12/2026 — Página-índice "Normas e Informes Técnicos"
 
 - Criada, datada de 29/12/2026, a página-índice

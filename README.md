@@ -1,13 +1,20 @@
 # Atos Conjuntos e Técnicos, Portarias Conjuntas, Outras Normas e Notas Técnicas da Reforma Tributária — análise didática
 
-Atualizado em 29/12/2026.
+Atualizado em 30/12/2026.
 
 Site de estudo, no mesmo visual do
 [Manual de Emissão de DFe](https://silvioalbqrq.github.io/manual-emissao-dfe/),
 com análise didática e detalhada, para leitura posterior, de:
 
-- **Atos Conjuntos RFB/CGIBS**, desde o nº 1, de 22/12/2025, até o nº 27, de
-  22/12/2026, conforme a lista oficial do CGIBS consultada em 24/12/2026.
+- **Atos Conjuntos RFB/CGIBS**, desde o nº 1, de 22/12/2025, até o nº 29, de
+  29/12/2026, conforme a lista oficial do CGIBS consultada em 30/12/2026.
+  Os nº 28 e 29, de 29/12/2026, foram incluídos em 30/12/2026: o nº 28
+  estende o Programa de Conformidade de 2026 (Ato nº 5/2026) a janeiro e
+  fevereiro de 2027, com retificação de inconsistências até 28/02/2027; o
+  nº 29 fixa as alíquotas de 2027 (CBS de referência de 10,5%, aplicável de
+  10,4% após a redução de 0,1 ponto percentual; IBS de 0,05% estadual +
+  0,05% municipal), a divisão das alíquotas agregadas dos regimes
+  específicos e o redutor de 39,7% da administração pública.
   Os nº 24 a 27 foram publicados no CGIBS em 23/12/2026; do nº 26, a lista
   traz a ementa oficial sem PDF linkado, e o texto integral foi localizado
   no DOU, edição extra C de 23/12/2026, com a página completada em

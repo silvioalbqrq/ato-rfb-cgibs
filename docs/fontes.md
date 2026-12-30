@@ -245,3 +245,23 @@ conteúdo. No HubFiscal, o card individual do Informe Técnico
 2025.002 v1.80 foi substituído pelo card único dessa página-índice;
 as fontes oficiais de cada análise seguem nas páginas próprias e
 nesta página.
+
+## Atos Conjuntos nº 28 e 29/2026 (30/12/2026)
+
+Em 30/12/2026, a lista oficial de Atos Conjuntos do CGIBS
+(https://cgibs.gov.br/atos-conjuntos), consultada nessa data, trazia dois
+atos novos, ambos de 29/12/2026 e disponibilizados no CGIBS em
+29/12/2026, incluídos neste site com página própria datada de
+30/12/2026: o Ato Conjunto RFB/CGIBS nº 28/2026, que estende o Programa
+Nacional de Conformidade Tributária de 2026 (Ato Conjunto nº 5/2026) ao
+período de 01/01/2027 a 28/02/2027, com prazo de retificação das
+inconsistências até 28/02/2027, e o Ato Conjunto RFB/CGIBS nº 29/2026,
+que fixa as alíquotas de CBS e IBS de 2027 (CBS de referência de 10,5%,
+aplicável de 10,4% após a redução de 0,1 ponto percentual; IBS de 0,05%
+estadual e 0,05% municipal), a divisão das alíquotas agregadas dos
+regimes específicos e o redutor de 39,7% das operações contratadas pela
+administração pública. Textos integrais oficiais (PDF no CGIBS):
+https://cgibs.gov.br/upload/arquivos/202612/29230731-ato-conjunto-rfb-cgibs-28-29-12-dou.pdf
+e
+https://cgibs.gov.br/upload/arquivos/202612/29230730-ato-conjunto-rfb-cgibs-29-29-12-dou.pdf
+Publicação no DOU: edição extra B da Seção 1 de 29/12/2026 (página não confirmada na consulta de 30/12/2026). Contadores: 29/17/07/16/18.
