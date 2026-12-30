@@ -1,5 +1,19 @@
 # Histórico de alterações
 
+## 30/12/2026 — Consolidação NT/IT: listagem duplicada sai da inicial
+
+- Removida, em 30/12/2026, a listagem duplicada dos 18 cards de
+  Notas Técnicas, Informes Técnicos e Diversos da página inicial,
+  que passou a trazer só a remissão datada ao índice "Normas e
+  Informes Técnicos" (`notas-tecnicas.html`, criado em
+  29/12/2026). Nenhuma análise foi apagada: as 18 (14 NT, 3 IT e
+  1 Diversos) continuam nas páginas próprias, acessíveis pelo
+  índice, pelo menu e pela busca da inicial, que remete ao
+  índice. Ajustados hero, selo, regra de leitura, menu, rodapé e
+  breadcrumb das análises; nota datada no índice, nas fontes e
+  na linha do tempo. Contadores da página inicial: antes
+  29/17/07/16/18, depois 29/17/07/16 (o 18 fica no índice).
+
 ## 30/12/2026 — Atos Conjuntos nº 28 e 29/2026
 
 - Entraram, com páginas próprias datadas de 30/12/2026, os Atos

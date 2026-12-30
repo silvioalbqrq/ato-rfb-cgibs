@@ -7,6 +7,11 @@ documentos fiscais eletrônicos. O conteúdo de cada análise continua
 na página própria, sem duplicação: esta página é apenas o índice.
 Voltar ao [início](index.html).
 
+Em 30/12/2026, a listagem duplicada dos 18 cards foi removida da
+página inicial, que passou a trazer só a remissão a este índice.
+Nenhuma análise foi apagada: as 18 continuam nas páginas próprias,
+acessíveis por esta página.
+
 Nota Técnica não é Ato Conjunto nem Ato Técnico Conjunto: é o
 documento técnico — leiaute, campos, validações, eventos e tabelas de
 IBS, CBS e Imposto Seletivo — que os atos técnicos aprovam. A

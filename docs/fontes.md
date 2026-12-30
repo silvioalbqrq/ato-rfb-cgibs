@@ -265,3 +265,18 @@ https://cgibs.gov.br/upload/arquivos/202612/29230731-ato-conjunto-rfb-cgibs-28-2
 e
 https://cgibs.gov.br/upload/arquivos/202612/29230730-ato-conjunto-rfb-cgibs-29-29-12-dou.pdf
 Publicação no DOU: edição extra B da Seção 1 de 29/12/2026 (página não confirmada na consulta de 30/12/2026). Contadores: 29/17/07/16/18.
+
+## Consolidação NT/IT na página inicial (30/12/2026)
+
+Em 30/12/2026, a listagem duplicada dos 18 cards de Notas
+Técnicas, Informes Técnicos e Diversos foi removida da página
+inicial, que ficou com quatro seções (Atos Conjuntos, Atos
+Técnicos Conjuntos, Portarias Conjuntas e Outras normas), a
+remissão datada ao índice "Normas e Informes Técnicos"
+(`notas-tecnicas.html`, criado em 29/12/2026) e o Comunicado
+Conjunto como documento relacionado. Nenhuma análise foi
+apagada: as 18 (14 NT, 3 IT e 1 Diversos) continuam nas páginas
+próprias e encontráveis pelo índice e pela busca da inicial,
+que remete ao índice. Contadores da página inicial:
+29/17/07/16; o 18 das análises de NT/IT/Diversos fica no
+índice.

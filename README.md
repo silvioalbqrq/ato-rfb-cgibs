@@ -72,7 +72,10 @@ com análise didática e detalhada, para leitura posterior, de:
   até 04/01/2027) ganhou página própria, levando a seção a 18 páginas.
   Em 29/12/2026, a página-índice `notas-tecnicas.html`
   ("Normas e Informes Técnicos") passou a reunir as 18 análises em
-  um só lugar, sem duplicar conteúdo nem entrar no contador.
+  um só lugar, sem duplicar conteúdo nem entrar no contador. Em
+  30/12/2026, a listagem duplicada dos 18 cards foi removida da
+  página inicial, que ficou com a remissão datada ao índice;
+  nenhuma análise foi apagada.
   Seção própria,
   fora dos contadores das séries; itens sem referência à reforma ficaram
   fora, com registro nas fontes.
@@ -103,9 +106,12 @@ python3 tools/build_site.py
 
 ## Estrutura
 
-- `index.html` — página inicial, com busca e cards das cinco seções
-  (Atos Conjuntos, Atos Técnicos Conjuntos, Portarias Conjuntas, Outras
-  normas e Notas Técnicas/Informes Técnicos/Diversos) e do comunicado.
+- `index.html` — página inicial, com busca e cards das quatro seções
+  (Atos Conjuntos, Atos Técnicos Conjuntos, Portarias Conjuntas e Outras
+  normas), do comunicado e da remissão ao índice
+  `notas-tecnicas.html` ("Normas e Informes Técnicos", 18 análises de
+  NT/IT/Diversos; listagem duplicada removida da inicial em
+  30/12/2026).
 - `atos-conjuntos/`, `atos-tecnicos/`, `portarias-conjuntas/`,
   `outras-normas/` e `notas-tecnicas/` — páginas geradas de cada ato,
   portaria, norma e nota técnica/informe; `comunicados/` — página do
@@ -137,7 +143,7 @@ dos atos normativos.
 
 ## Ressalvas
 
-- Conteúdo informativo, atualizado em 28/12/2026. Não substitui o texto
+- Conteúdo informativo, atualizado em 30/12/2026. Não substitui o texto
   oficial do DOU/CGIBS, a análise do contador nem a orientação da
   administração tributária.
 - A lacuna da página do nº 26 (análise só com a ementa oficial em

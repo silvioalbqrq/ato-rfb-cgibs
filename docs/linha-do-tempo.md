@@ -134,6 +134,7 @@ publicação da versão de referência analisada.
 | Informes Técnicos de tabelas | 23–24/12/2026 | cClassTrib, alíquotas, meios de pagamento e IS |
 | Informe Técnico 2025.002 v1.80 | 23/12/2026 | Tabela cClassTrib: 9 códigos novos, indicadores alterados em 6 códigos, 173 → 182 códigos, implantação até 04/01/2027 (página própria incluída em 29/12/2026) |
 | Página-índice "Normas e Informes Técnicos" | 29/12/2026 | Índice único das 18 análises de NT, IT e Diversos, sem duplicar conteúdo; card único correspondente na aba Normas do HubFiscal |
+| Consolidação na página inicial | 30/12/2026 | Listagem duplicada dos 18 cards removida da inicial, com remissão datada ao índice; análises mantidas nas páginas próprias |
 | Informes Técnicos complementares | 26/12/2026 | Biocombustível, NF-e ABI, CFOP, meios de pagamento e ajuste |
 | Diversos — tabelas da reforma | 26/12/2026 | Planilhas de cClassTrib, cCredPres, alíquotas, redutor e IS |
 

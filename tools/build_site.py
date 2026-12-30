@@ -97,7 +97,7 @@ def header(prefix, active):
 <a href="{prefix}index.html#atos-tecnicos"{cls('tecnicos')}>Atos Técnicos</a>
 <a href="{prefix}index.html#portarias-conjuntas"{cls('portarias')}>Portarias Conjuntas</a>
 <a href="{prefix}index.html#outras-normas"{cls('outras')}>Outras normas</a>
-<a href="{prefix}index.html#notas-tecnicas"{cls('notas')}>Notas Técnicas</a>
+<a href="{prefix}notas-tecnicas.html"{cls('notas')}>Notas Técnicas</a>
 <a href="{prefix}fontes.html"{cls('fontes')}>Fontes</a>
 </nav></div></header>'''
 
@@ -110,7 +110,7 @@ def footer(prefix):
 <a href="{prefix}index.html#atos-tecnicos">Atos Técnicos Conjuntos</a>
 <a href="{prefix}index.html#portarias-conjuntas">Portarias Conjuntas</a>
 <a href="{prefix}index.html#outras-normas">Outras normas da reforma</a>
-<a href="{prefix}index.html#notas-tecnicas">Notas Técnicas, Informes e Diversos</a>
+<a href="{prefix}notas-tecnicas.html">Normas e Informes Técnicos</a>
 <a href="{prefix}index.html#comunicados">Comunicado do adiamento</a>
 <a href="{prefix}linha-do-tempo.html">Linha do tempo</a>
 <a href="{prefix}glossario.html">Glossário</a>
@@ -135,7 +135,7 @@ IN2353_PNG180 = 'iVBORw0KGgoAAAANSUhEUgAAALQAAAC0CAYAAAA9zQYyAAAmEUlEQVR42u2deZx
 
 def page(title, body, prefix='', active='inicio', desc=None, path='', icon=None):
     if not desc:
-        desc = 'Análise didática dos Atos Conjuntos e Técnicos RFB/CGIBS, Portarias Conjuntas, outras normas e Notas Técnicas, Informes e Diversos da Reforma Tributária.'
+        desc = 'Análise didática dos Atos Conjuntos e Técnicos RFB/CGIBS, Portarias Conjuntas e outras normas da Reforma Tributária, com índice de Notas Técnicas, Informes e Diversos.'
     desc = desc[:160].rsplit(' ', 1)[0] if len(desc) > 160 else desc
     url = SITE + path
     t, d = html.escape(title), html.escape(desc)
@@ -209,7 +209,7 @@ def official_link(it):
     rotulo = ('Documento oficial' if it['sub'] == 'comunicados' else 'Texto oficial da portaria' if it['sub'] == 'portarias-conjuntas' else 'Texto oficial da norma' if it['sub'] in ('outras-normas','notas-tecnicas') else 'Texto oficial do ato') if direto else 'Página oficial sobre o documento'
     return f'<p class="ato-link"><strong>{rotulo}:</strong> <a href="{html.escape(url, quote=True)}" target="_blank" rel="noopener noreferrer">{html.escape(url)}</a></p>'
 
-def build_pages(items, active, label):
+def build_pages(items, active, label, crumb_href=None):
     for idx, it in enumerate(items):
         prev = items[idx-1] if idx > 0 else None
         nxt = items[idx+1] if idx + 1 < len(items) else None
@@ -220,7 +220,8 @@ def build_pages(items, active, label):
         seal_icon = {'in-rfb-2356-2026': 'in-rfb-2356', 'in-rfb-2353-2026': 'in-rfb-2353'}.get(it['stem'])
         seal = (f'<img src="../assets/{seal_icon}/favicon.svg" width="20" height="20" alt="" aria-hidden="true" '
                 'style="vertical-align:-4px;margin-right:6px;border-radius:5px">') if seal_icon else ''
-        body = (f'<div class="crumb">{seal}<a href="../index.html">Início</a> · {label}</div>'
+        crumb_label = f'<a href="{crumb_href}">{label}</a>' if crumb_href else label
+        body = (f'<div class="crumb">{seal}<a href="../index.html">Início</a> · {crumb_label}</div>'
                 f'<article class="article">{md2html(it["md"])}</article>' + official_link(it) + pager)
         out = ROOT / it['sub'] / f'{it["stem"]}.html'
         out.parent.mkdir(exist_ok=True)
@@ -254,7 +255,7 @@ def main():
     build_pages(comunicados, 'inicio', 'Comunicados — documento relacionado')
     build_pages(portarias, 'portarias', 'Portarias Conjuntas')
     build_pages(outras, 'outras', 'Outras normas da Reforma Tributária')
-    build_pages(notas, 'notas', 'Notas Técnicas da Reforma Tributária')
+    build_pages(notas, 'notas', 'Normas e Informes Técnicos', crumb_href='../notas-tecnicas.html')
     for extra in ['fontes', 'glossario', 'linha-do-tempo', 'notas-tecnicas']:
         p = ROOT / 'docs' / f'{extra}.md'
         if p.exists():
@@ -263,6 +264,9 @@ def main():
             body = f'<article class="article">{md2html(md)}</article>'
             (ROOT / f'{extra}.html').write_text(page(t, body, active='fontes' if extra == 'fontes' else 'notas' if extra == 'notas-tecnicas' else 'inicio', desc=f'{t} — Atos, Portarias, outras normas e Notas Técnicas da Reforma Tributária (IBS/CBS).', path=f'{extra}.html'), encoding='utf-8')
     n_conj = len([c for c in conjuntos if 'nao-confirmados' not in c['stem']])
+    notas_search = html.escape((
+        'notas tecnicas informes tecnicos diversos normas e informes tecnicos ' +
+        ' '.join(it['title'] + ' ' + it['ementa'] for it in notas)).lower())
     body = f'''
 <div class="hero"><div>
 <p class="eyebrow">Publicado para estudo · Atualizado em 30/12/2026</p>
@@ -270,22 +274,25 @@ def main():
 <p class="lead">Análise didática e detalhada, para estudo e leitura posterior, dos
 <strong>Atos Conjuntos RFB/CGIBS nº 1 a 29</strong> e dos <strong>Atos Técnicos
 Conjuntos nº 1 a 17</strong>, das <strong>Portarias Conjuntas</strong> da Reforma
-Tributária e da administração tributária, das <strong>Outras normas da Reforma
-Tributária</strong> e das <strong>Notas Técnicas, Informes Técnicos e Diversos</strong>
-do Portal da NF-e — mais o <strong>Comunicado Conjunto</strong> do adiamento, como
+Tributária e da administração tributária e das <strong>Outras normas da Reforma
+Tributária</strong> — mais o índice <strong>Normas e Informes Técnicos</strong>,
+que reúne as Notas Técnicas, Informes Técnicos e Diversos do Portal da NF-e, e o
+<strong>Comunicado Conjunto</strong> do adiamento, como
 documento relacionado. Em cada página: o que a norma determina, quem é afetado,
 vigência, o que ela <strong>não</strong> muda e o efeito para o Simples Nacional.
 Sem inventar: confirmado, interpretação e lacuna vêm separados.</p>
 <div class="seals"><span class="seal">✓ Fonte oficial CGIBS/RFB/DOU</span>
-<span class="seal">▦ Cinco seções + documento relacionado, sem confundir os números</span>
+<span class="seal">▦ Quatro seções, índice NT/IT e documento relacionado, sem confundir os números</span>
 <span class="seal">◷ Cobrança CBS/IBS: 01/03/2027</span></div>
 </div>
 <aside class="panel"><h3>Regra de leitura</h3>
-<p>Este site reúne <strong>cinco seções</strong> — Atos Conjuntos (nº 1 a 29),
-Atos Técnicos Conjuntos (nº 1 a 17), Portarias Conjuntas, Outras normas da
-Reforma Tributária e Notas Técnicas, Informes Técnicos e Diversos do Portal
-da NF-e — mais o Comunicado Conjunto, documento relacionado fora dos
-contadores. São <strong>séries e espécies diferentes</strong>: a numeração das
+<p>Esta página reúne <strong>quatro seções</strong> — Atos Conjuntos (nº 1 a 29),
+Atos Técnicos Conjuntos (nº 1 a 17), Portarias Conjuntas e Outras normas da
+Reforma Tributária. As 18 análises de Notas Técnicas, Informes Técnicos e
+Diversos do Portal da NF-e ficam no índice
+<a href="notas-tecnicas.html">Normas e Informes Técnicos</a>, sem listagem
+duplicada aqui (consolidação de 30/12/2026). E há ainda o Comunicado
+Conjunto, documento relacionado fora dos contadores. São <strong>séries e espécies diferentes</strong>: a numeração das
 portarias conjuntas é compartilhada por composições variadas de signatários
 (MF/CGIBS, STN/SOF, RFB/PGFN/MF, STN/RFB/MF) e a das notas técnicas se repete
 por documento fiscal — o nº 17 de uma não é o nº 17 da outra. E, pelo Comunicado Conjunto
@@ -297,7 +304,6 @@ citados nos atos devem ser relidos com esse marco.</p>
 <div><b>{len(tecnicos):02d}</b><span>Atos Técnicos analisados</span></div>
 <div><b>{len(portarias):02d}</b><span>Portarias Conjuntas analisadas</span></div>
 <div><b>{len(outras):02d}</b><span>Outras normas da reforma</span></div>
-<div><b>{len(notas):02d}</b><span>Notas Técnicas, Informes e Diversos</span></div>
 </div></aside></div>
 
 <section id="comunicados">
@@ -372,17 +378,24 @@ apenas consequencial ficaram registrados como fila nas
 </section>
 
 <section id="notas-tecnicas">
-<p class="sec-eyebrow">Portal da NF-e e portais DF-e · incluídas em 25/12/2026, Informes Técnicos e Diversos em 26/12/2026, Informe Técnico 2025.002 v1.80 em 29/12/2026</p>
-<h2 class="sec">Notas Técnicas, Informes Técnicos e Diversos</h2>
-<p class="sec-sub">Especificações técnicas dos documentos fiscais eletrônicos —
-leiaute, campos, validações, eventos e tabelas de IBS, CBS e Imposto Seletivo —
-localizadas na lista de Notas Técnicas do <strong>Portal da NF-e</strong>
-e nos portais dos demais DF-e, incluídas em 25/12/2026. Em 26/12/2026, a aba Documentos do Portal da NF-e foi conferida nas opções <strong>Informes Técnicos</strong> e <strong>Diversos</strong>: entraram os informes complementares da reforma e as planilhas de tabelas de Diversos, sem duplicar a página de informes de tabelas. Em 29/12/2026, o <strong>Informe Técnico 2025.002 v1.80</strong> (tabela cClassTrib, 9 códigos novos, implantação até 04/01/2027) ganhou página própria. Nota Técnica
-não é Ato Conjunto nem Ato Técnico Conjunto: é o documento técnico que os atos
-técnicos aprovam. A numeração se repete por documento — a NT 2026.005 da NF-e
-não é a NT 2026.005 do CT-e. NTs sem referência à reforma ficaram fora, com
-registro nas <a href="fontes.html">fontes</a>. Índice único da seção, criado em 29/12/2026: <a href="notas-tecnicas.html">Normas e Informes Técnicos</a>.</p>
-<div class="grid" id="grid-notas">{cards(notas)}</div>
+<p class="sec-eyebrow">Índice único · consolidação em 30/12/2026</p>
+<h2 class="sec">Normas e Informes Técnicos</h2>
+<p class="sec-sub">As <strong>{len(notas)} análises</strong> de Notas Técnicas (NT),
+Informes Técnicos (IT) e Diversos do Portal da NF-e e dos portais dos demais
+DF-e — especificações de leiaute, campos, validações, eventos e tabelas de
+IBS, CBS e Imposto Seletivo — ficam reunidas no índice
+<a href="notas-tecnicas.html">Normas e Informes Técnicos</a>, criado em
+29/12/2026. Em 30/12/2026, a listagem duplicada dos cards foi removida desta
+página inicial: cada análise continua na página própria, acessível pelo
+índice, sem duplicação. Nota Técnica não é Ato Conjunto nem Ato Técnico
+Conjunto: é o documento técnico que os atos técnicos aprovam, e a numeração
+se repete por documento fiscal.</p>
+<div class="grid" id="grid-notas"><a class="card" href="notas-tecnicas.html" data-search="{notas_search}">
+<div class="num">NT/IT</div><h3>Normas e Informes Técnicos — índice das {len(notas)} análises</h3>
+<p>14 Notas Técnicas, 3 Informes Técnicos e 1 análise de Diversos do Portal
+da NF-e, agrupados por espécie, cada um com página própria.</p>
+<div class="meta">Índice criado em 29/12/2026 · listagem da inicial removida em 30/12/2026</div>
+<div class="open">Abrir índice →</div></a></div>
 </section>
 
 <section><div class="band">
