@@ -255,13 +255,13 @@ def main():
     build_pages(portarias, 'portarias', 'Portarias Conjuntas')
     build_pages(outras, 'outras', 'Outras normas da Reforma Tributária')
     build_pages(notas, 'notas', 'Notas Técnicas da Reforma Tributária')
-    for extra in ['fontes', 'glossario', 'linha-do-tempo']:
+    for extra in ['fontes', 'glossario', 'linha-do-tempo', 'notas-tecnicas']:
         p = ROOT / 'docs' / f'{extra}.md'
         if p.exists():
             md = p.read_text(encoding='utf-8')
             t = re.search(r'^#\s+(.*)', md, re.M).group(1)
             body = f'<article class="article">{md2html(md)}</article>'
-            (ROOT / f'{extra}.html').write_text(page(t, body, active='fontes' if extra == 'fontes' else 'inicio', desc=f'{t} — Atos, Portarias, outras normas e Notas Técnicas da Reforma Tributária (IBS/CBS).', path=f'{extra}.html'), encoding='utf-8')
+            (ROOT / f'{extra}.html').write_text(page(t, body, active='fontes' if extra == 'fontes' else 'notas' if extra == 'notas-tecnicas' else 'inicio', desc=f'{t} — Atos, Portarias, outras normas e Notas Técnicas da Reforma Tributária (IBS/CBS).', path=f'{extra}.html'), encoding='utf-8')
     n_conj = len([c for c in conjuntos if 'nao-confirmados' not in c['stem']])
     body = f'''
 <div class="hero"><div>
@@ -381,7 +381,7 @@ e nos portais dos demais DF-e, incluídas em 25/12/2026. Em 26/12/2026, a aba Do
 não é Ato Conjunto nem Ato Técnico Conjunto: é o documento técnico que os atos
 técnicos aprovam. A numeração se repete por documento — a NT 2026.005 da NF-e
 não é a NT 2026.005 do CT-e. NTs sem referência à reforma ficaram fora, com
-registro nas <a href="fontes.html">fontes</a>.</p>
+registro nas <a href="fontes.html">fontes</a>. Índice único da seção, criado em 29/12/2026: <a href="notas-tecnicas.html">Normas e Informes Técnicos</a>.</p>
 <div class="grid" id="grid-notas">{cards(notas)}</div>
 </section>
 

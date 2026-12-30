@@ -63,6 +63,9 @@ com análise didática e detalhada, para leitura posterior, de:
   o Informe Técnico 2025.002 v1.80 (tabela cClassTrib: 9 códigos novos,
   indicadores alterados em 6 códigos, 173 → 182 códigos, implantação
   até 04/01/2027) ganhou página própria, levando a seção a 18 páginas.
+  Em 29/12/2026, a página-índice `notas-tecnicas.html`
+  ("Normas e Informes Técnicos") passou a reunir as 18 análises em
+  um só lugar, sem duplicar conteúdo nem entrar no contador.
   Seção própria,
   fora dos contadores das séries; itens sem referência à reforma ficaram
   fora, com registro nas fontes.

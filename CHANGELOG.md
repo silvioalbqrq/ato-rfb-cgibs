@@ -1,5 +1,19 @@
 # Histórico de alterações
 
+## 29/12/2026 — Página-índice "Normas e Informes Técnicos"
+
+- Criada, datada de 29/12/2026, a página-índice
+  `notas-tecnicas.html` ("Normas e Informes Técnicos"), reunindo em
+  um só lugar as 18 análises da seção de Notas Técnicas (NT),
+  Informes Técnicos (IT) e Diversos, agrupadas por espécie, sem
+  duplicar o conteúdo das páginas próprias e sem entrar no contador
+  da seção. A inicial passou a remeter ao índice. No HubFiscal, o
+  conteúdo de NT/IT passou a ser acessado por um card único
+  "Normas e Informes Técnicos" na aba Normas, e o card individual
+  do Informe Técnico 2025.002 v1.80 foi removido para não duplicar;
+  a análise dele continua nesta seção. Contadores inalterados:
+  27/17/07/16/18.
+
 ## 29/12/2026 — Informe Técnico 2025.002 v1.80 em Notas Técnicas, Informes e Diversos
 
 - Entrou, com página própria datada de 29/12/2026, o Informe Técnico

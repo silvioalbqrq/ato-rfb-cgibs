@@ -235,3 +235,13 @@ fonte oficial lida nesta inclusão, marcados na página: uma inscrição
 por serventia para cartório, critério de não ter outra empresa para o
 nanoempreendedor e data de liberação do sistema PRPF. Contadores
 inalterados (27/17/07/16/17), pois não entrou página nova.
+
+## Página-índice de NT/IT (29/12/2026)
+
+Em 29/12/2026, foi criada a página-índice "Normas e Informes
+Técnicos" (`notas-tecnicas.html`), reunindo as 18 análises da seção
+de Notas Técnicas, Informes Técnicos e Diversos sem duplicar
+conteúdo. No HubFiscal, o card individual do Informe Técnico
+2025.002 v1.80 foi substituído pelo card único dessa página-índice;
+as fontes oficiais de cada análise seguem nas páginas próprias e
+nesta página.
