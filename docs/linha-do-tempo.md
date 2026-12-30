@@ -90,6 +90,9 @@ Súmula Carf nº 250, incluídos em 28/12/2026, e a Lei nº 15.588/2026
 (atualização da página da MP nº 1.399/2026) e a Resolução do Senado
 Federal nº 61/2026, em 30/12/2026 —
 a súmula fora do critério da reforma, pois não trata de IBS/CBS.
+Em 30/12/2026, as 4 instruções normativas da Receita Federal da
+seção foram reunidas na página-índice "IN RFB em Foco", em ordem de
+número, e a listagem individual delas saiu da página inicial.
 Data = publicação.
 
 | Norma | Data | Tema em uma linha |
@@ -113,6 +116,7 @@ Data = publicação.
 | IN RFB nº 2.356/2026 | 16/12/2026 | Retenções de IR e CSLL: fim dos 4,65%, CSLL de 1% no código 5987 (incluída em 26/12/2026) |
 | Parecer Cosit nº 23/2026 | 16/12/2026 | CBS não compensa com outros tributos federais; exceção do crédito escritural de PIS/Cofins via PUC (incluído em 28/12/2026) |
 | ADI RFB nº 9/2026 | 18/12/2026 | Habilitações de PIS/Cofins/IPI valem para benefícios da CBS e do IS |
+| Página-índice "IN RFB em Foco" | 30/12/2026 | Índice único das 4 INs RFB da seção, em ordem de número (2.055/2021, 2.353/2026, 2.355/2026 e 2.356/2026), sem duplicar conteúdo; listagem individual removida da inicial, análises mantidas nas páginas próprias; seção segue com 17 normas (13 cards + card-índice) |
 
 ## Notas Técnicas da Reforma Tributária (Portal da NF-e, incluídas em 25/12/2026)
 

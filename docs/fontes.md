@@ -306,3 +306,20 @@ https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15588.htm
 e https://www.in.gov.br/web/dou/-/resolucao-n-61-de-2026-749899050
 Contadores da página inicial: 29/17/07/17 (Outras normas
 16 → 17; a lei é atualização de página existente e não soma).
+
+## Página-índice IN RFB em Foco (30/12/2026)
+
+Em 30/12/2026, foi criada a página-índice "IN RFB em Foco"
+(`in-rfb-em-foco.html`), reunindo as 4 instruções normativas da
+Receita Federal com página de análise própria neste site — IN RFB
+nº 2.055/2021, nº 2.353/2026, nº 2.355/2026 e nº 2.356/2026 — em
+ordem de número, do menor para o maior, sem duplicar conteúdo.
+INs apenas citadas dentro das análises, sem página própria, não
+entram no índice. Na página inicial, a listagem individual das
+4 INs foi substituída pelo card único de remissão ao índice;
+nenhuma análise foi apagada, e a busca da inicial remete ao
+índice. As fontes oficiais de cada análise seguem nas páginas
+próprias e nesta página. Contadores da página inicial:
+29/17/07/17, inalterados — a seção de Outras normas segue com
+17 normas (13 cards individuais mais o card-índice, que reúne
+as 4 INs e não entra na contagem).

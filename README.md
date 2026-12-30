@@ -65,7 +65,14 @@ com análise didática e detalhada, para leitura posterior, de:
   nº 61/2026 (DOU de 11/12/2026): referência da CBS de 2027 em
   10,5% (aplicável de 10,4%, com IBS de 0,1%) e redutor de 39,7%
   das compras públicas, com fornecedor do Simples ou MEI fora do
-  redutor, levando a seção a 17 normas.
+  redutor, levando a seção a 17 normas. Ainda em 30/12/2026, as
+  4 instruções normativas da Receita Federal da seção (IN RFB
+  nº 2.055/2021, nº 2.353/2026, nº 2.355/2026 e nº 2.356/2026)
+  foram reunidas na página-índice `in-rfb-em-foco.html`
+  ("IN RFB em Foco"), em ordem de número, e a listagem individual
+  delas na página inicial foi substituída pelo card único de
+  remissão ao índice, sem apagar análise nenhuma; a seção segue
+  com 17 normas (13 cards individuais mais o card-índice).
   Seção própria, fora dos
   contadores das séries; normas sem referência à
   reforma ficaram fora e atos internos do CGIBS ficaram como
@@ -131,6 +138,11 @@ python3 tools/build_site.py
 - `docs/atos-conjuntos/`, `docs/atos-tecnicos/`, `docs/portarias-conjuntas/`,
   `docs/outras-normas/`, `docs/notas-tecnicas/` e `docs/comunicados/` —
   textos-fonte em Markdown.
+- `notas-tecnicas.html` — página-índice "Normas e Informes
+  Técnicos" (18 análises de NT/IT/Diversos); `in-rfb-em-foco.html`
+  — página-índice "IN RFB em Foco" (4 INs RFB em ordem de número,
+  criada em 30/12/2026). Fontes em `docs/notas-tecnicas.md` e
+  `docs/in-rfb-em-foco.md`.
 - `linha-do-tempo.html`, `glossario.html`, `fontes.html` — páginas de apoio.
 - `assets/css/style.css` — visual (creme `#F6F1E5`, verde-escuro `#123D2C`,
   vermelho-tijolo `#9B2D23`, Fraunces + Inter), o mesmo do Manual de Emissão

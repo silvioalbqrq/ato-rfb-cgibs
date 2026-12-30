@@ -243,6 +243,8 @@ def build_pages(items, active, label, crumb_href=None):
         seal = (f'<img src="../assets/{seal_icon}/favicon.svg" width="20" height="20" alt="" aria-hidden="true" '
                 'style="vertical-align:-4px;margin-right:6px;border-radius:5px">') if seal_icon else ''
         crumb_label = f'<a href="{crumb_href}">{label}</a>' if crumb_href else label
+        if it['sub'] == 'outras-normas' and it['stem'].startswith('in-rfb-'):
+            crumb_label = f'<a href="../in-rfb-em-foco.html">IN RFB em Foco</a> · {label}'
         body = (f'<div class="crumb">{seal}<a href="../index.html">Início</a> · {crumb_label}</div>'
                 f'<article class="article">{md2html(it["md"])}</article>' + official_link(it) + pager)
         out = ROOT / it['sub'] / f'{it["stem"]}.html'
@@ -279,14 +281,32 @@ def main():
     build_pages(outras, 'outras', 'Outras normas da Reforma Tributária')
     build_pages(notas, 'notas', 'Normas e Informes Técnicos', crumb_href='../notas-tecnicas.html')
     build_redirects()
-    for extra in ['fontes', 'glossario', 'linha-do-tempo', 'notas-tecnicas']:
+    for extra in ['fontes', 'glossario', 'linha-do-tempo', 'notas-tecnicas', 'in-rfb-em-foco']:
         p = ROOT / 'docs' / f'{extra}.md'
         if p.exists():
             md = p.read_text(encoding='utf-8')
             t = re.search(r'^#\s+(.*)', md, re.M).group(1)
             body = f'<article class="article">{md2html(md)}</article>'
-            (ROOT / f'{extra}.html').write_text(page(t, body, active='fontes' if extra == 'fontes' else 'notas' if extra == 'notas-tecnicas' else 'inicio', desc=f'{t} — Atos, Portarias, outras normas e Notas Técnicas da Reforma Tributária (IBS/CBS).', path=f'{extra}.html'), encoding='utf-8')
+            (ROOT / f'{extra}.html').write_text(page(t, body, active='fontes' if extra == 'fontes' else 'notas' if extra == 'notas-tecnicas' else 'outras' if extra == 'in-rfb-em-foco' else 'inicio', desc=f'{t} — Atos, Portarias, outras normas e Notas Técnicas da Reforma Tributária (IBS/CBS).', path=f'{extra}.html'), encoding='utf-8')
     n_conj = len([c for c in conjuntos if 'nao-confirmados' not in c['stem']])
+    ins = sorted([o for o in outras if o['stem'].startswith('in-rfb-')],
+                 key=lambda o: int(re.search(r'in-rfb-(\d+)', o['stem']).group(1)))
+    outras_sem_in = [o for o in outras if not o['stem'].startswith('in-rfb-')]
+    in_search = html.escape((
+        'in rfb em foco instrucao normativa instrucoes normativas receita federal ' +
+        ' '.join(it['title'] + ' ' + it['ementa'] for it in ins)).lower())
+    in_card = f'''<a class="card" href="in-rfb-em-foco.html" data-search="{in_search}">
+<div class="num">IN</div><h3>IN RFB em Foco — índice das {len(ins)} instruções normativas</h3>
+<p>IN RFB nº 2.055/2021 (restituição e compensação, com o PUC da CBS),
+nº 2.353/2026 (Dirbi com 211 itens e CBS), nº 2.355/2026 (PUC do saldo de
+PIS/Cofins contra a CBS) e nº 2.356/2026 (retenções de IR e CSLL), em ordem
+de número, cada uma com página própria.</p>
+<div class="meta">Índice criado em 30/12/2026 · listagem individual das INs removida da inicial na mesma data</div>
+<div class="open">Abrir índice →</div></a>'''
+    outras_cards = '\n'.join([
+        cards([o for o in outras_sem_in if o['stem'] < 'in-rfb-']),
+        in_card,
+        cards([o for o in outras_sem_in if o['stem'] > 'in-rfb-'])])
     notas_search = html.escape((
         'notas tecnicas informes tecnicos diversos normas e informes tecnicos ' +
         ' '.join(it['title'] + ' ' + it['ementa'] for it in notas)).lower())
@@ -298,14 +318,16 @@ def main():
 <strong>Atos Conjuntos RFB/CGIBS nº 1 a 29</strong> e dos <strong>Atos Técnicos
 Conjuntos nº 1 a 17</strong>, das <strong>Portarias Conjuntas</strong> da Reforma
 Tributária e da administração tributária e das <strong>Outras normas da Reforma
-Tributária</strong> — mais o índice <strong>Normas e Informes Técnicos</strong>,
+Tributária</strong> — com o índice <strong>IN RFB em Foco</strong>, que reúne
+as instruções normativas da Receita Federal da seção, e o índice
+<strong>Normas e Informes Técnicos</strong>,
 que reúne as Notas Técnicas, Informes Técnicos e Diversos do Portal da NF-e, e o
 <strong>Comunicado Conjunto</strong> do adiamento, como
 documento relacionado. Em cada página: o que a norma determina, quem é afetado,
 vigência, o que ela <strong>não</strong> muda e o efeito para o Simples Nacional.
 Sem inventar: confirmado, interpretação e lacuna vêm separados.</p>
 <div class="seals"><span class="seal">✓ Fonte oficial CGIBS/RFB/DOU</span>
-<span class="seal">▦ Quatro seções, índice NT/IT e documento relacionado, sem confundir os números</span>
+<span class="seal">▦ Quatro seções, índices NT/IT e IN RFB e documento relacionado, sem confundir os números</span>
 <span class="seal">◷ Cobrança CBS/IBS: 01/03/2027</span></div>
 </div>
 <aside class="panel"><h3>Regra de leitura</h3>
@@ -314,7 +336,10 @@ Atos Técnicos Conjuntos (nº 1 a 17), Portarias Conjuntas e Outras normas da
 Reforma Tributária. As 18 análises de Notas Técnicas, Informes Técnicos e
 Diversos do Portal da NF-e ficam no índice
 <a href="notas-tecnicas.html">Normas e Informes Técnicos</a>, sem listagem
-duplicada aqui (consolidação de 30/12/2026). E há ainda o Comunicado
+duplicada aqui (consolidação de 30/12/2026). Dentro de Outras normas, as
+4 instruções normativas da Receita Federal ficam reunidas no índice
+<a href="in-rfb-em-foco.html">IN RFB em Foco</a>, em ordem de número, também
+sem listagem duplicada nesta página (consolidação de 30/12/2026). E há ainda o Comunicado
 Conjunto, documento relacionado fora dos contadores. São <strong>séries e espécies diferentes</strong>: a numeração das
 portarias conjuntas é compartilhada por composições variadas de signatários
 (MF/CGIBS, STN/SOF, RFB/PGFN/MF, STN/RFB/MF) e a das notas técnicas se repete
@@ -337,7 +362,7 @@ contagem das demais seções: é o comunicado de orientação da RFB e do CGIBS,
 23/12/2026, que fixa a cobrança de CBS, IBS e Imposto Seletivo a partir de
 <strong>01/03/2027</strong>, o destaque apenas em teste até 28/02/2027 e a
 exceção expressa do Simples puro nesse período.</p>
-<div class="search"><label for="busca" class="visually-hidden">Buscar nas normas e no comunicado</label><input id="busca" type="search" aria-describedby="busca-resultado" placeholder="Buscar por número, tema ou palavra da ementa… (ex.: adiamento, split, DeRE, Simples, importação)"></div><p id="busca-resultado" class="search-count" role="status" aria-live="polite"></p>
+<div class="search"><label for="busca" class="visually-hidden">Buscar nas normas e no comunicado</label><input id="busca" type="search" aria-describedby="busca-resultado" placeholder="Buscar por número, tema ou palavra da ementa… (ex.: adiamento, split, DeRE, Simples, Dirbi, retenções)"></div><p id="busca-resultado" class="search-count" role="status" aria-live="polite"></p>
 <div class="grid" id="grid-comunicados">{cards(comunicados)}</div>
 </section>
 
@@ -376,7 +401,7 @@ nº 17 não é o Ato Conjunto nº 17 nem o Ato Técnico Conjunto nº 17.</p>
 </section>
 
 <section id="outras-normas">
-<p class="sec-eyebrow">Varredura por data no Normas da Receita · novembro–dezembro/2026 · incluídas em 25/12/2026, IN RFB nº 2.356/2026 em 26/12/2026, análise da IN RFB nº 2.353/2026 aprofundada, Parecer Cosit nº 23/2026, IN RFB nº 2.055/2021, IN RFB nº 2.355/2026 e Súmula Carf nº 250 em 28/12/2026, Lei nº 15.588/2026 e Resolução do Senado Federal nº 61/2026 em 30/12/2026</p>
+<p class="sec-eyebrow">Varredura por data no Normas da Receita · novembro–dezembro/2026 · incluídas em 25/12/2026, IN RFB nº 2.356/2026 em 26/12/2026, análise da IN RFB nº 2.353/2026 aprofundada, Parecer Cosit nº 23/2026, IN RFB nº 2.055/2021, IN RFB nº 2.355/2026 e Súmula Carf nº 250 em 28/12/2026, Lei nº 15.588/2026 e Resolução do Senado Federal nº 61/2026 em 30/12/2026 · índice IN RFB em Foco em 30/12/2026</p>
 <h2 class="sec">Outras normas da Reforma Tributária</h2>
 <p class="sec-sub">Normas de outras espécies — lei, decreto, resolução do Senado
 Federal, resolução do CGIBS, instrução normativa, atos declaratórios e
@@ -397,12 +422,20 @@ MP nº 1.399/2026 foi atualizada para a <strong>Lei nº 15.588/2026</strong>
 (CIDE-Digital, alíquotas do Imposto Seletivo de 2027 e CSLL de bancos), sem
 duplicar, e entrou a <strong>Resolução do Senado Federal nº 61/2026</strong>
 (referência da CBS de 10,5%, aplicável de 10,4%, e redutor de 39,7% das compras
-públicas em 2027), levando a seção a 17 normas. Não são Atos Conjuntos, Atos Técnicos Conjuntos nem Portarias Conjuntas e
+públicas em 2027), levando a seção a 17 normas. Também em 30/12/2026, a
+listagem individual das 4 instruções normativas da Receita Federal foi
+substituída nesta página pelo card único do índice
+<a href="in-rfb-em-foco.html"><strong>IN RFB em Foco</strong></a>, com as INs
+em ordem de número (nº 2.055/2021, 2.353/2026, 2.355/2026 e 2.356/2026);
+nenhuma análise foi apagada e cada IN continua na página própria, acessível
+pelo índice e pela busca desta página, que remete ao índice. A seção segue
+com <strong>17 normas</strong> no contador: são 13 cards individuais mais o
+card-índice, que reúne as 4 INs sem entrar na contagem. Não são Atos Conjuntos, Atos Técnicos Conjuntos nem Portarias Conjuntas e
 não entram nos contadores das demais seções. Normas sem referência à reforma
 ficaram fora; atos internos de governança do CGIBS e normas de transição
 apenas consequencial ficaram registrados como fila nas
 <a href="fontes.html">fontes</a>.</p>
-<div class="grid" id="grid-outras">{cards(outras)}</div>
+<div class="grid" id="grid-outras">{outras_cards}</div>
 </section>
 
 <section id="notas-tecnicas">
@@ -445,7 +478,7 @@ out.textContent=t?`${{n}} ${{n===1?'resultado encontrado':'resultados encontrado
 </script>'''
     (ROOT / 'index.html').write_text(
         page('Atos, Portarias, Outras Normas e Notas Técnicas da Reforma Tributária — IBS/CBS', body, active='inicio'), encoding='utf-8')
-    urls = ['index.html', 'notas-tecnicas.html', 'fontes.html', 'glossario.html', 'linha-do-tempo.html']
+    urls = ['index.html', 'notas-tecnicas.html', 'in-rfb-em-foco.html', 'fontes.html', 'glossario.html', 'linha-do-tempo.html']
     for items in (conjuntos, tecnicos, comunicados, portarias, outras, notas):
         urls += [f"{it['sub']}/{it['stem']}.html" for it in items]
     sitemap = ('<?xml version="1.0" encoding="UTF-8"?>\n'

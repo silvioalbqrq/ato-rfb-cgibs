@@ -1,5 +1,33 @@
 # Histórico de alterações
 
+## 30/12/2026 — IN RFB em Foco: índice único das instruções normativas
+
+- Criada, em 30/12/2026, a página-índice "IN RFB em Foco"
+  (`in-rfb-em-foco.html`, fonte em `docs/in-rfb-em-foco.md`),
+  reunindo as 4 instruções normativas da Receita Federal com
+  análise própria neste site, em ordem de número, do menor para
+  o maior: IN RFB nº 2.055/2021 (restituição, compensação,
+  ressarcimento e reembolso, com o PUC da CBS), nº 2.353/2026
+  (Dirbi com 211 itens e CBS), nº 2.355/2026 (PUC do saldo de
+  PIS/Cofins contra a CBS) e nº 2.356/2026 (retenções de IR e
+  CSLL). Só entram INs com página própria; INs apenas citadas
+  nas análises ficam fora do índice.
+- Na página inicial, a listagem individual das 4 INs na seção
+  de Outras normas foi substituída pelo card único de remissão
+  ao índice, no padrão da consolidação NT/IT de 30/12/2026.
+  Nenhuma análise foi apagada: as 4 continuam nas páginas
+  próprias, acessíveis pelo índice, pelo breadcrumb das
+  análises e pela busca da inicial, que remete ao índice.
+  Ajustados hero, selo, regra de leitura, seção de Outras
+  normas e busca no gerador; menu e rodapé não anunciavam as
+  INs e não mudaram.
+- Atualizados linha do tempo, fontes, README, este histórico e
+  `sitemap.xml` (via gerador). Contadores da página inicial:
+  antes 29/17/07/17, depois 29/17/07/17 — a seção de Outras
+  normas segue com 17 normas, apresentadas como 13 cards
+  individuais mais o card-índice, que reúne as 4 INs e não
+  entra na contagem.
+
 ## 30/12/2026 — Lei nº 15.588/2026 e Resolução do Senado Federal nº 61/2026 em Outras normas
 
 - Atualizada, em 30/12/2026, a página da MP nº 1.399/2026 para a
