@@ -84,15 +84,19 @@ tributária (STN/SOF, RFB/PGFN/MF e STN/RFB/MF).
 
 Espécies diferentes das três séries acima, incluídas neste site em
 25/12/2026 a partir da consulta por data do sistema Normas da Receita
-Federal — mais a IN RFB nº 2.356/2026, incluída em 26/12/2026, e o Parecer
+Federal — mais a IN RFB nº 2.356/2026, incluída em 26/12/2026, o Parecer
 Cosit nº 23/2026, a IN RFB nº 2.055/2021, a IN RFB nº 2.355/2026 e a
-Súmula Carf nº 250, incluídos em 28/12/2026 —
+Súmula Carf nº 250, incluídos em 28/12/2026, e a Lei nº 15.588/2026
+(atualização da página da MP nº 1.399/2026) e a Resolução do Senado
+Federal nº 61/2026, em 30/12/2026 —
 a súmula fora do critério da reforma, pois não trata de IBS/CBS.
 Data = publicação.
 
 | Norma | Data | Tema em uma linha |
 |---|---|---|
-| Medida Provisória nº 1.399/2026 | 04/11/2026 | Alíquotas do Imposto Seletivo para 2027, regime gradual |
+| Medida Provisória nº 1.399/2026 | 04/11/2026 | Alíquotas do Imposto Seletivo para 2027, regime gradual; conteúdo incorporado à Lei nº 15.588/2026, página atualizada em 30/12/2026 |
+| Resolução do Senado Federal nº 61/2026 | 11/12/2026 | Referência da CBS de 2027 em 10,5% (aplicável de 10,4%) e redutor de 39,7% das compras públicas; incluída em 30/12/2026 |
+| Lei nº 15.588/2026 | 16/12/2026 | CIDE-Digital de 5% e CSLL de bancos de 25% em 01/04/2027; alíquotas do Imposto Seletivo de 2027 (ex-MP nº 1.399/2026), cobrança em 01/03/2027; página atualizada em 30/12/2026 |
 | Portaria RFB nº 754/2026 | 09/11/2026 | Interoperabilidade de dados do ambiente nacional (LC nº 214/2025) |
 | Portaria Cotec nº 342/2026 | 13/11/2026 | Calculadora de Tributos em código aberto (regime regular e Simples) |
 | Súmula Carf nº 250 | 21/09/2026 | Adquirente verifica elementos substanciais do documento fiscal no crédito incentivado, art. 62 da Lei nº 4.502/1964; fora da reforma, incluída em 28/12/2026 |

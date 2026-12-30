@@ -54,6 +54,18 @@ com análise didática e detalhada, para leitura posterior, de:
   documento fiscal no crédito incentivado, art. 62 da Lei
   nº 4.502/1964), incluída em 28/12/2026 e fora do critério da
   reforma, pois não trata de IBS/CBS, levando a seção a 16 normas.
+  Em 30/12/2026, a página da MP nº 1.399/2026 foi atualizada para a
+  Lei nº 15.588/2026, de 15/12/2026 (DOU de 16/12/2026, retificado
+  em 17/12/2026; antigo PL nº 6.155/2026): CIDE-Digital de 5% sobre
+  a comissão do intermediário de grande porte e CSLL de bancos de
+  25%, com efeitos em 01/04/2027, e as alíquotas do Imposto
+  Seletivo de 2027 incorporadas da MP, com cobrança em 01/03/2027
+  pelo marco do STF; o endereço antigo redireciona para a página
+  da lei. Na mesma data entrou a Resolução do Senado Federal
+  nº 61/2026 (DOU de 11/12/2026): referência da CBS de 2027 em
+  10,5% (aplicável de 10,4%, com IBS de 0,1%) e redutor de 39,7%
+  das compras públicas, com fornecedor do Simples ou MEI fora do
+  redutor, levando a seção a 17 normas.
   Seção própria, fora dos
   contadores das séries; normas sem referência à
   reforma ficaram fora e atos internos do CGIBS ficaram como

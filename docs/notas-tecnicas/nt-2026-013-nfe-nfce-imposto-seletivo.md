@@ -19,7 +19,7 @@ O Imposto Seletivo ganha NT própria: grupo do IS por item, códigos de situaç�
 
 - Grupo do IS com `CSTIS`, `cClassTribIS`, `vBCIS`, informações de álcool, alíquota ad valorem ou específica e `vIS`; grupo de tributação regular para condição suspensiva ou resolutória e total do IS somando os itens.
 - Validações cruzam emissão, vigência das tabelas e classificação, para impedir IS indevido ou ausente conforme o produto.
-- Base de cálculo conforme a natureza da operação, nos termos da LC nº 214/2025; alíquotas de 2027 também na MP nº 1.399/2026, já neste site.
+- Base de cálculo conforme a natureza da operação, nos termos da LC nº 214/2025; alíquotas de 2027 na Lei nº 15.588/2026, Capítulo IV (conteúdo incorporado da MP nº 1.399/2026; página atualizada neste site em 30/12/2026).
 
 ## 3. Quem é afetado
 
@@ -36,7 +36,7 @@ Não cria o imposto nem fixa alíquota, não trata de IBS/CBS do Simples e não 
 
 ## 6. Relação com outros atos
 
-Substitui a NT 2025.002 apenas no Imposto Seletivo. Relaciona-se à MP nº 1.399/2026 e ao Informe Técnico 2026.004. Ato aprovador não localizado até 25/12/2026 — lacuna registrada.
+Substitui a NT 2025.002 apenas no Imposto Seletivo. Relaciona-se à Lei nº 15.588/2026 (alíquotas do IS de 2027, ex-MP nº 1.399/2026) e ao Informe Técnico 2026.004. Ato aprovador não localizado até 25/12/2026 — lacuna registrada.
 
 ## 7. Checklist prático de estudo
 

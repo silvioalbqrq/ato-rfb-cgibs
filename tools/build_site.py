@@ -191,6 +191,28 @@ def meta(md, path):
     return dict(title=title, short=short, num=int(num.group(1)) if num else 999,
                 ementa=ementa, data=data, stem=path.stem)
 
+# Endereços antigos que redirecionam para a página atual (30/12/2026: a
+# página da MP nº 1.399/2026 virou a da Lei nº 15.588/2026). Não entram em
+# cards, contadores, busca nem sitemap; o .md antigo não existe mais.
+REDIRECTS = {
+    'outras-normas/medida-provisoria-1399-2026.html': 'lei-15588-2026.html',
+}
+
+def build_redirects():
+    for old, new in REDIRECTS.items():
+        out = ROOT / old
+        out.parent.mkdir(exist_ok=True)
+        out.write_text(f'''<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8">
+<title>Página movida — Lei nº 15.588/2026</title>
+<link rel="canonical" href="{SITE}outras-normas/{new}">
+<meta http-equiv="refresh" content="0; url={new}">
+<meta name="robots" content="noindex">
+</head><body>
+<p>Esta página foi atualizada em 30/12/2026: o conteúdo da Medida Provisória
+nº 1.399/2026 foi incorporado à <a href="{new}">Lei nº 15.588/2026</a>.</p>
+</body></html>''', encoding='utf-8')
+
 def collect(sub):
     items = []
     for p in sorted((ROOT / 'docs' / sub).glob('*.md')):
@@ -256,6 +278,7 @@ def main():
     build_pages(portarias, 'portarias', 'Portarias Conjuntas')
     build_pages(outras, 'outras', 'Outras normas da Reforma Tributária')
     build_pages(notas, 'notas', 'Normas e Informes Técnicos', crumb_href='../notas-tecnicas.html')
+    build_redirects()
     for extra in ['fontes', 'glossario', 'linha-do-tempo', 'notas-tecnicas']:
         p = ROOT / 'docs' / f'{extra}.md'
         if p.exists():
@@ -353,13 +376,13 @@ nº 17 não é o Ato Conjunto nº 17 nem o Ato Técnico Conjunto nº 17.</p>
 </section>
 
 <section id="outras-normas">
-<p class="sec-eyebrow">Varredura por data no Normas da Receita · novembro–dezembro/2026 · incluídas em 25/12/2026, IN RFB nº 2.356/2026 em 26/12/2026, análise da IN RFB nº 2.353/2026 aprofundada, Parecer Cosit nº 23/2026, IN RFB nº 2.055/2021, IN RFB nº 2.355/2026 e Súmula Carf nº 250 em 28/12/2026</p>
+<p class="sec-eyebrow">Varredura por data no Normas da Receita · novembro–dezembro/2026 · incluídas em 25/12/2026, IN RFB nº 2.356/2026 em 26/12/2026, análise da IN RFB nº 2.353/2026 aprofundada, Parecer Cosit nº 23/2026, IN RFB nº 2.055/2021, IN RFB nº 2.355/2026 e Súmula Carf nº 250 em 28/12/2026, Lei nº 15.588/2026 e Resolução do Senado Federal nº 61/2026 em 30/12/2026</p>
 <h2 class="sec">Outras normas da Reforma Tributária</h2>
-<p class="sec-sub">Normas de outras espécies — decreto, resolução do CGIBS,
-medida provisória, instrução normativa, atos declaratórios e portarias da
-Receita e do Ministério da Fazenda — localizadas na consulta por data do
-sistema <strong>Normas da Receita Federal</strong> (novembro e dezembro de
-2026) e incluídas em 25/12/2026 por fazerem referência à Reforma Tributária —
+<p class="sec-sub">Normas de outras espécies — lei, decreto, resolução do Senado
+Federal, resolução do CGIBS, instrução normativa, atos declaratórios e
+portarias da Receita e do Ministério da Fazenda — localizadas na consulta por
+data do sistema <strong>Normas da Receita Federal</strong> (novembro e dezembro
+de 2026) e incluídas em 25/12/2026 por fazerem referência à Reforma Tributária —
 mais a IN RFB nº 2.356/2026 (retenções de IR e CSLL), incluída em 26/12/2026,
 a análise aprofundada da IN RFB nº 2.353/2026 (Dirbi),
 de 28/12/2026, com card na aba Normas do HubFiscal, e
@@ -369,7 +392,12 @@ e a IN RFB nº 2.355/2026 (PUC do saldo de PIS/Cofins contra a CBS), incluídos
 em 28/12/2026 — mais a Súmula Carf nº 250 (dever do
 adquirente de verificar os elementos substanciais do documento fiscal,
 art. 62 da Lei nº 4.502/1964), incluída em 28/12/2026 e
-fora do critério da reforma: não trata de IBS/CBS. Não são Atos Conjuntos, Atos Técnicos Conjuntos nem Portarias Conjuntas e
+fora do critério da reforma: não trata de IBS/CBS. Em 30/12/2026, a página da
+MP nº 1.399/2026 foi atualizada para a <strong>Lei nº 15.588/2026</strong>
+(CIDE-Digital, alíquotas do Imposto Seletivo de 2027 e CSLL de bancos), sem
+duplicar, e entrou a <strong>Resolução do Senado Federal nº 61/2026</strong>
+(referência da CBS de 10,5%, aplicável de 10,4%, e redutor de 39,7% das compras
+públicas em 2027), levando a seção a 17 normas. Não são Atos Conjuntos, Atos Técnicos Conjuntos nem Portarias Conjuntas e
 não entram nos contadores das demais seções. Normas sem referência à reforma
 ficaram fora; atos internos de governança do CGIBS e normas de transição
 apenas consequencial ficaram registrados como fila nas
@@ -417,6 +445,13 @@ out.textContent=t?`${{n}} ${{n===1?'resultado encontrado':'resultados encontrado
 </script>'''
     (ROOT / 'index.html').write_text(
         page('Atos, Portarias, Outras Normas e Notas Técnicas da Reforma Tributária — IBS/CBS', body, active='inicio'), encoding='utf-8')
+    urls = ['index.html', 'notas-tecnicas.html', 'fontes.html', 'glossario.html', 'linha-do-tempo.html']
+    for items in (conjuntos, tecnicos, comunicados, portarias, outras, notas):
+        urls += [f"{it['sub']}/{it['stem']}.html" for it in items]
+    sitemap = ('<?xml version="1.0" encoding="UTF-8"?>\n'
+               '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
+               ''.join(f'<url><loc>{SITE}{u}</loc></url>\n' for u in urls) + '</urlset>\n')
+    (ROOT / 'sitemap.xml').write_text(sitemap, encoding='utf-8')
     print(f'OK: {len(conjuntos)} atos conjuntos, {len(tecnicos)} atos técnicos, {len(portarias)} portarias conjuntas, {len(outras)} outras normas, {len(notas)} notas técnicas, {len(comunicados)} comunicado(s) -> index.html')
 
 if __name__ == '__main__':

@@ -210,8 +210,10 @@ delas:
 - Lei Complementar nº 214/2025 — Reforma Tributária do Consumo (IBS e CBS).
 - Decreto nº 12.955, de 29 de abril de 2026 — Regulamento da CBS.
 - Resolução CGIBS nº 6, de 30 de abril de 2026 — Regulamento do IBS.
-- Resolução do Senado nº 61/2026 — alíquotas de referência de 2027
-  (CBS 10,4% e IBS 0,1% na cobrança padrão).
+- Resolução do Senado Federal nº 61/2026 — referência da CBS de
+  2027 em 10,5% (aplicável de 10,4%, com IBS de 0,1%) e redutor de
+  39,7% das compras públicas; página própria em Outras normas
+  desde 30/12/2026.
 
 ## Ressalvas
 
@@ -280,3 +282,27 @@ próprias e encontráveis pelo índice e pela busca da inicial,
 que remete ao índice. Contadores da página inicial:
 29/17/07/16; o 18 das análises de NT/IT/Diversos fica no
 índice.
+
+## Lei nº 15.588/2026 e Resolução do Senado Federal nº 61/2026 (30/12/2026)
+
+Em 30/12/2026, a seção Outras normas foi atualizada com duas
+normas conferidas no texto oficial na mesma data. A página da
+MP nº 1.399/2026 (Imposto Seletivo, incluída em 25/12/2026) foi
+atualizada para a Lei nº 15.588, de 15/12/2026 (DOU de
+16/12/2026, retificado em 17/12/2026; antigo PL nº 6.155/2026),
+que incorporou o conteúdo da MP no Capítulo IV e também institui
+a CIDE-Digital de 5% (efeitos em 01/04/2027, sobre a comissão do
+intermediário de grande porte) e eleva a CSLL de bancos a 25%
+(01/04/2027); o endereço antigo redireciona para a página da lei,
+sem duplicar a análise. E entrou, com página própria, a
+Resolução do Senado Federal nº 61, de 10/12/2026 (DOU de
+11/12/2026, edição 233, Seção 1, página 4): referência da CBS de
+2027 em 10,5% (aplicável de 10,4% pela redução de 0,1 ponto do
+art. 347 da LC nº 214/2025, com IBS de 0,1%) e redutor de 39,7%
+das compras públicas, com as exceções do art. 472, parágrafo
+único, da LC nº 214/2025 — inclusive fornecedor do Simples ou
+MEI fora do redutor. Textos oficiais consultados em 30/12/2026:
+https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15588.htm
+e https://www.in.gov.br/web/dou/-/resolucao-n-61-de-2026-749899050
+Contadores da página inicial: 29/17/07/17 (Outras normas
+16 → 17; a lei é atualização de página existente e não soma).

@@ -1,5 +1,37 @@
 # Histórico de alterações
 
+## 30/12/2026 — Lei nº 15.588/2026 e Resolução do Senado Federal nº 61/2026 em Outras normas
+
+- Atualizada, em 30/12/2026, a página da MP nº 1.399/2026 para a
+  Lei nº 15.588, de 15/12/2026 (DOU de 16/12/2026, retificado em
+  17/12/2026; antigo PL nº 6.155/2026), conferida no texto oficial
+  do Planalto e do DOU: o Capítulo IV incorpora as alíquotas do
+  Imposto Seletivo de 2027 da MP (efeitos escritos em 02/02/2027,
+  cobrança em 01/03/2027 pelo marco do STF e do Comunicado
+  Conjunto de 23/12/2026); o Capítulo I institui a CIDE-Digital de
+  5% sobre a receita de serviços digitais de agentes de grande
+  porte — na intermediação, só sobre a comissão do marketplace —
+  e o Capítulo III eleva a CSLL de bancos a 25%, ambos com efeitos
+  em 01/04/2027. Aviso datado no topo, histórico da MP preservado,
+  endereço antigo (`medida-provisoria-1399-2026.html`)
+  redirecionando para `lei-15588-2026.html`, sem duplicar a
+  análise e sem somar no contador.
+- Entrou, com página própria datada de 30/12/2026, a Resolução do
+  Senado Federal nº 61, de 10/12/2026 (DOU de 11/12/2026, edição
+  233, Seção 1, página 4), conferida no texto oficial: referência
+  da CBS de 2027 em 10,5% (aplicável padrão de 10,4% pela redução
+  de 0,1 ponto do art. 347 da LC nº 214/2025, com IBS de 0,1% do
+  art. 344) e redutor de 39,7% das operações contratadas pela
+  administração pública direta, autarquias e fundações públicas,
+  inclusive importações, com as exceções do art. 472, parágrafo
+  único, da LC nº 214/2025 — fornecedor do Simples ou MEI fora do
+  redutor. Cobrança a partir de 01/03/2027 pelo marco do STF.
+- Atualizados inicial (seção Outras normas), busca, linha do
+  tempo, fontes, README e este histórico; o gerador passou a emitir
+  `sitemap.xml` e a página de redirecionamento do endereço antigo.
+  Contadores da página inicial: antes 29/17/07/16, depois
+  29/17/07/17 (Outras normas 16 → 17).
+
 ## 30/12/2026 — Consolidação NT/IT: listagem duplicada sai da inicial
 
 - Removida, em 30/12/2026, a listagem duplicada dos 18 cards de
