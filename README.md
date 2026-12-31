@@ -37,8 +37,13 @@ com análise didática e detalhada, para leitura posterior, de:
   lista oficial do CGIBS ainda terminava no nº 17).
 - **Portarias Conjuntas** ligadas à Reforma Tributária e à administração
   tributária, incluídas em 25/12/2026: as **MF/CGIBS** da lista oficial do
-  CGIBS (nº 7, de 30/04/2026; nº 14, de 02/10/2026; nº 16, de 16/12/2026; e
-  nº 17, de 17/12/2026) e as de outras composições — STN/SOF nº 2, de
+  CGIBS (nº 7, de 30/04/2026; nº 14, de 02/10/2026; nº 16, de 16/12/2026;
+  nº 17, de 17/12/2026; e nº 20/2026, lista de 875 medicamentos com
+  alíquota zero de IBS e CBS do art. 146 da LC nº 214/2025, DOU de
+  31/12/2026 segundo as fontes consultadas e incluída em 31/12/2026, com
+  URL oficial exata, edição/página do DOU e data do ato como lacuna
+  registrada — na consulta dessa data, a lista do CGIBS ainda terminava
+  na nº 17/2026) e as de outras composições — STN/SOF nº 2, de
   13/03/2026 (código orçamentário do imposto pós-EC 132/2023), RFB/PGFN/MF
   nº 6, de 26/03/2026 (devedor contumaz, incluída em 25/12/2026) e STN/RFB/MF nº 18, de 21/12/2026 (pré-autorização de pagamentos
   no Siafi). A numeração das portarias conjuntas é compartilhada por

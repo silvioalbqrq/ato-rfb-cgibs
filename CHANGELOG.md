@@ -1,5 +1,29 @@
 # Histórico de alterações
 
+## 31/12/2026 — Portaria Conjunta MF/CGIBS nº 20/2026 (medicamentos com alíquota zero)
+
+- Incluída, datada de 31/12/2026, a Portaria Conjunta MF/CGIBS
+  nº 20/2026, que divulga a lista de 875 medicamentos com redução
+  a zero das alíquotas do IBS e da CBS, nos termos do art. 146,
+  § 3º, da LC nº 214/2025 (lista a cada 120 dias, por princípio
+  ativo ou associação, destinação, NCM/SH e número de registro):
+  doenças raras, doenças negligenciadas, oncologia, diabetes,
+  HIV/aids e outras IST, doenças cardiovasculares, Programa
+  Farmácia Popular, soros e vacinas. Página própria na seção de
+  Portarias Conjuntas, com tabela de destinações, enquadramento
+  cClassTrib (200009/200053 × 200032 da redução de 60%) e
+  checklist; os 875 itens não são reproduzidos, com remissão à
+  lista oficial.
+- Lacunas registradas na página: publicação no DOU de 31/12/2026
+  segundo publicações dessa data; na consulta de 31/12/2026, a
+  lista oficial do CGIBS ainda terminava na nº 17/2026 e URL
+  oficial exata, edição/página do DOU e data do ato não foram
+  confirmadas diretamente.
+- Atualizados página inicial (seção de Portarias Conjuntas, cards
+  e busca automáticos e contador), linha do tempo, fontes,
+  glossário (lista de medicamentos com alíquota zero), README e
+  este histórico. Contadores: 33/18/08/18.
+
 ## 31/12/2026 — IN RFB nº 2.359/2026 (retenções: 4,65% até 28/02/2027)
 
 - Incluída, datada de 31/12/2026, a IN RFB nº 2.359, de

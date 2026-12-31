@@ -72,7 +72,8 @@ completa. Voltar ao [início](index.html).
 ## Portarias Conjuntas
 
 Numeração compartilhada por composições variadas de signatários, incluídas
-neste site em 25/12/2026: as MF/CGIBS, da lista oficial do CGIBS, e as de
+neste site em 25/12/2026: as MF/CGIBS, da lista oficial do CGIBS, mais a
+MF/CGIBS nº 20/2026, incluída em 31/12/2026, e as de
 outras composições ligadas à Reforma Tributária e à administração
 tributária (STN/SOF, RFB/PGFN/MF e STN/RFB/MF).
 
@@ -85,6 +86,7 @@ tributária (STN/SOF, RFB/PGFN/MF e STN/RFB/MF).
 | MF/CGIBS nº 16 | 16/12/2026 | Crédito presumido de 2027 no frete de autônomo e MEI (CBS 4,48%; IBS 0,054%) |
 | MF/CGIBS nº 17 | 17/12/2026 | Crédito presumido de 2027 nas aquisições de produtor rural (percentuais por grupo) |
 | STN/RFB/MF nº 18 | 21/12/2026 | Pré-autorização de pagamentos no Siafi na reforma do consumo |
+| MF/CGIBS nº 20 | DOU de 31/12/2026 | Lista de 875 medicamentos com alíquota zero de IBS e CBS (art. 146 da LC nº 214/2025) |
 
 ## Outras normas da Reforma Tributária (varredura Normas, nov.–dez./2026)
 

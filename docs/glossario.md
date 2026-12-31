@@ -125,3 +125,15 @@ Siglas usadas nas análises. Voltar ao [início](index.html).
   por unidade federada, tabelado no Anexo Único do ato, usado
   nas operações subsequentes e no varejo. Incluído neste
   glossário em 31/12/2026.
+- **Lista de medicamentos com alíquota zero** — relação divulgada a
+  cada 120 dias por ato conjunto do Ministério da Fazenda e do
+  CGIBS, ouvido o Ministério da Saúde (LC nº 214/2025, art. 146,
+  § 3º), com os medicamentos registrados na Anvisa destinados a
+  doenças raras, doenças negligenciadas, oncologia, diabetes,
+  HIV/aids e outras IST, doenças cardiovasculares e ao Programa
+  Farmácia Popular, além de soros e vacinas. A primeira lista
+  conhecida neste site é a da Portaria Conjunta MF/CGIBS
+  nº 20/2026, com 875 itens por princípio ativo, destinação, NCM/SH
+  e registro, incluída em 31/12/2026. Fora da lista, medicamento
+  registrado ou manipulado tem redução de 60% (art. 133).
+  Incluído neste glossário em 31/12/2026.

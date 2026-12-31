@@ -400,3 +400,20 @@ conferência do texto oficial:
 https://normas.receita.fazenda.gov.br/
 Contadores da página inicial: 33/18/07/18 (Outras normas
 17 → 18).
+
+## Portaria Conjunta MF/CGIBS nº 20/2026 (31/12/2026)
+
+Em 31/12/2026, entrou na seção de Portarias Conjuntas a Portaria
+Conjunta MF/CGIBS nº 20/2026, que divulga a lista de 875 medicamentos
+com redução a zero das alíquotas do IBS e da CBS, nos termos do
+art. 146, § 3º, da LC nº 214/2025 (lista a cada 120 dias, por
+princípio ativo ou associação, destinação, NCM/SH e número de
+registro). Publicação no DOU de 31/12/2026 segundo publicações dessa
+data que reproduzem trechos do DOU; na consulta de 31/12/2026, a
+lista oficial de Portarias Conjuntas do CGIBS ainda terminava na
+nº 17/2026 e a URL oficial exata da matéria, a edição/página do DOU
+e a data do ato não foram confirmadas diretamente — lacunas
+registradas na página. A SCMED/Anvisa indicava essa lista como
+pendência para o enquadramento das apresentações nas listas de
+preços de 2027. Contadores da página inicial: 33/18/08/18.
+https://www.cgibs.gov.br/portarias-conjuntas
