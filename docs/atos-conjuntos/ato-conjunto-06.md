@@ -290,16 +290,16 @@ regulamentos e dos atos de dispensa.
 
 Bloco incluído em 30/12/2026. Comparação mensal **hipotética e
 aproximada**, perfil por perfil, com o CNPJ técnico de um lado e a
-empresa do Simples Nacional do outro: faturamento mensal de
-**R$ 10.000** nos dois lados e, no lado do Simples, pró-labore de
-1 salário mínimo de 2027, estimado em **R$ 1.630**. No lado do CNPJ
+empresa do Simples Nacional do outro: receita mensal de
+**R$ 10.000,00** nos dois lados e, no lado do Simples, folha/pró-labore de
+**R$ 1.741,00**. No lado do CNPJ
 técnico entram IBS/CBS sobre o faturamento, carnê-leão (IRPF) de
 cerca de R$ 1.850 e INSS de contribuinte individual de cerca de
 R$ 1.600, exceto na locação, sem INSS. A alíquota padrão de 2027 é
 CBS de 10,4% mais IBS de 0,1%, total de 10,5%, com as reduções da
 LC nº 214/2025 indicadas em cada perfil. No lado do Simples, o DAS
 do Anexo III a 6% soma R$ 600 e o INSS do pró-labore a 11% soma
-R$ 179, total de R$ 779. Os valores valem para o período de cobrança
+R$ 192, total de R$ 792. Os valores valem para o período de cobrança
 de IBS/CBS, que começa só em **01/03/2027**; até 28/02/2027 seguem
 os tributos atuais, com a exceção do Simples puro sem destaque
 obrigatório nesse período.
@@ -309,27 +309,27 @@ obrigatório nesse período.
 | CNPJ técnico | Valor mensal | Empresa do Simples Nacional | Valor mensal |
 |---|---|---|---|
 | IBS/CBS (10,5%) | R$ 1.050 | DAS Anexo III (6%) | R$ 600 |
-| Carnê-leão (IRPF) | ≈ R$ 1.850 | INSS do pró-labore (11%) | R$ 179 |
-| INSS contribuinte individual | ≈ R$ 1.600 | **Total** | **R$ 779** |
-| **Total** | **≈ R$ 4.500** | **Diferença mensal** | **≈ R$ 3.721** |
+| Carnê-leão (IRPF) | ≈ R$ 1.850 | INSS do pró-labore (11%) | R$ 192 |
+| INSS contribuinte individual | ≈ R$ 1.600 | **Total** | **R$ 792** |
+| **Total** | **≈ R$ 4.500** | **Diferença mensal** | **≈ R$ 3.708** |
 
 #### Profissão regulamentada — redução de 30% — IBS/CBS de 7,35%
 
 | CNPJ técnico | Valor mensal | Empresa do Simples Nacional | Valor mensal |
 |---|---|---|---|
 | IBS/CBS (7,35%) | R$ 735 | DAS Anexo III (6%) | R$ 600 |
-| Carnê-leão (IRPF) | ≈ R$ 1.850 | INSS do pró-labore (11%) | R$ 179 |
-| INSS contribuinte individual | ≈ R$ 1.600 | **Total** | **R$ 779** |
-| **Total** | **≈ R$ 4.185** | **Diferença mensal** | **≈ R$ 3.406** |
+| Carnê-leão (IRPF) | ≈ R$ 1.850 | INSS do pró-labore (11%) | R$ 192 |
+| INSS contribuinte individual | ≈ R$ 1.600 | **Total** | **R$ 792** |
+| **Total** | **≈ R$ 4.185** | **Diferença mensal** | **≈ R$ 3.393** |
 
 #### Saúde — redução de 60% — IBS/CBS de 4,20%
 
 | CNPJ técnico | Valor mensal | Empresa do Simples Nacional | Valor mensal |
 |---|---|---|---|
 | IBS/CBS (4,20%) | R$ 420 | DAS Anexo III (6%) | R$ 600 |
-| Carnê-leão (IRPF) | ≈ R$ 1.850 | INSS do pró-labore (11%) | R$ 179 |
-| INSS contribuinte individual | ≈ R$ 1.600 | **Total** | **R$ 779** |
-| **Total** | **≈ R$ 3.870** | **Diferença mensal** | **≈ R$ 3.091** |
+| Carnê-leão (IRPF) | ≈ R$ 1.850 | INSS do pró-labore (11%) | R$ 192 |
+| INSS contribuinte individual | ≈ R$ 1.600 | **Total** | **R$ 792** |
+| **Total** | **≈ R$ 3.870** | **Diferença mensal** | **≈ R$ 3.078** |
 
 #### Locação de imóveis — redução de 70% — IBS/CBS de 3,15%
 
@@ -348,7 +348,7 @@ parágrafo único), Decreto nº 12.955/2026, art. 105, Resolução do
 Senado Federal nº 61/2026, este Ato Conjunto nº 6/2026 e o
 Comunicado Conjunto de 23/12/2026.
 
-**Ressalvas:** salário mínimo de 2027 estimado; carnê-leão e INSS
+**Ressalvas:** carnê-leão e INSS
 aproximados, pois dependem de deduções, livro-caixa e teto; sem
 créditos de compras nem livro-caixa no lado do CNPJ técnico; no
 lado do Simples, Anexo V com Fator R muda a faixa do DAS. A

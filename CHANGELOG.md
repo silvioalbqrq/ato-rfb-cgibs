@@ -6,22 +6,21 @@
   datada de 30/12/2026, a comparação mensal hipotética de valores
   de 2027 entre o CNPJ técnico e a empresa do Simples Nacional,
   perfil por perfil, com os valores abaixo de cada lado:
-  faturamento mensal de R$ 10.000 e pró-labore de 1 salário mínimo
-  de 2027 estimado em R$ 1.630. Sem redução, IBS/CBS de 10,5%
+  receita mensal de R$ 10.000,00 e folha/pró-labore de R$ 1.741,00. Sem redução, IBS/CBS de 10,5%
   (CBS de 10,4% mais IBS de 0,1%) somam R$ 1.050; profissão
   regulamentada, redução de 30%, 7,35%, R$ 735; saúde, redução de
   60%, 4,20%, R$ 420; locação de imóveis, redução de 70%, 3,15%,
   R$ 315. No lado do CNPJ técnico entram ainda carnê-leão de cerca
   de R$ 1.850 e INSS de contribuinte individual de cerca de
   R$ 1.600, sem INSS na locação. No lado do Simples, DAS Anexo III
-  a 6% de R$ 600 e INSS do pró-labore a 11% de R$ 179, total de
-  R$ 779; na locação não há lado do Simples, pois locação de imóvel
+  a 6% de R$ 600 e INSS do pró-labore a 11% de R$ 192, total de
+  R$ 792; na locação não há lado do Simples, pois locação de imóvel
   próprio não entra no Simples como atividade comum.
 - Valores marcados como hipotéticos e aproximados, com base
   normativa (LC nº 214/2025, Decreto nº 12.955/2026, art. 105,
   Resolução do Senado Federal nº 61/2026, Ato Conjunto nº 6/2026 e
   Comunicado Conjunto de 23/12/2026) e ressalvas na página:
-  salário mínimo de 2027 estimado, carnê-leão e INSS aproximados,
+  carnê-leão e INSS aproximados,
   sem créditos de compras nem livro-caixa, Anexo V com Fator R muda
   a faixa; cobrança de IBS/CBS só em 01/03/2027, com a exceção do
   Simples puro até 28/02/2027. Atualizados linha do tempo, fontes,

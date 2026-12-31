@@ -190,9 +190,9 @@ nº 6/2026 ganhou, datada, a comparação mensal hipotética de valores
 de 2027 entre o CNPJ técnico e a empresa do Simples Nacional,
 perfil por perfil (sem redução: IBS/CBS de 10,5%; profissão
 regulamentada: redução de 30%, 7,35%; saúde: redução de 60%,
-4,20%; locação de imóveis: redução de 70%, 3,15%), com faturamento
-de R$ 10.000, pró-labore estimado de R$ 1.630, DAS Anexo III de
-R$ 600, INSS do pró-labore de R$ 179 e total do Simples de R$ 779;
+4,20%; locação de imóveis: redução de 70%, 3,15%), com receita mensal
+de R$ 10.000,00, folha/pró-labore de R$ 1.741,00, DAS Anexo III de
+R$ 600, INSS do pró-labore de R$ 192 e total do Simples de R$ 792;
 na locação, sem INSS e sem lado do Simples, pois locação de imóvel
 próprio não entra no Simples como atividade comum. Valores
 hipotéticos e aproximados, com base normativa e ressalvas na

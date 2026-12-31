@@ -106,7 +106,7 @@ Data = publicação.
 | Portaria RFB nº 763/2026 | 23/11/2026 | Piloto RTC-CBS aberto a qualquer CNPJ |
 | ADE Cocad nº 96/2026 | 30/11/2026 | Natureza jurídica 413-8: pessoas físicas contribuintes da CBS e do IBS |
 | Complemento “CNPJ técnico” por perfil | 29/12/2026 | Quadro por perfil, critérios do nanoempreendedor, PFAE/PRPF, comparativo com MEI e alíquotas de 2027 na página do Ato Conjunto nº 6/2026, seção 9, com remissão na do nº 8/2026; calendário corrigido: regularização até 28/02/2027, cobrança só em 01/03/2027 |
-| Comparação CNPJ técnico × Simples Nacional | 30/12/2026 | Valores mensais hipotéticos de 2027 por perfil (sem redução, profissão regulamentada, saúde e locação) na página do Ato Conjunto nº 6/2026, seção 9; faturamento de R$ 10.000, pró-labore estimado de R$ 1.630, DAS Anexo III de R$ 600 e total do Simples de R$ 779; valores aproximados, com ressalvas |
+| Comparação CNPJ técnico × Simples Nacional | 30/12/2026 | Valores mensais hipotéticos de 2027 por perfil (sem redução, profissão regulamentada, saúde e locação) na página do Ato Conjunto nº 6/2026, seção 9; receita mensal de R$ 10.000,00, folha/pró-labore de R$ 1.741,00, DAS Anexo III de R$ 600 e total do Simples de R$ 792; valores aproximados, com ressalvas |
 | Portaria MF nº 3.543/2026 | 30/11/2026 | Alíquotas específicas da CBS sobre combustíveis, efeitos em 01/03/2027 |
 | Decreto nº 13.194/2026 | 02/12/2026 | Revisão do Regulamento da CBS (Decreto nº 12.955/2026) |
 | Resolução CGIBS nº 23/2026 | 02/12/2026 | Revisão do Regulamento do IBS (Resolução CGIBS nº 6/2026) |
