@@ -299,9 +299,10 @@ def main():
 <div class="num">IN</div><h3>IN RFB em Foco — índice das {len(ins)} instruções normativas</h3>
 <p>IN RFB nº 2.055/2021 (restituição e compensação, com o PUC da CBS),
 nº 2.353/2026 (Dirbi com 211 itens e CBS), nº 2.355/2026 (PUC do saldo de
-PIS/Cofins contra a CBS) e nº 2.356/2026 (retenções de IR e CSLL), em ordem
+PIS/Cofins contra a CBS), nº 2.356/2026 (retenções de IR e CSLL) e
+nº 2.359/2026 (retenção conjunta de 4,65% até 28/02/2027), em ordem
 de número, cada uma com página própria.</p>
-<div class="meta">Índice criado em 30/12/2026 · listagem individual das INs removida da inicial na mesma data</div>
+<div class="meta">Índice criado em 30/12/2026 · IN RFB nº 2.359/2026 incluída em 31/12/2026</div>
 <div class="open">Abrir índice →</div></a>'''
     outras_cards = '\n'.join([
         cards([o for o in outras_sem_in if o['stem'] < 'in-rfb-']),
@@ -337,7 +338,7 @@ Reforma Tributária. As 18 análises de Notas Técnicas, Informes Técnicos e
 Diversos do Portal da NF-e ficam no índice
 <a href="notas-tecnicas.html">Normas e Informes Técnicos</a>, sem listagem
 duplicada aqui (consolidação de 30/12/2026). Dentro de Outras normas, as
-4 instruções normativas da Receita Federal ficam reunidas no índice
+{len(ins)} instruções normativas da Receita Federal ficam reunidas no índice
 <a href="in-rfb-em-foco.html">IN RFB em Foco</a>, em ordem de número, também
 sem listagem duplicada nesta página (consolidação de 30/12/2026). Os Atos Conjuntos nº 30 a 33, de 30/12/2026, e o Ato Técnico Conjunto nº 18, de 23/12/2026, publicados no DOU de 30/12/2026, foram incluídos em 31/12/2026; na consulta dessa data, as listas do CGIBS ainda terminavam nos nº 29 e 17, respectivamente. E há ainda o Comunicado
 Conjunto, documento relacionado fora dos contadores. São <strong>séries e espécies diferentes</strong>: a numeração das
@@ -401,7 +402,7 @@ nº 17 não é o Ato Conjunto nº 17 nem o Ato Técnico Conjunto nº 17.</p>
 </section>
 
 <section id="outras-normas">
-<p class="sec-eyebrow">Varredura por data no Normas da Receita · novembro–dezembro/2026 · incluídas em 25/12/2026, IN RFB nº 2.356/2026 em 26/12/2026, análise da IN RFB nº 2.353/2026 aprofundada, Parecer Cosit nº 23/2026, IN RFB nº 2.055/2021, IN RFB nº 2.355/2026 e Súmula Carf nº 250 em 28/12/2026, Lei nº 15.588/2026 e Resolução do Senado Federal nº 61/2026 em 30/12/2026 · índice IN RFB em Foco em 30/12/2026</p>
+<p class="sec-eyebrow">Varredura por data no Normas da Receita · novembro–dezembro/2026 · incluídas em 25/12/2026, IN RFB nº 2.356/2026 em 26/12/2026, análise da IN RFB nº 2.353/2026 aprofundada, Parecer Cosit nº 23/2026, IN RFB nº 2.055/2021, IN RFB nº 2.355/2026 e Súmula Carf nº 250 em 28/12/2026, Lei nº 15.588/2026 e Resolução do Senado Federal nº 61/2026 em 30/12/2026 · índice IN RFB em Foco em 30/12/2026 · IN RFB nº 2.359/2026 em 31/12/2026</p>
 <h2 class="sec">Outras normas da Reforma Tributária</h2>
 <p class="sec-sub">Normas de outras espécies — lei, decreto, resolução do Senado
 Federal, resolução do CGIBS, instrução normativa, atos declaratórios e
@@ -423,14 +424,17 @@ MP nº 1.399/2026 foi atualizada para a <strong>Lei nº 15.588/2026</strong>
 duplicar, e entrou a <strong>Resolução do Senado Federal nº 61/2026</strong>
 (referência da CBS de 10,5%, aplicável de 10,4%, e redutor de 39,7% das compras
 públicas em 2027), levando a seção a 17 normas. Também em 30/12/2026, a
-listagem individual das 4 instruções normativas da Receita Federal foi
+listagem individual das instruções normativas da Receita Federal foi
 substituída nesta página pelo card único do índice
 <a href="in-rfb-em-foco.html"><strong>IN RFB em Foco</strong></a>, com as INs
-em ordem de número (nº 2.055/2021, 2.353/2026, 2.355/2026 e 2.356/2026);
-nenhuma análise foi apagada e cada IN continua na página própria, acessível
-pelo índice e pela busca desta página, que remete ao índice. A seção segue
-com <strong>17 normas</strong> no contador: são 13 cards individuais mais o
-card-índice, que reúne as 4 INs sem entrar na contagem. Não são Atos Conjuntos, Atos Técnicos Conjuntos nem Portarias Conjuntas e
+em ordem de número; em 31/12/2026 entrou a <strong>IN RFB
+nº 2.359/2026</strong> (retenção conjunta de 4,65% mantida até
+28/02/2027, com a vigência da IN RFB nº 2.356/2026 empurrada para
+01/03/2027), depois da nº 2.356/2026 no índice. Nenhuma análise foi
+apagada e cada IN continua na página própria, acessível pelo índice e
+pela busca desta página, que remete ao índice. A seção passa a
+<strong>18 normas</strong> no contador: são 13 cards individuais mais o
+card-índice, que reúne as 5 INs sem entrar na contagem. Não são Atos Conjuntos, Atos Técnicos Conjuntos nem Portarias Conjuntas e
 não entram nos contadores das demais seções. Normas sem referência à reforma
 ficaram fora; atos internos de governança do CGIBS e normas de transição
 apenas consequencial ficaram registrados como fila nas

@@ -79,13 +79,24 @@ com análise didática e detalhada, para leitura posterior, de:
   10,5% (aplicável de 10,4%, com IBS de 0,1%) e redutor de 39,7%
   das compras públicas, com fornecedor do Simples ou MEI fora do
   redutor, levando a seção a 17 normas. Ainda em 30/12/2026, as
-  4 instruções normativas da Receita Federal da seção (IN RFB
+  instruções normativas da Receita Federal da seção (IN RFB
   nº 2.055/2021, nº 2.353/2026, nº 2.355/2026 e nº 2.356/2026)
   foram reunidas na página-índice `in-rfb-em-foco.html`
   ("IN RFB em Foco"), em ordem de número, e a listagem individual
   delas na página inicial foi substituída pelo card único de
-  remissão ao índice, sem apagar análise nenhuma; a seção segue
-  com 17 normas (13 cards individuais mais o card-índice).
+  remissão ao índice, sem apagar análise nenhuma. Em 31/12/2026,
+  entrou a IN RFB nº 2.359, de 30/12/2026 (DOU de 30/12/2026,
+  edição extra), que altera o art. 147 da IN RFB nº 2.356/2026 e
+  fixa a entrada em vigor dela em 01/03/2027, em decorrência da
+  decisão do STF nas ADIs nº 8.053/DF e nº 8.071/DF: retenção
+  conjunta de 4,65% (código 5952) nos pagamentos até 28/02/2027 e
+  IR + CSLL de 1% (código 5987) a partir de 01/03/2027, pela data
+  do pagamento; a página da IN RFB nº 2.356/2026 ganhou aviso
+  datado de 31/12/2026 e o índice passou a reunir 5 INs, com a
+  nº 2.359/2026 depois da nº 2.356/2026. A seção passa a 18
+  normas (13 cards individuais mais o card-índice); a URL oficial
+  exata e a edição/página do DOU da IN RFB nº 2.359/2026 são
+  lacuna registrada na página dela.
   Seção própria, fora dos
   contadores das séries; normas sem referência à
   reforma ficaram fora e atos internos do CGIBS ficaram como

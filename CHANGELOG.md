@@ -1,5 +1,30 @@
 # Histórico de alterações
 
+## 31/12/2026 — IN RFB nº 2.359/2026 (retenções: 4,65% até 28/02/2027)
+
+- Incluída, datada de 31/12/2026, a IN RFB nº 2.359, de
+  30/12/2026 (DOU de 30/12/2026, edição extra), que altera o
+  art. 147 da IN RFB nº 2.356/2026 e fixa a entrada em vigor
+  dela em 01/03/2027, em decorrência da decisão do STF nas ADIs
+  nº 8.053/DF e nº 8.071/DF: retenção conjunta de 4,65% (código
+  5952) nos pagamentos até 28/02/2027 e IR + CSLL de 1% (código
+  5987) a partir de 01/03/2027, pela data do pagamento. Página
+  própria em Outras normas, depois da IN RFB nº 2.356/2026 no
+  índice "IN RFB em Foco", que passa a reunir 5 instruções
+  normativas em ordem de número.
+- A página da IN RFB nº 2.356/2026 ganhou aviso datado de
+  31/12/2026 no topo e trechos de calendário relidos: o que era
+  interpretação a confirmar passa a ter norma expressa, sem
+  apagar o registro histórico da análise de 26/12/2026.
+- Lacuna registrada na página nova: URL oficial exata e
+  edição/página do DOU da IN RFB nº 2.359/2026 não confirmadas
+  diretamente; número, data, ementa e os dois artigos conferidos
+  em reproduções e guias técnicos consultados em 31/12/2026.
+- Atualizados página inicial (card-índice, regra de leitura,
+  seção de Outras normas, busca e contador), índice IN RFB em
+  Foco, linha do tempo, fontes, glossário (retenção conjunta de
+  4,65%), README e este histórico. Contadores: 33/18/07/18.
+
 ## 31/12/2026 — Atos Conjuntos nº 30 a 33/2026 e Ato Técnico Conjunto nº 18/2026
 
 - Incluídos, datados de 31/12/2026 a partir dos textos oficiais do

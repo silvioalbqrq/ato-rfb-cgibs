@@ -92,13 +92,16 @@ Espécies diferentes das três séries acima, incluídas neste site em
 25/12/2026 a partir da consulta por data do sistema Normas da Receita
 Federal — mais a IN RFB nº 2.356/2026, incluída em 26/12/2026, o Parecer
 Cosit nº 23/2026, a IN RFB nº 2.055/2021, a IN RFB nº 2.355/2026 e a
-Súmula Carf nº 250, incluídos em 28/12/2026, e a Lei nº 15.588/2026
+Súmula Carf nº 250, incluídos em 28/12/2026, a Lei nº 15.588/2026
 (atualização da página da MP nº 1.399/2026) e a Resolução do Senado
-Federal nº 61/2026, em 30/12/2026 —
+Federal nº 61/2026, em 30/12/2026, e a IN RFB nº 2.359/2026, em
+31/12/2026 —
 a súmula fora do critério da reforma, pois não trata de IBS/CBS.
-Em 30/12/2026, as 4 instruções normativas da Receita Federal da
+Em 30/12/2026, as instruções normativas da Receita Federal da
 seção foram reunidas na página-índice "IN RFB em Foco", em ordem de
-número, e a listagem individual delas saiu da página inicial.
+número, e a listagem individual delas saiu da página inicial; em
+31/12/2026 a IN RFB nº 2.359/2026 entrou no índice, depois da
+nº 2.356/2026.
 Data = publicação.
 
 | Norma | Data | Tema em uma linha |
@@ -120,7 +123,8 @@ Data = publicação.
 | IN RFB nº 2.353/2026 | 07/12/2026 | Dirbi ampliada, incluindo a CBS |
 | IN RFB nº 2.355/2026 | 11/12/2026 | PUC: saldo escritural de PIS/Cofins de 31/12/2026 contra a CBS, arts. 56-A a 56-F da IN nº 2.055/2021 (incluída em 28/12/2026) |
 | ADI RFB nº 10/2026 | 16/12/2026 | Crédito presumido de estoque: Simples no regime regular da CBS |
-| IN RFB nº 2.356/2026 | 16/12/2026 | Retenções de IR e CSLL: fim dos 4,65%, CSLL de 1% no código 5987 (incluída em 26/12/2026) |
+| IN RFB nº 2.356/2026 | 16/12/2026 | Retenções de IR e CSLL: fim dos 4,65%, CSLL de 1% no código 5987, vigência em 01/03/2027 pela IN RFB nº 2.359/2026 (incluída em 26/12/2026) |
+| IN RFB nº 2.359/2026 | 30/12/2026 | Retenção conjunta de 4,65% mantida até 28/02/2027: vigência da IN RFB nº 2.356/2026 empurrada para 01/03/2027, pela data do pagamento (incluída em 31/12/2026) |
 | Parecer Cosit nº 23/2026 | 16/12/2026 | CBS não compensa com outros tributos federais; exceção do crédito escritural de PIS/Cofins via PUC (incluído em 28/12/2026) |
 | ADI RFB nº 9/2026 | 18/12/2026 | Habilitações de PIS/Cofins/IPI valem para benefícios da CBS e do IS |
 | Página-índice "IN RFB em Foco" | 30/12/2026 | Índice único das 4 INs RFB da seção, em ordem de número (2.055/2021, 2.353/2026, 2.355/2026 e 2.356/2026), sem duplicar conteúdo; listagem individual removida da inicial, análises mantidas nas páginas próprias; seção segue com 17 normas (13 cards + card-índice) |

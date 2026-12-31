@@ -83,8 +83,15 @@ texto integral do Ato Conjunto nº 26/2026 no DOU. Voltar ao [início](index.htm
    consolida as retenções de IR e CSLL —, mas foi incluída na seção em
    26/12/2026, a partir de análise preparada na mesma
    data; a URL oficial exata do texto integral é lacuna registrada na
-   página, e o início prático da regra nova (01/01/2027 no texto da IN,
-   provavelmente 01/03/2027 pelo novo calendário) segue a confirmar. Em
+   página. O início prático da regra nova, que no texto original era
+   01/01/2027, foi fixado em 01/03/2027 pela IN RFB nº 2.359, de
+   30/12/2026 (DOU de 30/12/2026, edição extra), incluída na seção em
+   31/12/2026: retenção conjunta de 4,65% (código 5952) nos pagamentos
+   até 28/02/2027 e IR + CSLL de 1% (código 5987) a partir de
+   01/03/2027, pela data do pagamento, em decorrência da decisão do
+   STF nas ADIs nº 8.053/DF e nº 8.071/DF; a URL oficial exata e a
+   edição/página do DOU da IN RFB nº 2.359/2026 são lacuna registrada
+   na página dela, e a seção passa a 18 normas. Em
    28/12/2026, entrou também o Parecer Cosit
    nº 23/2026, de 28/10/2026 (Boletim de Serviço da RFB de 16/12/2026,
    seção 1, página 29): interpretação oficial de que débitos e créditos
@@ -372,3 +379,24 @@ fontes: Portarias Conjuntas (última MF/CGIBS nº 17/2026 na lista
 do CGIBS) e Portal da NF-e (Notas Técnicas, Informes Técnicos e
 Diversos sem itens de 29 a 31/12/2026; item mais recente de
 24/12/2026, já analisado).
+## IN RFB nº 2.359/2026 (31/12/2026)
+
+Em 31/12/2026, entrou na seção de Outras normas a IN RFB
+nº 2.359, de 30/12/2026 (DOU de 30/12/2026, edição extra), que
+altera o art. 147 da IN RFB nº 2.356/2026 e fixa a entrada em
+vigor dela em 01/03/2027, em decorrência da decisão do STF nas
+ADIs nº 8.053/DF e nº 8.071/DF: retenção conjunta de 4,65%
+(código 5952) nos pagamentos até 28/02/2027 e IR + CSLL de 1%
+(código 5987) a partir de 01/03/2027, pela data do pagamento.
+A página da IN RFB nº 2.356/2026 ganhou aviso datado de
+31/12/2026 no topo, sem apagar o registro histórico, e o índice
+"IN RFB em Foco" passou a reunir 5 instruções normativas, com a
+nº 2.359/2026 depois da nº 2.356/2026, na ordem de número.
+Número, data, ementa e os dois artigos conferidos em
+reproduções e guias técnicos que leram o texto publicado,
+consultados em 31/12/2026; a URL oficial exata e a
+edição/página do DOU são lacuna registrada na página. Para
+conferência do texto oficial:
+https://normas.receita.fazenda.gov.br/
+Contadores da página inicial: 33/18/07/18 (Outras normas
+17 → 18).

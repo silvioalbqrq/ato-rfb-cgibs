@@ -62,8 +62,9 @@ Siglas usadas nas análises. Voltar ao [início](index.html).
 - **Retenção conjunta de 4,65%** — retenção na fonte de CSLL (1%), Cofins
   (3%) e PIS (0,65%), código 5952, sobre certos serviços entre empresas.
   A IN RFB nº 2.356/2026 a extingue e deixa IR (1% ou 1,5%) mais CSLL de
-  1% (código 5987); a data prática da troca segue a confirmar pelo novo
-  calendário (provavelmente 01/03/2027).
+  1% (código 5987); pela IN RFB nº 2.359/2026, incluída neste site em
+  31/12/2026, a troca vale para pagamentos a partir de 01/03/2027, com a
+  retenção conjunta mantida nos pagamentos até 28/02/2027.
 - **Compensação de CBS** — na interpretação do Parecer Cosit nº 23/2026
   (incluído neste site em 28/12/2026), débito de CBS só se extingue por
   compensação com crédito da própria CBS, e crédito de CBS só quita
