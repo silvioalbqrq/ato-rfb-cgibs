@@ -1,13 +1,24 @@
 # Atos Conjuntos e Técnicos, Portarias Conjuntas, Outras Normas e Notas Técnicas da Reforma Tributária — análise didática
 
-Atualizado em 30/12/2026.
+Atualizado em 31/12/2026.
 
 Site de estudo, no mesmo visual do
 [Manual de Emissão de DFe](https://silvioalbqrq.github.io/manual-emissao-dfe/),
 com análise didática e detalhada, para leitura posterior, de:
 
-- **Atos Conjuntos RFB/CGIBS**, desde o nº 1, de 22/12/2025, até o nº 29, de
-  29/12/2026, conforme a lista oficial do CGIBS consultada em 30/12/2026.
+- **Atos Conjuntos RFB/CGIBS**, desde o nº 1, de 22/12/2025, até o nº 33, de
+  30/12/2026. Os nº 30 a 33, de 30/12/2026, publicados no DOU de
+  30/12/2026, foram incluídos em 31/12/2026: o nº 30 relê as datas dos
+  Atos nº 11, 21, 22 e 23 para 28/02/2027 e 01/03/2027 em decorrência do
+  acordo homologado nas ADIs nº 8.053/DF e nº 8.071/DF, fixa 01/03/2027
+  para o CNPJ da pessoa física e desconsidera o saldo a recuperar do
+  período de teste; o nº 31 disciplina a conversão do volume de
+  combustíveis líquidos a 20 °C como base de cálculo, com FCV por UF; o
+  nº 32 posterga o pagamento de CBS/IBS na importação por operador OEA
+  para o dia 20 do mês seguinte à entrega/liberação, com efeitos em
+  2027; e o nº 33 disciplina o pagamento de CBS/IBS nas remessas
+  internacionais via empresa postal ou courier. Na consulta de
+  31/12/2026, a lista oficial do CGIBS ainda terminava no nº 29.
   Os nº 28 e 29, de 29/12/2026, foram incluídos em 30/12/2026: o nº 28
   estende o Programa de Conformidade de 2026 (Ato nº 5/2026) a janeiro e
   fevereiro de 2027, com retificação de inconsistências até 28/02/2027; o
@@ -20,8 +31,10 @@ com análise didática e detalhada, para leitura posterior, de:
   no DOU, edição extra C de 23/12/2026, com a página completada em
   28/12/2026.
 - **Atos Técnicos Conjuntos RFB/CGIBS** (e variantes com SUFIS, SUANA e
-  SUARA/DIRETORIA-EXECUTIVA), desde o nº 1, de 31/07/2026, até o nº 17, de
-  17/12/2026.
+  SUARA/DIRETORIA-EXECUTIVA), desde o nº 1, de 31/07/2026, até o nº 18, de
+  23/12/2026 (documentação técnica da DeRE, versão 1.4.1, publicada no
+  DOU de 30/12/2026 e incluída em 31/12/2026; na consulta dessa data, a
+  lista oficial do CGIBS ainda terminava no nº 17).
 - **Portarias Conjuntas** ligadas à Reforma Tributária e à administração
   tributária, incluídas em 25/12/2026: as **MF/CGIBS** da lista oficial do
   CGIBS (nº 7, de 30/04/2026; nº 14, de 02/10/2026; nº 16, de 16/12/2026; e

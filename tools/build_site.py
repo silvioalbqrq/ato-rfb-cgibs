@@ -117,7 +117,7 @@ def footer(prefix):
 <a href="{prefix}fontes.html">Fontes</a>
 <a href="https://silvioalbqrq.github.io/manual-emissao-dfe/">Manual de Emissão de DFe</a>
 </nav>
-<div class="fine">Análise didática para estudo — conteúdo informativo, não substitui o texto oficial publicado no DOU e no site do CGIBS. Atualizado em 30/12/2026.</div>
+<div class="fine">Análise didática para estudo — conteúdo informativo, não substitui o texto oficial publicado no DOU e no site do CGIBS. Atualizado em 31/12/2026.</div>
 </div></footer>'''
 
 # Ícone próprio da página da IN RFB nº 2.356/2026 (26/12/2026): percentual
@@ -312,11 +312,11 @@ de número, cada uma com página própria.</p>
         ' '.join(it['title'] + ' ' + it['ementa'] for it in notas)).lower())
     body = f'''
 <div class="hero"><div>
-<p class="eyebrow">Publicado para estudo · Atualizado em 30/12/2026</p>
+<p class="eyebrow">Publicado para estudo · Atualizado em 31/12/2026</p>
 <h1>Atos Conjuntos e Técnicos RFB/CGIBS — e as demais normas da Reforma Tributária</h1>
 <p class="lead">Análise didática e detalhada, para estudo e leitura posterior, dos
-<strong>Atos Conjuntos RFB/CGIBS nº 1 a 29</strong> e dos <strong>Atos Técnicos
-Conjuntos nº 1 a 17</strong>, das <strong>Portarias Conjuntas</strong> da Reforma
+<strong>Atos Conjuntos RFB/CGIBS nº 1 a 33</strong> e dos <strong>Atos Técnicos
+Conjuntos nº 1 a 18</strong>, das <strong>Portarias Conjuntas</strong> da Reforma
 Tributária e da administração tributária e das <strong>Outras normas da Reforma
 Tributária</strong> — com o índice <strong>IN RFB em Foco</strong>, que reúne
 as instruções normativas da Receita Federal da seção, e o índice
@@ -331,15 +331,15 @@ Sem inventar: confirmado, interpretação e lacuna vêm separados.</p>
 <span class="seal">◷ Cobrança CBS/IBS: 01/03/2027</span></div>
 </div>
 <aside class="panel"><h3>Regra de leitura</h3>
-<p>Esta página reúne <strong>quatro seções</strong> — Atos Conjuntos (nº 1 a 29),
-Atos Técnicos Conjuntos (nº 1 a 17), Portarias Conjuntas e Outras normas da
+<p>Esta página reúne <strong>quatro seções</strong> — Atos Conjuntos (nº 1 a 33),
+Atos Técnicos Conjuntos (nº 1 a 18), Portarias Conjuntas e Outras normas da
 Reforma Tributária. As 18 análises de Notas Técnicas, Informes Técnicos e
 Diversos do Portal da NF-e ficam no índice
 <a href="notas-tecnicas.html">Normas e Informes Técnicos</a>, sem listagem
 duplicada aqui (consolidação de 30/12/2026). Dentro de Outras normas, as
 4 instruções normativas da Receita Federal ficam reunidas no índice
 <a href="in-rfb-em-foco.html">IN RFB em Foco</a>, em ordem de número, também
-sem listagem duplicada nesta página (consolidação de 30/12/2026). E há ainda o Comunicado
+sem listagem duplicada nesta página (consolidação de 30/12/2026). Os Atos Conjuntos nº 30 a 33, de 30/12/2026, e o Ato Técnico Conjunto nº 18, de 23/12/2026, publicados no DOU de 30/12/2026, foram incluídos em 31/12/2026; na consulta dessa data, as listas do CGIBS ainda terminavam nos nº 29 e 17, respectivamente. E há ainda o Comunicado
 Conjunto, documento relacionado fora dos contadores. São <strong>séries e espécies diferentes</strong>: a numeração das
 portarias conjuntas é compartilhada por composições variadas de signatários
 (MF/CGIBS, STN/SOF, RFB/PGFN/MF, STN/RFB/MF) e a das notas técnicas se repete

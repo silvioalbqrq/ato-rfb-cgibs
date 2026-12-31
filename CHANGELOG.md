@@ -1,5 +1,40 @@
 # Histórico de alterações
 
+## 31/12/2026 — Atos Conjuntos nº 30 a 33/2026 e Ato Técnico Conjunto nº 18/2026
+
+- Incluídos, datados de 31/12/2026 a partir dos textos oficiais do
+  DOU de 30/12/2026, os Atos Conjuntos RFB/CGIBS nº 30 (efeitos do
+  acordo homologado nas ADIs nº 8.053/DF e nº 8.071/DF: datas dos
+  Atos nº 11, 21, 22 e 23 relidas de 31/12/2026 e 01/01/2027 para
+  28/02/2027 e 01/03/2027, com exceção no Ato nº 11; CNPJ da pessoa
+  física a partir de 01/03/2027; saldo a recuperar do período de
+  teste em 28/02/2027 desconsiderado, sem ressarcimento), nº 31
+  (combustíveis líquidos: volume convertido a 20 °C como base de
+  cálculo, V20 = Vobs × CCV, FCV por UF no Anexo Único e variação
+  volumétrica dentro do limite sem nova incidência), nº 32
+  (importação por operador certificado OEA: pagamento de CBS/IBS
+  depois da entrega, vencimento no dia 20 do mês seguinte, efeitos
+  de 01/01/2027 a 31/12/2027) e nº 33 (remessas internacionais:
+  CBS/IBS pagos pelo destinatário à empresa postal ou courier,
+  com demonstrativo, comprovante e recolhimento separados por
+  tributo), todos de 30/12/2026, e o Ato Técnico Conjunto
+  RFB/SUFIS/CGIBS/DIRETORIA-EXECUTIVA nº 18, de 23/12/2026
+  (documentação técnica da DeRE, versão 1.4.1: MOD, eventos e
+  regras de validação).
+- Lacunas registradas nas páginas: na consulta de 31/12/2026, as
+  listas oficiais do CGIBS ainda terminavam no Ato Conjunto nº 29
+  e no Ato Técnico Conjunto nº 17, e edição/página exatas do DOU
+  de 30/12/2026 não foram confirmadas. Os nº 31 e 32 mantêm
+  referências a 01/01/2027 sem tratar do adiamento; a leitura com
+  o marco de cobrança de 01/03/2027 e a exceção do Simples puro
+  até 28/02/2027 está em cada página.
+- Atualizados página inicial (hero, regra de leitura, cards e
+  busca automáticos e rodapé), linha do tempo, fontes, glossário
+  (OEA, CCV e FCV), README e este histórico. Contadores:
+  33/18/07/17. Sem novidade, na mesma verificação, em Portarias
+  Conjuntas e no Portal da NF-e (Notas Técnicas, Informes
+  Técnicos e Diversos sem itens de 29 a 31/12/2026).
+
 ## 30/12/2026 — Comparação CNPJ técnico × empresa do Simples Nacional
 
 - A seção 9 da página do Ato Conjunto RFB/CGIBS nº 6/2026 ganhou,

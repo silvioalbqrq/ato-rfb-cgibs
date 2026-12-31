@@ -341,3 +341,34 @@ ressalvas (carnê-leão e INSS aproximados,
 sem créditos de compras nem livro-caixa, Anexo V com Fator R muda
 a faixa). Contadores inalterados (29/17/07/17), pois não entrou
 página nova.
+
+## Atos Conjuntos nº 30 a 33/2026 e Ato Técnico Conjunto nº 18/2026 (31/12/2026)
+
+Na verificação de 31/12/2026, foram localizados no Diário Oficial
+da União de 30/12/2026, e incluídos neste site em 31/12/2026 com
+páginas próprias datadas: os Atos Conjuntos RFB/CGIBS nº 30
+(efeitos do acordo homologado nas ADIs nº 8.053/DF e nº 8.071/DF:
+datas dos Atos nº 11, 21, 22 e 23 relidas para 28/02/2027 e
+01/03/2027, CNPJ da pessoa física a partir de 01/03/2027 e saldo
+a recuperar do período de teste desconsiderado, sem
+ressarcimento), nº 31 (conversão do volume de combustíveis
+líquidos a 20 °C como base de cálculo, com FCV por UF no Anexo
+Único), nº 32 (postergação do pagamento de CBS/IBS na importação
+por operador certificado OEA, vencimento no dia 20 do mês
+seguinte, efeitos em 2027) e nº 33 (pagamento de CBS/IBS nas
+remessas internacionais via empresa postal ou courier, com
+demonstrativo e comprovante), todos de 30/12/2026 e aprovados na
+26ª Reunião Extraordinária do Conselho Superior do CGIBS, e o
+Ato Técnico Conjunto RFB/SUFIS/CGIBS/DIRETORIA-EXECUTIVA nº 18,
+de 23/12/2026 (documentação técnica da DeRE, versão 1.4.1).
+Textos oficiais conferidos nas páginas das matérias no DOU
+(in.gov.br), com URLs exatas nas páginas de cada ato. Na consulta
+de 31/12/2026, as listas oficiais do CGIBS ainda terminavam no
+Ato Conjunto nº 29 e no Ato Técnico Conjunto nº 17; edição e
+página exatas do DOU de 30/12/2026 não confirmadas — lacunas
+registradas nas páginas. Contadores da página inicial:
+33/18/07/17. Na mesma verificação, sem novidade nas demais
+fontes: Portarias Conjuntas (última MF/CGIBS nº 17/2026 na lista
+do CGIBS) e Portal da NF-e (Notas Técnicas, Informes Técnicos e
+Diversos sem itens de 29 a 31/12/2026; item mais recente de
+24/12/2026, já analisado).

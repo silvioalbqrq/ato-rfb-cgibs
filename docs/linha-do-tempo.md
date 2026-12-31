@@ -2,8 +2,9 @@
 
 Datas dos atos conforme as listas oficiais do CGIBS consultadas em
 25/12/2026, com o texto integral do Ato Conjunto nº 26/2026 conferido no
-DOU em 28/12/2026 e os Atos Conjuntos nº 28 e 29/2026 incluídos em
-30/12/2026. A data do ato não é necessariamente a data de publicação no DOU
+DOU em 28/12/2026, os Atos Conjuntos nº 28 e 29/2026 incluídos em
+30/12/2026 e os Atos Conjuntos nº 30 a 33/2026 e o Ato Técnico Conjunto
+nº 18/2026, publicados no DOU de 30/12/2026, incluídos em 31/12/2026. A data do ato não é necessariamente a data de publicação no DOU
 nem a de disponibilização no site do CGIBS — cada página traz a ficha
 completa. Voltar ao [início](index.html).
 
@@ -40,6 +41,10 @@ completa. Voltar ao [início](index.html).
 | nº 27 | 22/12/2026 | Cronograma de documentos: Simples puro e alíneas "e" a "g" em 01/03/2027 |
 | nº 28 | 29/12/2026 | Programa de Conformidade de 2026 estendido a jan.–fev./2027; retificação até 28/02/2027 |
 | nº 29 | 29/12/2026 | Alíquotas de 2027: CBS aplicável de 10,4% (referência de 10,5%) e IBS de 0,1% |
+| nº 30 | 30/12/2026 | Efeitos do acordo do STF: datas dos Atos nº 11, 21, 22 e 23 relidas para 28/02/2027 e 01/03/2027; CNPJ da pessoa física em 01/03/2027; saldo de teste desconsiderado |
+| nº 31 | 30/12/2026 | Combustíveis: volume convertido a 20 °C é a base de cálculo; FCV por UF |
+| nº 32 | 30/12/2026 | Importação por operador OEA: pagamento de CBS/IBS depois da entrega, vencimento no dia 20 do mês seguinte |
+| nº 33 | 30/12/2026 | Remessas internacionais: CBS/IBS pagos via empresa postal ou courier, com demonstrativo e comprovante |
 
 ## Atos Técnicos Conjuntos RFB/CGIBS
 
@@ -62,6 +67,7 @@ completa. Voltar ao [início](index.html).
 | nº 15 | 09/12/2026 | Documentação técnica da NFS-e |
 | nº 16 | 15/12/2026 | NT 2025.002-RTC v1.61 da NF-e/NFC-e |
 | nº 17 | 17/12/2026 | Plataforma Pública do Split Payment |
+| nº 18 | 23/12/2026 | Documentação técnica da DeRE, versão 1.4.1 (DOU de 30/12/2026) |
 
 ## Portarias Conjuntas
 

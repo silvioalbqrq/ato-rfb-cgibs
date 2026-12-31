@@ -111,3 +111,16 @@ Siglas usadas nas análises. Voltar ao [início](index.html).
   Dispensado de CNPJ técnico e de documentos fiscais de IBS/CBS até
   31/12/2028, salvo opção pelo regime regular (Ato Conjunto
   nº 6/2026). Incluído neste glossário em 29/12/2026.
+- **OEA** — Programa Brasileiro de Operador Econômico Autorizado,
+  certificação aduaneira da RFB. No Ato Conjunto RFB/CGIBS
+  nº 32/2026, o importador certificado em modalidade/nível que
+  admite postergação pode pagar a CBS e o IBS da importação
+  depois da entrega dos bens, com vencimento no dia 20 do mês
+  seguinte. Incluído neste glossário em 31/12/2026.
+- **CCV e FCV** — na conversão do volume de combustíveis a
+  20 °C (Ato Conjunto RFB/CGIBS nº 31/2026): CCV é o coeficiente
+  de correção de volume das tabelas da ANP/ABNT, aplicado por
+  operação (V20 = Vobs × CCV); FCV é o fator médio de correção
+  por unidade federada, tabelado no Anexo Único do ato, usado
+  nas operações subsequentes e no varejo. Incluído neste
+  glossário em 31/12/2026.
