@@ -323,3 +323,21 @@ próprias e nesta página. Contadores da página inicial:
 29/17/07/17, inalterados — a seção de Outras normas segue com
 17 normas (13 cards individuais mais o card-índice, que reúne
 as 4 INs e não entra na contagem).
+
+## Comparação CNPJ técnico × Simples Nacional (30/12/2026)
+
+Em 30/12/2026, a seção 9 da página do Ato Conjunto RFB/CGIBS
+nº 6/2026 ganhou, datada, a comparação mensal hipotética de valores
+de 2027 entre o CNPJ técnico e a empresa do Simples Nacional,
+perfil por perfil (sem redução, profissão regulamentada com
+redução de 30%, saúde com redução de 60% e locação de imóveis com
+redução de 70%), com faturamento mensal de R$ 10.000 e pró-labore
+de 1 salário mínimo de 2027 estimado em R$ 1.630. Base indicada na
+página: LC nº 214/2025, Decreto nº 12.955/2026, art. 105,
+Resolução do Senado Federal nº 61/2026, Ato Conjunto nº 6/2026 e
+Comunicado Conjunto de 23/12/2026, com cobrança de IBS/CBS só em
+01/03/2027. Valores marcados como hipotéticos e aproximados, com
+ressalvas (salário mínimo estimado, carnê-leão e INSS aproximados,
+sem créditos de compras nem livro-caixa, Anexo V com Fator R muda
+a faixa). Contadores inalterados (29/17/07/17), pois não entrou
+página nova.
