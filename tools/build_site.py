@@ -111,13 +111,13 @@ def footer(prefix):
 <a href="{prefix}index.html#portarias-conjuntas">Portarias Conjuntas</a>
 <a href="{prefix}index.html#outras-normas">Outras normas da reforma</a>
 <a href="{prefix}notas-tecnicas.html">Normas e Informes Técnicos</a>
-<a href="{prefix}index.html#comunicados">Comunicado do adiamento</a>
+<a href="{prefix}index.html#comunicados">Documentos relacionados</a>
 <a href="{prefix}linha-do-tempo.html">Linha do tempo</a>
 <a href="{prefix}glossario.html">Glossário</a>
 <a href="{prefix}fontes.html">Fontes</a>
 <a href="https://silvioalbqrq.github.io/manual-emissao-dfe/">Manual de Emissão de DFe</a>
 </nav>
-<div class="fine">Análise didática para estudo — conteúdo informativo, não substitui o texto oficial publicado no DOU e no site do CGIBS. Atualizado em 31/12/2026.</div>
+<div class="fine">Análise didática para estudo — conteúdo informativo, não substitui o texto oficial publicado no DOU e no site do CGIBS. Atualizado em 01/01/2027.</div>
 </div></footer>'''
 
 # Ícone próprio da página da IN RFB nº 2.356/2026 (26/12/2026): percentual
@@ -259,7 +259,7 @@ def cards(items, featured_first=False):
     for i, it in enumerate(items):
         lacuna = 'nao-confirmados' in it['stem']
         cls = 'card featured' if (featured_first and i == 0) else ('card lacuna' if lacuna else 'card')
-        num = '24–26' if lacuna else ('23/12' if it['sub'] == 'comunicados' else 'NT' if it['sub'] == 'notas-tecnicas' else f'{it["num"]:02d}')
+        num = '24–26' if lacuna else (('30/12' if it['stem'].startswith('perguntas-') else '23/12') if it['sub'] == 'comunicados' else 'NT' if it['sub'] == 'notas-tecnicas' else f'{it["num"]:02d}')
         out.append(f'''<a class="{cls}" href="{it['sub']}/{it['stem']}.html" data-search="{html.escape((it['title']+' '+it['ementa']).lower())}">
 <div class="num">{num}</div><h3>{html.escape(it['short'])}</h3>
 <p>{html.escape(it['ementa'])}</p>
@@ -313,7 +313,7 @@ de número, cada uma com página própria.</p>
         ' '.join(it['title'] + ' ' + it['ementa'] for it in notas)).lower())
     body = f'''
 <div class="hero"><div>
-<p class="eyebrow">Publicado para estudo · Atualizado em 31/12/2026</p>
+<p class="eyebrow">Publicado para estudo · Atualizado em 01/01/2027</p>
 <h1>Atos Conjuntos e Técnicos RFB/CGIBS — e as demais normas da Reforma Tributária</h1>
 <p class="lead">Análise didática e detalhada, para estudo e leitura posterior, dos
 <strong>Atos Conjuntos RFB/CGIBS nº 1 a 33</strong> e dos <strong>Atos Técnicos
@@ -323,12 +323,13 @@ Tributária</strong> — com o índice <strong>IN RFB em Foco</strong>, que reú
 as instruções normativas da Receita Federal da seção, e o índice
 <strong>Normas e Informes Técnicos</strong>,
 que reúne as Notas Técnicas, Informes Técnicos e Diversos do Portal da NF-e, e o
-<strong>Comunicado Conjunto</strong> do adiamento, como
-documento relacionado. Em cada página: o que a norma determina, quem é afetado,
+<strong>Comunicado Conjunto</strong> do adiamento e o
+<strong>Perguntas e Respostas da RFB</strong> sobre a transição, como
+documentos relacionados. Em cada página: o que a norma determina, quem é afetado,
 vigência, o que ela <strong>não</strong> muda e o efeito para o Simples Nacional.
 Sem inventar: confirmado, interpretação e lacuna vêm separados.</p>
 <div class="seals"><span class="seal">✓ Fonte oficial CGIBS/RFB/DOU</span>
-<span class="seal">▦ Quatro seções, índices NT/IT e IN RFB e documento relacionado, sem confundir os números</span>
+<span class="seal">▦ Quatro seções, índices NT/IT e IN RFB e documentos relacionados, sem confundir os números</span>
 <span class="seal">◷ Cobrança CBS/IBS: 01/03/2027</span></div>
 </div>
 <aside class="panel"><h3>Regra de leitura</h3>
@@ -340,8 +341,11 @@ Diversos do Portal da NF-e ficam no índice
 duplicada aqui (consolidação de 30/12/2026). Dentro de Outras normas, as
 {len(ins)} instruções normativas da Receita Federal ficam reunidas no índice
 <a href="in-rfb-em-foco.html">IN RFB em Foco</a>, em ordem de número, também
-sem listagem duplicada nesta página (consolidação de 30/12/2026). Os Atos Conjuntos nº 30 a 33, de 30/12/2026, e o Ato Técnico Conjunto nº 18, de 23/12/2026, publicados no DOU de 30/12/2026, foram incluídos em 31/12/2026; na consulta dessa data, as listas do CGIBS ainda terminavam nos nº 29 e 17, respectivamente. E há ainda o Comunicado
-Conjunto, documento relacionado fora dos contadores. São <strong>séries e espécies diferentes</strong>: a numeração das
+sem listagem duplicada nesta página (consolidação de 30/12/2026). Os Atos Conjuntos nº 30 a 33, de 30/12/2026, e o Ato Técnico Conjunto nº 18, de 23/12/2026, publicados no DOU de 30/12/2026, foram incluídos em 31/12/2026; na consulta dessa data, as listas do CGIBS ainda terminavam nos nº 29 e 17, respectivamente. Em 01/01/2027 entraram a Resolução CHAT nº 1/2026,
+em Outras normas, e o Perguntas e Respostas da RFB sobre a transição
+do PIS/Pasep e da Cofins para a CBS, como documento relacionado.
+E há ainda o Comunicado
+Conjunto, também documento relacionado fora dos contadores. São <strong>séries e espécies diferentes</strong>: a numeração das
 portarias conjuntas é compartilhada por composições variadas de signatários
 (MF/CGIBS, STN/SOF, RFB/PGFN/MF, STN/RFB/MF) e a das notas técnicas se repete
 por documento fiscal — o nº 17 de uma não é o nº 17 da outra. E, pelo Comunicado Conjunto
@@ -356,14 +360,18 @@ citados nos atos devem ser relidos com esse marco.</p>
 </div></aside></div>
 
 <section id="comunicados">
-<p class="sec-eyebrow">Documento relacionado · incluído em 24/12/2026</p>
-<h2 class="sec">Comunicado Conjunto do adiamento</h2>
-<p class="sec-sub">Não é Ato Conjunto nem Ato Técnico Conjunto e não entra na
-contagem das demais seções: é o comunicado de orientação da RFB e do CGIBS, de
-23/12/2026, que fixa a cobrança de CBS, IBS e Imposto Seletivo a partir de
-<strong>01/03/2027</strong>, o destaque apenas em teste até 28/02/2027 e a
-exceção expressa do Simples puro nesse período.</p>
-<div class="search"><label for="busca" class="visually-hidden">Buscar nas normas e no comunicado</label><input id="busca" type="search" aria-describedby="busca-resultado" placeholder="Buscar por número, tema ou palavra da ementa… (ex.: adiamento, split, DeRE, Simples, Dirbi, retenções)"></div><p id="busca-resultado" class="search-count" role="status" aria-live="polite"></p>
+<p class="sec-eyebrow">Documentos relacionados · Comunicado incluído em 24/12/2026 · Perguntas e Respostas incluído em 01/01/2027</p>
+<h2 class="sec">Documentos relacionados de orientação</h2>
+<p class="sec-sub">Não são Ato Conjunto nem Ato Técnico Conjunto e não entram na
+contagem das demais seções. O <strong>Comunicado Conjunto</strong> de orientação
+da RFB e do CGIBS, de 23/12/2026, fixa a cobrança de CBS, IBS e Imposto
+Seletivo a partir de <strong>01/03/2027</strong>, o destaque apenas em teste
+até 28/02/2027 e a exceção expressa do Simples puro nesse período. O
+<strong>Perguntas e Respostas da RFB</strong>, edição de 30/12/2026 incluída
+em 01/01/2027, orienta sobre a transição do PIS/Pasep e da Cofins para a CBS
+em nove questões — orientação, não norma, com divergência registrada na
+questão do Simples Nacional.</p>
+<div class="search"><label for="busca" class="visually-hidden">Buscar nas normas e no comunicado</label><input id="busca" type="search" aria-describedby="busca-resultado" placeholder="Buscar por número, tema ou palavra da ementa… (ex.: adiamento, CHAT, estoque, split, DeRE, Simples, Dirbi, retenções)"></div><p id="busca-resultado" class="search-count" role="status" aria-live="polite"></p>
 <div class="grid" id="grid-comunicados">{cards(comunicados)}</div>
 </section>
 
@@ -406,7 +414,7 @@ nº 17 não é o Ato Conjunto nº 17 nem o Ato Técnico Conjunto nº 17.</p>
 </section>
 
 <section id="outras-normas">
-<p class="sec-eyebrow">Varredura por data no Normas da Receita · novembro–dezembro/2026 · incluídas em 25/12/2026, IN RFB nº 2.356/2026 em 26/12/2026, análise da IN RFB nº 2.353/2026 aprofundada, Parecer Cosit nº 23/2026, IN RFB nº 2.055/2021, IN RFB nº 2.355/2026 e Súmula Carf nº 250 em 28/12/2026, Lei nº 15.588/2026 e Resolução do Senado Federal nº 61/2026 em 30/12/2026 · índice IN RFB em Foco em 30/12/2026 · IN RFB nº 2.359/2026 em 31/12/2026</p>
+<p class="sec-eyebrow">Varredura por data no Normas da Receita · novembro–dezembro/2026 · incluídas em 25/12/2026, IN RFB nº 2.356/2026 em 26/12/2026, análise da IN RFB nº 2.353/2026 aprofundada, Parecer Cosit nº 23/2026, IN RFB nº 2.055/2021, IN RFB nº 2.355/2026 e Súmula Carf nº 250 em 28/12/2026, Lei nº 15.588/2026 e Resolução do Senado Federal nº 61/2026 em 30/12/2026 · índice IN RFB em Foco em 30/12/2026 · IN RFB nº 2.359/2026 em 31/12/2026 · Resolução CHAT nº 1/2026 em 01/01/2027</p>
 <h2 class="sec">Outras normas da Reforma Tributária</h2>
 <p class="sec-sub">Normas de outras espécies — lei, decreto, resolução do Senado
 Federal, resolução do CGIBS, instrução normativa, atos declaratórios e
@@ -436,11 +444,17 @@ nº 2.359/2026</strong> (retenção conjunta de 4,65% mantida até
 28/02/2027, com a vigência da IN RFB nº 2.356/2026 empurrada para
 01/03/2027), depois da nº 2.356/2026 no índice. Nenhuma análise foi
 apagada e cada IN continua na página própria, acessível pelo índice e
-pela busca desta página, que remete ao índice. A seção passa a
-<strong>18 normas</strong> no contador: são 13 cards individuais mais o
+pela busca desta página, que remete ao índice, levando a seção a
+18 normas. Em 01/01/2027 entrou a <strong>Resolução CHAT
+nº 1/2026</strong>, que instala o Comitê de Harmonização das
+Administrações Tributárias, define a composição inicial e a primeira
+presidência e aprova o Regimento Interno — norma de governança comum
+do IBS e da CBS, incluída por ampliação do critério registrada nessa
+data. A seção passa a
+<strong>19 normas</strong> no contador: são 14 cards individuais mais o
 card-índice, que reúne as 5 INs sem entrar na contagem. Não são Atos Conjuntos, Atos Técnicos Conjuntos nem Portarias Conjuntas e
 não entram nos contadores das demais seções. Normas sem referência à reforma
-ficaram fora; atos internos de governança do CGIBS e normas de transição
+ficaram fora; atos internos de governança só do CGIBS e normas de transição
 apenas consequencial ficaram registrados como fila nas
 <a href="fontes.html">fontes</a>.</p>
 <div class="grid" id="grid-outras">{outras_cards}</div>

@@ -1,7 +1,8 @@
 # Fontes consultadas
 
-Consulta realizada em **25/12/2026**, atualizada em **28/12/2026** com o
-texto integral do Ato Conjunto nº 26/2026 no DOU. Voltar ao [início](index.html).
+Consulta realizada em **25/12/2026**, atualizada em **01/01/2027** com a
+Resolução CHAT nº 1/2026 e o Perguntas e Respostas da RFB sobre a
+transição do PIS/Pasep e da Cofins para a CBS. Voltar ao [início](index.html).
 
 ## Listas oficiais — ponto de partida de todas as páginas
 
@@ -448,3 +449,33 @@ numeração compartilhada:
 | Fora do site, por tratarem de outros temas | nº 1 (MEMP/MF, Pronampe); nº 3 (SOF/STN, despesa); nº 12 (MMA/MF, mercado de carbono); nº 15 (STN/SOF, contabilidade pública) |
 | Não localizadas como portaria conjunta do MF nas buscas em fontes oficiais | nº 4, 5, 8, 9, 10, 11 e 13 — lacuna registrada, sem inventar; não é prova de inexistência |
 | Acima da nº 20 | Nenhuma nº 21 ou superior localizada em 31/12/2026 |
+
+## Resolução CHAT nº 1/2026 e Perguntas e Respostas da RFB (01/01/2027)
+
+Em 01/01/2027, por ampliação do critério registrada nessa data,
+entraram dois itens que estavam fora do critério vigente. A
+**Resolução CHAT nº 1, de 28/12/2026**, entrou em Outras normas
+(18 → 19; contadores 33/18/09/19): instala o Comitê de Harmonização
+das Administrações Tributárias dos arts. 319 a 321 da LC
+nº 214/2025, com composição inicial de oito titulares e oito
+suplentes, presidência da Receita Federal e vice do CGIBS até
+28/12/2027 e Regimento Interno aprovado; futuras resoluções
+vinculam as administrações tributárias. Texto integral conferido no
+DOU de 30/12/2026 e no CGIBS, onde foi disponibilizada em
+31/12/2026; edição, seção e página do DOU não confirmadas
+diretamente — lacuna registrada na página. Atos internos de
+governança só do CGIBS seguem fora do critério, como fila.
+https://www.in.gov.br/web/dou/-/resolucao-chat-n-1-de-28-de-dezembro-de-2026-753413848?locale=pt-BR
+https://www.cgibs.gov.br/resolucoes-chat
+
+O **Perguntas e Respostas da RFB sobre a Reforma Tributária do
+Consumo**, edição atualizada em 30/12/2026 e divulgada em
+31/12/2026, entrou como documento relacionado, fora dos contadores,
+no mesmo padrão do Comunicado Conjunto: nove questões da transição
+do PIS/Pasep e da Cofins para a CBS. É orientação, não norma. A
+notícia oficial confirma documento, data, questões e temas; a
+leitura direta do PDF oficial falhou na consulta de 01/01/2027 e o
+detalhamento segue análises técnicas independentes convergentes —
+lacuna registrada na página, junto com a divergência da questão do
+Simples Nacional com as Resoluções CGSN nº 196 e nº 200/2026.
+https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-divulga-novo-perguntas-e-respostas-sobre-a-reforma-tributaria

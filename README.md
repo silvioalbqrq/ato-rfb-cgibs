@@ -1,6 +1,6 @@
 # Atos Conjuntos e Técnicos, Portarias Conjuntas, Outras Normas e Notas Técnicas da Reforma Tributária — análise didática
 
-Atualizado em 31/12/2026.
+Atualizado em 01/01/2027.
 
 Site de estudo, no mesmo visual do
 [Manual de Emissão de DFe](https://silvioalbqrq.github.io/manual-emissao-dfe/),
@@ -105,7 +105,15 @@ com análise didática e detalhada, para leitura posterior, de:
   nº 2.359/2026 depois da nº 2.356/2026. A seção passa a 18
   normas (13 cards individuais mais o card-índice); a URL oficial
   exata e a edição/página do DOU da IN RFB nº 2.359/2026 são
-  lacuna registrada na página dela.
+  lacuna registrada na página dela. Em 01/01/2027, por ampliação do
+  critério registrada nessa data, entrou a Resolução CHAT nº 1, de
+  28/12/2026 (DOU de 30/12/2026; disponibilizada no CGIBS em
+  31/12/2026), que instala o Comitê de Harmonização das
+  Administrações Tributárias dos arts. 319 a 321 da LC nº 214/2025,
+  com composição inicial, presidência da Receita Federal e vice do
+  CGIBS até 28/12/2027 e Regimento Interno aprovado, levando a
+  seção a 19 normas (14 cards individuais mais o card-índice);
+  edição, seção e página do DOU são lacuna registrada na página.
   Seção própria, fora dos
   contadores das séries; normas sem referência à
   reforma ficaram fora e atos internos do CGIBS ficaram como
@@ -134,6 +142,12 @@ com análise didática e detalhada, para leitura posterior, de:
 - **Comunicado Conjunto RFB/CGIBS sobre o adiamento**, de 23/12/2026, como
   página própria incluída em 24/12/2026 — documento de orientação, não é ato
   conjunto nem ato técnico conjunto e não entra na contagem das séries.
+- **Perguntas e Respostas da RFB sobre a Reforma Tributária do
+  Consumo**, edição de 30/12/2026, divulgada em 31/12/2026 e incluída
+  em 01/01/2027 como documento relacionado, fora dos contadores:
+  nove questões da transição do PIS/Pasep e da Cofins para a CBS,
+  com divergência registrada na questão do Simples Nacional e
+  lacuna de leitura direta do PDF oficial na consulta dessa data.
 
 Cada página traz ficha do ato, explicação em linguagem simples, detalhamento,
 quem é afetado, vigência e prazos, o que a norma **não** muda, relação com
@@ -166,8 +180,9 @@ python3 tools/build_site.py
   30/12/2026).
 - `atos-conjuntos/`, `atos-tecnicos/`, `portarias-conjuntas/`,
   `outras-normas/` e `notas-tecnicas/` — páginas geradas de cada ato,
-  portaria, norma e nota técnica/informe; `comunicados/` — página do
-  Comunicado Conjunto do adiamento.
+  portaria, norma e nota técnica/informe; `comunicados/` — páginas dos documentos relacionados de
+  orientação (Comunicado Conjunto do adiamento e Perguntas e
+  Respostas da RFB).
 - `docs/atos-conjuntos/`, `docs/atos-tecnicos/`, `docs/portarias-conjuntas/`,
   `docs/outras-normas/`, `docs/notas-tecnicas/` e `docs/comunicados/` —
   textos-fonte em Markdown.
@@ -200,7 +215,7 @@ dos atos normativos.
 
 ## Ressalvas
 
-- Conteúdo informativo, atualizado em 30/12/2026. Não substitui o texto
+- Conteúdo informativo, atualizado em 01/01/2027. Não substitui o texto
   oficial do DOU/CGIBS, a análise do contador nem a orientação da
   administração tributária.
 - A lacuna da página do nº 26 (análise só com a ementa oficial em

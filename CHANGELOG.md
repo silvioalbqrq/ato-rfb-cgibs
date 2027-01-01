@@ -1,5 +1,31 @@
 # Histórico de alterações
 
+## 01/01/2027 — Resolução CHAT nº 1/2026 e Perguntas e Respostas da RFB
+
+- Incluída, datada de 01/01/2027, a Resolução CHAT nº 1, de
+  28/12/2026, que instala o Comitê de Harmonização das
+  Administrações Tributárias (arts. 319 a 321 da LC nº 214/2025),
+  estabelece a composição inicial de oito titulares e oito
+  suplentes, designa a primeira presidência, da Receita Federal, e
+  a vice-presidência, do CGIBS, até 28/12/2027, e aprova o
+  Regimento Interno. Página própria em Outras normas, por ampliação
+  do critério registrada em 01/01/2027; texto integral conferido no
+  DOU de 30/12/2026 e no CGIBS, com edição, seção e página do DOU
+  como lacuna registrada. Sem menção a Simples Nacional ou DAS.
+- Incluído, datado de 01/01/2027, o Perguntas e Respostas da RFB
+  sobre a Reforma Tributária do Consumo, edição de 30/12/2026,
+  como documento relacionado de orientação, fora dos contadores,
+  no padrão do Comunicado Conjunto: nove questões da transição do
+  PIS/Pasep e da Cofins para a CBS, com destaque para as receitas
+  ainda não recebidas no encerramento do regime de caixa do Simples
+  Nacional e divergência registrada com as Resoluções CGSN nº 196 e
+  nº 200/2026. Leitura direta do PDF oficial não confirmada na
+  consulta de 01/01/2027 — lacuna registrada na página.
+- Atualizados página inicial (seções de documentos relacionados e
+  de Outras normas, cards e busca automáticos e contador), linha do
+  tempo, fontes com o critério ampliado, glossário (CHAT), README e
+  este histórico. Contadores: 33/18/09/19.
+
 ## 31/12/2026 — Portaria Conjunta MF/CGIBS nº 19/2026 (insumos para defensivos com redução de 60%)
 
 - Incluída, datada de 31/12/2026, a Portaria Conjunta MF/CGIBS

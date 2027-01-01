@@ -4,7 +4,9 @@ Datas dos atos conforme as listas oficiais do CGIBS consultadas em
 25/12/2026, com o texto integral do Ato Conjunto nº 26/2026 conferido no
 DOU em 28/12/2026, os Atos Conjuntos nº 28 e 29/2026 incluídos em
 30/12/2026 e os Atos Conjuntos nº 30 a 33/2026 e o Ato Técnico Conjunto
-nº 18/2026, publicados no DOU de 30/12/2026, incluídos em 31/12/2026. A data do ato não é necessariamente a data de publicação no DOU
+nº 18/2026, publicados no DOU de 30/12/2026, incluídos em 31/12/2026, e a
+Resolução CHAT nº 1/2026 e o Perguntas e Respostas da RFB incluídos em
+01/01/2027. A data do ato não é necessariamente a data de publicação no DOU
 nem a de disponibilização no site do CGIBS — cada página traz a ficha
 completa. Voltar ao [início](index.html).
 
@@ -98,7 +100,8 @@ Cosit nº 23/2026, a IN RFB nº 2.055/2021, a IN RFB nº 2.355/2026 e a
 Súmula Carf nº 250, incluídos em 28/12/2026, a Lei nº 15.588/2026
 (atualização da página da MP nº 1.399/2026) e a Resolução do Senado
 Federal nº 61/2026, em 30/12/2026, e a IN RFB nº 2.359/2026, em
-31/12/2026 —
+31/12/2026, e a Resolução CHAT nº 1/2026, em 01/01/2027, por ampliação
+do critério registrada nessa data —
 a súmula fora do critério da reforma, pois não trata de IBS/CBS.
 Em 30/12/2026, as instruções normativas da Receita Federal da
 seção foram reunidas na página-índice "IN RFB em Foco", em ordem de
@@ -130,6 +133,7 @@ Data = publicação.
 | IN RFB nº 2.359/2026 | 30/12/2026 | Retenção conjunta de 4,65% mantida até 28/02/2027: vigência da IN RFB nº 2.356/2026 empurrada para 01/03/2027, pela data do pagamento (incluída em 31/12/2026) |
 | Parecer Cosit nº 23/2026 | 16/12/2026 | CBS não compensa com outros tributos federais; exceção do crédito escritural de PIS/Cofins via PUC (incluído em 28/12/2026) |
 | ADI RFB nº 9/2026 | 18/12/2026 | Habilitações de PIS/Cofins/IPI valem para benefícios da CBS e do IS |
+| Resolução CHAT nº 1/2026 | 28/12/2026 | Instala o Comitê de Harmonização das Administrações Tributárias, composição inicial, presidência da RFB e vice do CGIBS até 28/12/2027 e Regimento Interno; DOU de 30/12/2026, incluída em 01/01/2027 |
 | Página-índice "IN RFB em Foco" | 30/12/2026 | Índice único das 4 INs RFB da seção, em ordem de número (2.055/2021, 2.353/2026, 2.355/2026 e 2.356/2026), sem duplicar conteúdo; listagem individual removida da inicial, análises mantidas nas páginas próprias; seção segue com 17 normas (13 cards + card-índice) |
 
 ## Notas Técnicas da Reforma Tributária (Portal da NF-e, incluídas em 25/12/2026)
@@ -169,3 +173,9 @@ publicação da versão de referência analisada.
   PIS/Cofins, IPI e IOF-Seguros, com destaque de CBS/IBS apenas em teste
   (alíquotas reais de CBS 10,4% e IBS 0,1% desde 01/01/2027) e exceção
   expressa para o Simples puro até 28/02/2027.
+- **30/12/2026 — [Perguntas e Respostas da RFB sobre a Reforma Tributária do Consumo](comunicados/perguntas-respostas-rfb-reforma-30-12-2026.html)**
+  (documento de orientação, não é norma; edição de 30/12/2026,
+  divulgada em 31/12/2026 e incluída no site em 01/01/2027): nove
+  questões da transição do PIS/Pasep e da Cofins para a CBS, com
+  divergência registrada na questão das receitas ainda não recebidas
+  no encerramento do regime de caixa do Simples Nacional.

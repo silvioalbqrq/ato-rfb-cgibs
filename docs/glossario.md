@@ -21,6 +21,13 @@ Siglas usadas nas análises. Voltar ao [início](index.html).
   de 2027 é 0,05% estadual + 0,05% municipal.
 - **CBS** — Contribuição Social sobre Bens e Serviços (federal).
 - **CGIBS** — Comitê Gestor do Imposto sobre Bens e Serviços.
+- **CHAT** — Comitê de Harmonização das Administrações Tributárias
+  (arts. 319 a 321 da LC nº 214/2025): colegiado paritário da
+  Receita Federal e do CGIBS que uniformiza interpretação,
+  regulamentação e procedimentos comuns do IBS e da CBS, com
+  resoluções vinculantes para as administrações tributárias.
+  Instalado pela Resolução CHAT nº 1, de 28/12/2026, incluída neste
+  site em 01/01/2027.
 - **DAS** — Documento de Arrecadação do Simples Nacional.
 - **DeRE** — Declaração de Regimes Específicos (serviços financeiros, planos
   de saúde, concursos de prognósticos, entre outros).
