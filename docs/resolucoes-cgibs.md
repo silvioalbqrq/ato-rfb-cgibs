@@ -2,7 +2,7 @@
 
 Página-índice incluída em 01/01/2027, reunindo as **resoluções
 vigentes do Comitê Gestor do Imposto sobre Bens e Serviços
-(CGIBS)** em ordem crescente de número, com ementa, publicação,
+(CGIBS)** — comitê instituído pela [Lei Complementar nº 227/2026](https://www.planalto.gov.br/ccivil_03/LEIS/LCP/Lcp227.htm), nos termos do art. 156-A da [Constituição Federal](https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm) — em ordem crescente de número, com ementa, publicação,
 situação e link oficial de cada uma. A conferência foi feita na
 lista oficial do CGIBS e nos PDFs oficiais de cada resolução, em
 01/01/2027. Voltar ao [início](index.html).
@@ -20,8 +20,8 @@ nº 17 não é o Ato Conjunto nº 17 nem o Ato Técnico Conjunto nº 17.
 Da série inteira, só três resoluções tratam diretamente do tributo:
 
 - **Resolução CGIBS nº 6, de 30/04/2026 — o Regulamento do IBS**,
-  publicada e disponibilizada no site do CGIBS em 30/04/2026. É o
-  espelho, para o IBS, do Decreto nº 12.955/2026, que regulamenta
+  publicada e disponibilizada no site do CGIBS em 30/04/2026, regulamentando o IBS instituído pela [Lei Complementar nº 214/2025](https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214compilado.htm). É o
+  espelho, para o IBS, do [Decreto nº 12.955/2026](https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d12955.htm), que regulamenta
   a CBS; a [Portaria Conjunta MF/CGIBS nº 7/2026](portarias-conjuntas/portaria-conjunta-07.html)
   reconhece o Livro I dos dois regulamentos como disposições
   comuns ao IBS e à CBS.
@@ -46,7 +46,7 @@ licitações e ordenação de despesas, pessoal e tipologia de atos.
 
 Para o Simples Nacional, nenhuma resolução da série, por si,
 muda o DAS ou cria destaque novo: o marco prático segue o do
-Comunicado Conjunto de 23/12/2026 — cobrança de CBS, IBS e
+[Comunicado Conjunto RFB/CGIBS de 23/12/2026](https://www.gov.br/fazenda/pt-br/canais_atendimento/imprensa/notas-conjuntas/comite-gestor-do-IBS-e-receita-federal-emitem-comunicado-conjunto-sobre-adiamento-da-reforma-tributaria) — cobrança de CBS, IBS e
 Imposto Seletivo só a partir de **01/03/2027**, com o Simples puro
 sem destaque obrigatório até 28/02/2027. O Regulamento do IBS
 (nº 6, com as nº 13 e 23) é a referência de fundo das regras do
