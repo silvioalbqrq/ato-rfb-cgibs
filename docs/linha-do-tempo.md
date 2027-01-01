@@ -6,7 +6,8 @@ DOU em 28/12/2026, os Atos Conjuntos nº 28 e 29/2026 incluídos em
 30/12/2026 e os Atos Conjuntos nº 30 a 33/2026 e o Ato Técnico Conjunto
 nº 18/2026, publicados no DOU de 30/12/2026, incluídos em 31/12/2026, e a
 Resolução CHAT nº 1/2026 e o Perguntas e Respostas da RFB incluídos em
-01/01/2027. A data do ato não é necessariamente a data de publicação no DOU
+01/01/2027, com a leitura da Questão 7 do Perguntas e Respostas atualizada
+na mesma data para a base de fevereiro de 2027. A data do ato não é necessariamente a data de publicação no DOU
 nem a de disponibilização no site do CGIBS — cada página traz a ficha
 completa. Voltar ao [início](index.html).
 
@@ -176,6 +177,9 @@ publicação da versão de referência analisada.
 - **30/12/2026 — [Perguntas e Respostas da RFB sobre a Reforma Tributária do Consumo](comunicados/perguntas-respostas-rfb-reforma-30-12-2026.html)**
   (documento de orientação, não é norma; edição de 30/12/2026,
   divulgada em 31/12/2026 e incluída no site em 01/01/2027): nove
-  questões da transição do PIS/Pasep e da Cofins para a CBS, com
-  divergência registrada na questão das receitas ainda não recebidas
-  no encerramento do regime de caixa do Simples Nacional.
+  questões da transição do PIS/Pasep e da Cofins para a CBS; na
+  Questão 7, leitura adotada em 01/01/2027 de integrar à base de
+  fevereiro de 2027 os valores não recebidos, ainda que de parcelas
+  não vencidas, de operações realizadas até 28/02/2027, com a
+  divergência com as Resoluções CGSN nº 196 e nº 200/2026 mantida
+  registrada.

@@ -145,9 +145,11 @@ com análise didática e detalhada, para leitura posterior, de:
 - **Perguntas e Respostas da RFB sobre a Reforma Tributária do
   Consumo**, edição de 30/12/2026, divulgada em 31/12/2026 e incluída
   em 01/01/2027 como documento relacionado, fora dos contadores:
-  nove questões da transição do PIS/Pasep e da Cofins para a CBS,
-  com divergência registrada na questão do Simples Nacional e
-  lacuna de leitura direta do PDF oficial na consulta dessa data.
+  nove questões da transição do PIS/Pasep e da Cofins para a CBS;
+  na Questão 7, leitura adotada em 01/01/2027 de base de fevereiro
+  de 2027 para os não recebidos até 28/02/2027, inclusive parcelas
+  não vencidas, com divergência registrada e lacuna de leitura
+  direta do PDF oficial na consulta dessa data.
 
 Cada página traz ficha do ato, explicação em linguagem simples, detalhamento,
 quem é afetado, vigência e prazos, o que a norma **não** muda, relação com

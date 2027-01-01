@@ -21,6 +21,15 @@
   Nacional e divergência registrada com as Resoluções CGSN nº 196 e
   nº 200/2026. Leitura direta do PDF oficial não confirmada na
   consulta de 01/01/2027 — lacuna registrada na página.
+- Atualizada, ainda em 01/01/2027, a leitura adotada na Questão 7
+  do Perguntas e Respostas: valores não recebidos, ainda que de
+  parcelas não vencidas, relativos à prestação de serviços ou a
+  operações com mercadorias realizadas até 28/02/2027, integram a
+  base de cálculo de fevereiro de 2027, seguindo a orientação da
+  RFB. Divergência com as Resoluções CGSN nº 196 e nº 200/2026
+  mantida registrada, sem afirmação de revogação; linha do tempo,
+  fontes e README ajustados na mesma data. Contadores inalterados:
+  33/18/09/19.
 - Atualizados página inicial (seções de documentos relacionados e
   de Outras normas, cards e busca automáticos e contador), linha do
   tempo, fontes com o critério ampliado, glossário (CHAT), README e

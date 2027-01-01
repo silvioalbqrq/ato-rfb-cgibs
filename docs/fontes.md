@@ -477,5 +477,10 @@ notícia oficial confirma documento, data, questões e temas; a
 leitura direta do PDF oficial falhou na consulta de 01/01/2027 e o
 detalhamento segue análises técnicas independentes convergentes —
 lacuna registrada na página, junto com a divergência da questão do
-Simples Nacional com as Resoluções CGSN nº 196 e nº 200/2026.
+Simples Nacional com as Resoluções CGSN nº 196 e nº 200/2026. Em
+01/01/2027, a leitura adotada na página para a Questão 7 passou a
+ser a da orientação: valores não recebidos, ainda que de parcelas
+não vencidas, de serviços ou mercadorias realizadas até 28/02/2027
+na base de fevereiro de 2027, sem afirmação de revogação da
+resolução.
 https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-divulga-novo-perguntas-e-respostas-sobre-a-reforma-tributaria
