@@ -387,13 +387,15 @@ obrigação nova: dão respaldo oficial à especificação que o ERP deve seguir
 </section>
 
 <section id="portarias-conjuntas">
-<p class="sec-eyebrow">Portarias conjuntas da Reforma Tributária e da administração tributária · incluídas em 25/12/2026 · Portaria Conjunta MF/CGIBS nº 20/2026 em 31/12/2026</p>
+<p class="sec-eyebrow">Portarias conjuntas da Reforma Tributária e da administração tributária · incluídas em 25/12/2026 · Portarias Conjuntas MF/CGIBS nº 19 e 20/2026 em 31/12/2026</p>
 <h2 class="sec">Portarias Conjuntas</h2>
 <p class="sec-sub">Duas composições, sem confundir: as <strong>MF/CGIBS</strong>
 (Ministro da Fazenda + CGIBS), da lista oficial do CGIBS — disposições comuns
 dos regulamentos, metodologia das alíquotas de combustíveis, percentuais de
-2027 do crédito presumido e, incluída em 31/12/2026, a lista de 875
-medicamentos com alíquota zero de IBS e CBS da Portaria Conjunta
+2027 do crédito presumido e, incluídas em 31/12/2026, a revisão da lista
+de 116 insumos para fabricação de defensivos agropecuários com redução
+de 60% de IBS e CBS da Portaria Conjunta MF/CGIBS nº 19/2026 e a lista
+de 875 medicamentos com alíquota zero de IBS e CBS da Portaria Conjunta
 MF/CGIBS nº 20/2026 — e as de <strong>outras composições</strong> ligadas
 à Reforma Tributária e à administração tributária, incluídas em 25/12/2026:
 STN/SOF nº 2 (código orçamentário do imposto pós-EC 132/2023), RFB/PGFN/MF

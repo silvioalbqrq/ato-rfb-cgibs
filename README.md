@@ -38,7 +38,11 @@ com análise didática e detalhada, para leitura posterior, de:
 - **Portarias Conjuntas** ligadas à Reforma Tributária e à administração
   tributária, incluídas em 25/12/2026: as **MF/CGIBS** da lista oficial do
   CGIBS (nº 7, de 30/04/2026; nº 14, de 02/10/2026; nº 16, de 16/12/2026;
-  nº 17, de 17/12/2026; e nº 20/2026, lista de 875 medicamentos com
+  nº 17, de 17/12/2026; nº 19, de 31/12/2026, revisão da lista de 116
+  insumos para fabricação de defensivos agropecuários com redução de
+  60% de IBS e CBS (Anexo IX da LC nº 214/2025), disponibilizada no
+  CGIBS em 31/12/2026 e incluída nessa data, com edição/página do DOU
+  como lacuna registrada; e nº 20/2026, lista de 875 medicamentos com
   alíquota zero de IBS e CBS do art. 146 da LC nº 214/2025, DOU de
   31/12/2026 segundo as fontes consultadas e incluída em 31/12/2026, com
   URL oficial exata, edição/página do DOU e data do ato como lacuna

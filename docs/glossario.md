@@ -137,3 +137,15 @@ Siglas usadas nas análises. Voltar ao [início](index.html).
   e registro, incluída em 31/12/2026. Fora da lista, medicamento
   registrado ou manipulado tem redução de 60% (art. 133).
   Incluído neste glossário em 31/12/2026.
+- **Insumos para fabricação de defensivos (redução de 60%)** —
+  sublista do Anexo IX da LC nº 214/2025 com os produtos
+  usados na fabricação de defensivos, sujeitos à redução de 60% das
+  alíquotas de IBS e CBS (alíquota de 40% da padrão), revisada a cada
+  120 dias por ato conjunto do Ministério da Fazenda e do CGIBS,
+  ouvido o MAPA (art. 138, § 10). A revisão conhecida neste site é a
+  da Portaria Conjunta MF/CGIBS nº 19/2026, com 116 itens por NCM,
+  descrição e número de registro no MAPA, incluída em 31/12/2026.
+  Não confundir com o diferimento do art. 138, § 2º, que adia o
+  recolhimento sem reduzir a alíquota. Enquadramento no documento
+  fiscal: cClassTrib 200038 (CST 200). Incluído neste glossário em
+  31/12/2026.

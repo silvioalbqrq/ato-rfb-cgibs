@@ -1,5 +1,29 @@
 # Histórico de alterações
 
+## 31/12/2026 — Portaria Conjunta MF/CGIBS nº 19/2026 (insumos para defensivos com redução de 60%)
+
+- Incluída, datada de 31/12/2026, a Portaria Conjunta MF/CGIBS
+  nº 19, de 31/12/2026, que divulga a revisão da lista de insumos
+  para fabricação de defensivos agropecuários, incluindo novos
+  produtos, sujeitos à redução de 60% das alíquotas de CBS e IBS
+  (art. 213, § 2º, II, do Decreto nº 12.955/2026 e Resolução CGIBS
+  nº 6/2026): 116 itens no Anexo Único, por NCM, descrição e número
+  de registro no MAPA, sublista do Anexo IX da LC nº 214/2025
+  revisada a cada 120 dias (art. 138, § 10). Página própria na seção
+  de Portarias Conjuntas, antes da nº 20/2026, com a distinção entre
+  redução de 60% (cClassTrib 200038) e diferimento (515001 e 510002
+  na DUIMP) e checklist; os 116 itens não são reproduzidos, com
+  remissão à íntegra oficial no site do CGIBS.
+- Íntegra conferida na fonte oficial do CGIBS, onde as nº 19 e 20
+  foram disponibilizadas em 31/12/2026; era a única Portaria Conjunta
+  da Reforma Tributária que faltava na varredura registrada na
+  página de fontes. Lacuna registrada na página: edição e página do
+  DOU não confirmadas diretamente.
+- Atualizados página inicial (seção de Portarias Conjuntas, cards
+  e busca automáticos e contador), linha do tempo, fontes,
+  glossário (insumos para fabricação de defensivos agropecuários),
+  README e este histórico. Contadores: 33/18/09/18.
+
 ## 31/12/2026 — Portaria Conjunta MF/CGIBS nº 20/2026 (medicamentos com alíquota zero)
 
 - Incluída, datada de 31/12/2026, a Portaria Conjunta MF/CGIBS

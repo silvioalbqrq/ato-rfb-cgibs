@@ -417,3 +417,34 @@ registradas na página. A SCMED/Anvisa indicava essa lista como
 pendência para o enquadramento das apresentações nas listas de
 preços de 2027. Contadores da página inicial: 33/18/08/18.
 https://www.cgibs.gov.br/portarias-conjuntas
+
+## Portaria Conjunta MF/CGIBS nº 19/2026 (31/12/2026)
+
+Em 31/12/2026, entrou na seção de Portarias Conjuntas a Portaria
+Conjunta MF/CGIBS nº 19, de 31/12/2026, que divulga a revisão da
+lista de insumos para fabricação de defensivos agropecuários,
+incluindo novos produtos, sujeitos à redução de 60% das alíquotas
+de CBS e IBS (art. 213, § 2º, II, do Decreto nº 12.955/2026 e
+Resolução CGIBS nº 6/2026): 116 itens no Anexo Único, por NCM,
+descrição e número de registro no MAPA, sublista do Anexo IX da LC
+nº 214/2025 revisada a cada 120 dias (art. 138, § 10). Íntegra
+conferida no PDF oficial do CGIBS; as nº 19 e 20 foram
+disponibilizadas na lista oficial de Portarias Conjuntas do CGIBS
+em 31/12/2026. Vigência a partir da publicação no DOU e no site do
+CGIBS (art. 2º); edição e página do DOU não confirmadas diretamente
+— lacuna registrada na página. Contadores da página inicial:
+33/18/09/18.
+https://www.cgibs.gov.br/upload/arquivos/202612/31222427-portaria-conjunta-mf-cgibs-n-19-261231-221304.pdf
+https://www.cgibs.gov.br/portarias-conjuntas
+
+Varredura das Portarias Conjuntas, atualizada em 31/12/2026: com a
+nº 19/2026, não falta nenhuma Portaria Conjunta da Reforma
+Tributária localizada nas fontes oficiais consultadas. Quadro da
+numeração compartilhada:
+
+| Situação em 31/12/2026 | Números |
+|---|---|
+| Neste site, ligadas à Reforma Tributária e à administração tributária | STN/SOF nº 2; RFB/PGFN/MF nº 6; MF/CGIBS nº 7, 14, 16, 17, 19 e 20; STN/RFB/MF nº 18 |
+| Fora do site, por tratarem de outros temas | nº 1 (MEMP/MF, Pronampe); nº 3 (SOF/STN, despesa); nº 12 (MMA/MF, mercado de carbono); nº 15 (STN/SOF, contabilidade pública) |
+| Não localizadas como portaria conjunta do MF nas buscas em fontes oficiais | nº 4, 5, 8, 9, 10, 11 e 13 — lacuna registrada, sem inventar; não é prova de inexistência |
+| Acima da nº 20 | Nenhuma nº 21 ou superior localizada em 31/12/2026 |
