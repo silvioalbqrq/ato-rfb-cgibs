@@ -1,5 +1,25 @@
 # Histórico de alterações
 
+## 01/01/2027 — Resoluções CGIBS (índice)
+
+- Incluído, datado de 01/01/2027, o índice **Resoluções CGIBS**
+  (`resolucoes-cgibs.html`), fora do contador da seção de Outras
+  normas, no padrão do índice IN RFB em Foco: as 24 resoluções
+  vigentes do CGIBS em ordem de número (nº 1 a 26/2026 na lista
+  oficial, conferida com os PDFs oficiais em 01/01/2027), cada uma
+  com data, tema, publicação, situação e link oficial, e as
+  nº 11 e 19/2026 revogadas em seção própria. Destaque para a
+  nº 6, de 30/04/2026, o Regulamento do IBS, alterada pelas
+  nº 13 e 23/2026, com remissão à análise da nº 23/2026 e à
+  Portaria Conjunta MF/CGIBS nº 7/2026 (Livro I comum). Lacunas
+  registradas sem inventar: nº 3/2026 sem ementa/publicação/PDF
+  confirmados, URL exata do PDF da nº 6/2026 não localizada,
+  datas de disponibilização das nº 4 e 12/2026 e divergência de
+  publicação da nº 25/2026 na lista oficial.
+- Atualizados página inicial (card-índice em Outras normas, busca,
+  textos de apresentação), linha do tempo, fontes, README e este
+  histórico. Contadores inalterados: 33/18/09/19.
+
 ## 01/01/2027 — Resolução CHAT nº 1/2026 e Perguntas e Respostas da RFB
 
 - Incluída, datada de 01/01/2027, a Resolução CHAT nº 1, de

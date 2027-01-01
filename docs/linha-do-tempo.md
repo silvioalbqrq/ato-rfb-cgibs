@@ -5,9 +5,10 @@ Datas dos atos conforme as listas oficiais do CGIBS consultadas em
 DOU em 28/12/2026, os Atos Conjuntos nº 28 e 29/2026 incluídos em
 30/12/2026 e os Atos Conjuntos nº 30 a 33/2026 e o Ato Técnico Conjunto
 nº 18/2026, publicados no DOU de 30/12/2026, incluídos em 31/12/2026, e a
-Resolução CHAT nº 1/2026 e o Perguntas e Respostas da RFB incluídos em
-01/01/2027, com a leitura da Questão 7 do Perguntas e Respostas atualizada
-na mesma data para a base de fevereiro de 2027. A data do ato não é necessariamente a data de publicação no DOU
+Resolução CHAT nº 1/2026, o Perguntas e Respostas da RFB e o índice
+Resoluções CGIBS incluídos em 01/01/2027, com a leitura da Questão 7
+do Perguntas e Respostas atualizada na mesma data para a base de
+fevereiro de 2027. A data do ato não é necessariamente a data de publicação no DOU
 nem a de disponibilização no site do CGIBS — cada página traz a ficha
 completa. Voltar ao [início](index.html).
 
@@ -183,3 +184,11 @@ publicação da versão de referência analisada.
   não vencidas, de operações realizadas até 28/02/2027, com a
   divergência com as Resoluções CGSN nº 196 e nº 200/2026 mantida
   registrada.
+
+## Resoluções CGIBS — índice incluído em 01/01/2027
+
+| Marco | Data | Registro |
+|---|---|---|
+| Resolução CGIBS nº 6/2026 — Regulamento do IBS | 30/04/2026 | Publicada no site do CGIBS nessa data; alterada pelas nº 13/2026 (22/07/2026) e 23/2026 (02/12/2026) |
+| Resoluções CGIBS nº 1 a 26/2026 | 23/02 a 30/12/2026 | 24 vigentes em 01/01/2027; nº 11 e 19/2026 revogadas pela nº 24/2026 |
+| Índice Resoluções CGIBS neste site | 01/01/2027 | Página-índice fora do contador de Outras normas; contadores seguem 33/18/09/19 |

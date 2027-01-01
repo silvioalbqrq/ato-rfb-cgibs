@@ -1,8 +1,9 @@
 # Fontes consultadas
 
 Consulta realizada em **25/12/2026**, atualizada em **01/01/2027** com a
-Resolução CHAT nº 1/2026 e o Perguntas e Respostas da RFB sobre a
-transição do PIS/Pasep e da Cofins para a CBS. Voltar ao [início](index.html).
+Resolução CHAT nº 1/2026, o Perguntas e Respostas da RFB sobre a
+transição do PIS/Pasep e da Cofins para a CBS e o índice
+Resoluções CGIBS. Voltar ao [início](index.html).
 
 ## Listas oficiais — ponto de partida de todas as páginas
 
@@ -484,3 +485,17 @@ não vencidas, de serviços ou mercadorias realizadas até 28/02/2027
 na base de fevereiro de 2027, sem afirmação de revogação da
 resolução.
 https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-divulga-novo-perguntas-e-respostas-sobre-a-reforma-tributaria
+
+## Resoluções CGIBS (01/01/2027)
+
+Em 01/01/2027 entrou o índice [Resoluções CGIBS](resolucoes-cgibs.html),
+fora do contador da seção de Outras normas (contadores seguem
+33/18/09/19), reunindo as resoluções vigentes do Comitê Gestor do
+IBS conferidas na lista oficial e nos PDFs oficiais nessa data:
+nº 1 a 26/2026, com 24 vigentes e as nº 11 e 19/2026 revogadas
+pela nº 24/2026. Destaque para a nº 6/2026, o Regulamento do IBS,
+alterada pelas nº 13 e 23/2026. Lacunas registradas no índice:
+ementa/publicação/PDF da nº 3/2026, URL exata do PDF da nº 6/2026,
+datas de disponibilização das nº 4 e 12/2026 e divergência de
+publicação da nº 25/2026 na lista oficial.
+https://www.cgibs.gov.br/resolucoes

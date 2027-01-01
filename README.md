@@ -113,6 +113,10 @@ com análise didática e detalhada, para leitura posterior, de:
   com composição inicial, presidência da Receita Federal e vice do
   CGIBS até 28/12/2027 e Regimento Interno aprovado, levando a
   seção a 19 normas (14 cards individuais mais o card-índice);
+  ainda em 01/01/2027 entrou o índice Resoluções CGIBS, fora do
+  contador, com as 24 resoluções vigentes do CGIBS (nº 1 a 26/2026,
+  revogadas as nº 11 e 19/2026) e destaque para a nº 6/2026, o
+  Regulamento do IBS; contadores seguem 33/18/09/19;
   edição, seção e página do DOU são lacuna registrada na página.
   Seção própria, fora dos
   contadores das séries; normas sem referência à

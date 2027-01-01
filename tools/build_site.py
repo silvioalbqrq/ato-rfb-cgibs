@@ -281,13 +281,13 @@ def main():
     build_pages(outras, 'outras', 'Outras normas da Reforma Tributária')
     build_pages(notas, 'notas', 'Normas e Informes Técnicos', crumb_href='../notas-tecnicas.html')
     build_redirects()
-    for extra in ['fontes', 'glossario', 'linha-do-tempo', 'notas-tecnicas', 'in-rfb-em-foco']:
+    for extra in ['fontes', 'glossario', 'linha-do-tempo', 'notas-tecnicas', 'in-rfb-em-foco', 'resolucoes-cgibs']:
         p = ROOT / 'docs' / f'{extra}.md'
         if p.exists():
             md = p.read_text(encoding='utf-8')
             t = re.search(r'^#\s+(.*)', md, re.M).group(1)
             body = f'<article class="article">{md2html(md)}</article>'
-            (ROOT / f'{extra}.html').write_text(page(t, body, active='fontes' if extra == 'fontes' else 'notas' if extra == 'notas-tecnicas' else 'outras' if extra == 'in-rfb-em-foco' else 'inicio', desc=f'{t} — Atos, Portarias, outras normas e Notas Técnicas da Reforma Tributária (IBS/CBS).', path=f'{extra}.html'), encoding='utf-8')
+            (ROOT / f'{extra}.html').write_text(page(t, body, active='fontes' if extra == 'fontes' else 'notas' if extra == 'notas-tecnicas' else 'outras' if extra in ('in-rfb-em-foco', 'resolucoes-cgibs') else 'inicio', desc=f'{t} — Atos, Portarias, outras normas e Notas Técnicas da Reforma Tributária (IBS/CBS).', path=f'{extra}.html'), encoding='utf-8')
     n_conj = len([c for c in conjuntos if 'nao-confirmados' not in c['stem']])
     ins = sorted([o for o in outras if o['stem'].startswith('in-rfb-')],
                  key=lambda o: int(re.search(r'in-rfb-(\d+)', o['stem']).group(1)))
@@ -304,10 +304,23 @@ nº 2.359/2026 (retenção conjunta de 4,65% até 28/02/2027), em ordem
 de número, cada uma com página própria.</p>
 <div class="meta">Índice criado em 30/12/2026 · IN RFB nº 2.359/2026 incluída em 31/12/2026</div>
 <div class="open">Abrir índice →</div></a>'''
+    cgibs_search = html.escape((
+        'resolucoes cgibs resolucao cgibs regulamento do ibs comite gestor '
+        'resolucao cgibs nº 6/2026 regulamenta o imposto sobre bens e servicos '
+        'resolucoes vigentes nº 1 a 26/2026 revogadas nº 11 e 19/2026').lower())
+    cgibs_card = f'''<a class="card" href="resolucoes-cgibs.html" data-search="{cgibs_search}">
+<div class="num">CGIBS</div><h3>Resoluções CGIBS</h3>
+<p>Índice das resoluções vigentes do CGIBS (nº 1 a 26/2026, com as
+nº 11 e 19/2026 revogadas): destaque para a nº 6/2026, o Regulamento
+do IBS, alterada pelas nº 13 e 23/2026, cada uma com link oficial.</p>
+<div class="meta">Índice incluído em 01/01/2027 · conferência na lista oficial do CGIBS</div>
+<div class="open">Abrir índice →</div></a>'''
     outras_cards = '\n'.join([
         cards([o for o in outras_sem_in if o['stem'] < 'in-rfb-']),
         in_card,
-        cards([o for o in outras_sem_in if o['stem'] > 'in-rfb-'])])
+        cards([o for o in outras_sem_in if 'in-rfb-' < o['stem'] < 'resolucao-cgibs-23-2026']),
+        cgibs_card,
+        cards([o for o in outras_sem_in if o['stem'] >= 'resolucao-cgibs-23-2026'])])
     notas_search = html.escape((
         'notas tecnicas informes tecnicos diversos normas e informes tecnicos ' +
         ' '.join(it['title'] + ' ' + it['ementa'] for it in notas)).lower())
@@ -320,7 +333,9 @@ de número, cada uma com página própria.</p>
 Conjuntos nº 1 a 18</strong>, das <strong>Portarias Conjuntas</strong> da Reforma
 Tributária e da administração tributária e das <strong>Outras normas da Reforma
 Tributária</strong> — com o índice <strong>IN RFB em Foco</strong>, que reúne
-as instruções normativas da Receita Federal da seção, e o índice
+as instruções normativas da Receita Federal da seção, do índice
+<strong>Resoluções CGIBS</strong>, que reúne as resoluções vigentes
+do Comitê Gestor do IBS, e do índice
 <strong>Normas e Informes Técnicos</strong>,
 que reúne as Notas Técnicas, Informes Técnicos e Diversos do Portal da NF-e, e o
 <strong>Comunicado Conjunto</strong> do adiamento e o
@@ -329,7 +344,7 @@ documentos relacionados. Em cada página: o que a norma determina, quem é afeta
 vigência, o que ela <strong>não</strong> muda e o efeito para o Simples Nacional.
 Sem inventar: confirmado, interpretação e lacuna vêm separados.</p>
 <div class="seals"><span class="seal">✓ Fonte oficial CGIBS/RFB/DOU</span>
-<span class="seal">▦ Quatro seções, índices NT/IT e IN RFB e documentos relacionados, sem confundir os números</span>
+<span class="seal">▦ Quatro seções, índices NT/IT, IN RFB e Resoluções CGIBS e documentos relacionados, sem confundir os números</span>
 <span class="seal">◷ Cobrança CBS/IBS: 01/03/2027</span></div>
 </div>
 <aside class="panel"><h3>Regra de leitura</h3>
@@ -342,8 +357,11 @@ duplicada aqui (consolidação de 30/12/2026). Dentro de Outras normas, as
 {len(ins)} instruções normativas da Receita Federal ficam reunidas no índice
 <a href="in-rfb-em-foco.html">IN RFB em Foco</a>, em ordem de número, também
 sem listagem duplicada nesta página (consolidação de 30/12/2026). Os Atos Conjuntos nº 30 a 33, de 30/12/2026, e o Ato Técnico Conjunto nº 18, de 23/12/2026, publicados no DOU de 30/12/2026, foram incluídos em 31/12/2026; na consulta dessa data, as listas do CGIBS ainda terminavam nos nº 29 e 17, respectivamente. Em 01/01/2027 entraram a Resolução CHAT nº 1/2026,
-em Outras normas, e o Perguntas e Respostas da RFB sobre a transição
-do PIS/Pasep e da Cofins para a CBS, como documento relacionado.
+em Outras normas, o Perguntas e Respostas da RFB sobre a transição
+do PIS/Pasep e da Cofins para a CBS, como documento relacionado, e o
+índice <a href="resolucoes-cgibs.html">Resoluções CGIBS</a>, com as
+24 resoluções vigentes do Comitê Gestor (nº 1 a 26/2026, revogadas
+as nº 11 e 19/2026), fora do contador da seção.
 E há ainda o Comunicado
 Conjunto, também documento relacionado fora dos contadores. São <strong>séries e espécies diferentes</strong>: a numeração das
 portarias conjuntas é compartilhada por composições variadas de signatários
@@ -414,7 +432,7 @@ nº 17 não é o Ato Conjunto nº 17 nem o Ato Técnico Conjunto nº 17.</p>
 </section>
 
 <section id="outras-normas">
-<p class="sec-eyebrow">Varredura por data no Normas da Receita · novembro–dezembro/2026 · incluídas em 25/12/2026, IN RFB nº 2.356/2026 em 26/12/2026, análise da IN RFB nº 2.353/2026 aprofundada, Parecer Cosit nº 23/2026, IN RFB nº 2.055/2021, IN RFB nº 2.355/2026 e Súmula Carf nº 250 em 28/12/2026, Lei nº 15.588/2026 e Resolução do Senado Federal nº 61/2026 em 30/12/2026 · índice IN RFB em Foco em 30/12/2026 · IN RFB nº 2.359/2026 em 31/12/2026 · Resolução CHAT nº 1/2026 em 01/01/2027</p>
+<p class="sec-eyebrow">Varredura por data no Normas da Receita · novembro–dezembro/2026 · incluídas em 25/12/2026, IN RFB nº 2.356/2026 em 26/12/2026, análise da IN RFB nº 2.353/2026 aprofundada, Parecer Cosit nº 23/2026, IN RFB nº 2.055/2021, IN RFB nº 2.355/2026 e Súmula Carf nº 250 em 28/12/2026, Lei nº 15.588/2026 e Resolução do Senado Federal nº 61/2026 em 30/12/2026 · índice IN RFB em Foco em 30/12/2026 · IN RFB nº 2.359/2026 em 31/12/2026 · Resolução CHAT nº 1/2026 e índice Resoluções CGIBS em 01/01/2027</p>
 <h2 class="sec">Outras normas da Reforma Tributária</h2>
 <p class="sec-sub">Normas de outras espécies — lei, decreto, resolução do Senado
 Federal, resolução do CGIBS, instrução normativa, atos declaratórios e
@@ -451,8 +469,14 @@ Administrações Tributárias, define a composição inicial e a primeira
 presidência e aprova o Regimento Interno — norma de governança comum
 do IBS e da CBS, incluída por ampliação do critério registrada nessa
 data. A seção passa a
-<strong>19 normas</strong> no contador: são 14 cards individuais mais o
-card-índice, que reúne as 5 INs sem entrar na contagem. Não são Atos Conjuntos, Atos Técnicos Conjuntos nem Portarias Conjuntas e
+<strong>19 normas</strong> no contador: são 14 cards individuais mais
+dois cards-índice — o IN RFB em Foco, que reúne as 5 INs, e, incluído
+em 01/01/2027, o <a href="resolucoes-cgibs.html"><strong>Resoluções
+CGIBS</strong></a>, que reúne as 24 resoluções vigentes do Comitê
+Gestor do IBS (nº 1 a 26/2026, com as nº 11 e 19/2026 revogadas em
+seção própria), com destaque para a nº 6/2026, o Regulamento do IBS,
+alterada pelas nº 13 e 23/2026 — nenhum dos dois índices entra na
+contagem, e a análise da nº 23/2026 continua com card próprio. Não são Atos Conjuntos, Atos Técnicos Conjuntos nem Portarias Conjuntas e
 não entram nos contadores das demais seções. Normas sem referência à reforma
 ficaram fora; atos internos de governança só do CGIBS e normas de transição
 apenas consequencial ficaram registrados como fila nas
@@ -500,7 +524,7 @@ out.textContent=t?`${{n}} ${{n===1?'resultado encontrado':'resultados encontrado
 </script>'''
     (ROOT / 'index.html').write_text(
         page('Atos, Portarias, Outras Normas e Notas Técnicas da Reforma Tributária — IBS/CBS', body, active='inicio'), encoding='utf-8')
-    urls = ['index.html', 'notas-tecnicas.html', 'in-rfb-em-foco.html', 'fontes.html', 'glossario.html', 'linha-do-tempo.html']
+    urls = ['index.html', 'notas-tecnicas.html', 'in-rfb-em-foco.html', 'resolucoes-cgibs.html', 'fontes.html', 'glossario.html', 'linha-do-tempo.html']
     for items in (conjuntos, tecnicos, comunicados, portarias, outras, notas):
         urls += [f"{it['sub']}/{it['stem']}.html" for it in items]
     sitemap = ('<?xml version="1.0" encoding="UTF-8"?>\n'
