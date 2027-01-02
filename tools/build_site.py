@@ -117,7 +117,7 @@ def footer(prefix):
 <a href="{prefix}fontes.html">Fontes</a>
 <a href="https://silvioalbqrq.github.io/manual-emissao-dfe/">Manual de Emissão de DFe</a>
 </nav>
-<div class="fine">Análise didática para estudo — conteúdo informativo, não substitui o texto oficial publicado no DOU e no site do CGIBS. Atualizado em 01/01/2027.</div>
+<div class="fine">Análise didática para estudo — conteúdo informativo, não substitui o texto oficial publicado no DOU e no site do CGIBS. Atualizado em 02/01/2027.</div>
 </div></footer>'''
 
 # Ícone próprio da página da IN RFB nº 2.356/2026 (26/12/2026): percentual
@@ -326,7 +326,7 @@ do IBS, alterada pelas nº 13 e 23/2026, cada uma com link oficial.</p>
         ' '.join(it['title'] + ' ' + it['ementa'] for it in notas)).lower())
     body = f'''
 <div class="hero"><div>
-<p class="eyebrow">Publicado para estudo · Atualizado em 01/01/2027</p>
+<p class="eyebrow">Publicado para estudo · Atualizado em 02/01/2027</p>
 <h1>Atos Conjuntos e Técnicos RFB/CGIBS — e as demais normas da Reforma Tributária</h1>
 <p class="lead">Análise didática e detalhada, para estudo e leitura posterior, dos
 <strong>Atos Conjuntos RFB/CGIBS nº 1 a 33</strong> e dos <strong>Atos Técnicos
@@ -380,7 +380,7 @@ citados nos atos devem ser relidos com esse marco.</p>
 </div></aside></div>
 
 <section id="comunicados">
-<p class="sec-eyebrow">Documentos relacionados · Comunicado incluído em 24/12/2026 · Perguntas e Respostas e Cartilhas incluídos em 01/01/2027</p>
+<p class="sec-eyebrow">Documentos relacionados · Comunicado incluído em 24/12/2026 · Perguntas e Respostas e Cartilhas incluídos em 01/01/2027 · Cartilhas corrigidas em 02/01/2027, lacunas encerradas</p>
 <h2 class="sec">Documentos relacionados de orientação</h2>
 <p class="sec-sub">Não são Ato Conjunto nem Ato Técnico Conjunto e não entram na
 contagem das demais seções. O <strong>Comunicado Conjunto</strong> de orientação
@@ -394,7 +394,9 @@ questão do Simples Nacional. As <strong>Cartilhas da Reforma
 Tributária</strong>, incluídas em 01/01/2027, reúnem a cartilha da CBS da
 Receita Federal, de dezembro de 2026, e as cartilhas orientativas do IBS
 do CGIBS, volumes 1 e 2 — orientação, não norma, com ressalva de
-calendário na cartilha da CBS, anterior ao marco de 01/03/2027.</p>
+calendário na cartilha da CBS, anterior ao marco de 01/03/2027.
+Correção de 02/01/2027: links diretos oficiais dos três arquivos
+incluídos na página, com as lacunas encerradas.</p>
 <div class="search"><label for="busca" class="visually-hidden">Buscar nas normas e no comunicado</label><input id="busca" type="search" aria-describedby="busca-resultado" placeholder="Buscar por número, tema ou palavra da ementa… (ex.: adiamento, CHAT, cartilha, estoque, split, DeRE, Simples, Dirbi, retenções)"></div><p id="busca-resultado" class="search-count" role="status" aria-live="polite"></p>
 <div class="grid" id="grid-comunicados">{cards(comunicados)}</div>
 </section>

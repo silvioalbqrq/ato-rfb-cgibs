@@ -1,6 +1,6 @@
 # Atos Conjuntos e Técnicos, Portarias Conjuntas, Outras Normas e Notas Técnicas da Reforma Tributária — análise didática
 
-Atualizado em 01/01/2027.
+Atualizado em 02/01/2027.
 
 Site de estudo, no mesmo visual do
 [Manual de Emissão de DFe](https://silvioalbqrq.github.io/manual-emissao-dfe/),
@@ -163,8 +163,12 @@ com análise didática e detalhada, para leitura posterior, de:
   de 26/01/2026, com análise completa de conteúdo, público, relação
   com a legislação citada e efeito no Simples puro; ressalva
   registrada de que o texto oficial da cartilha da CBS ainda fala
-  em CBS de 01/01/2027, sem o marco de cobrança de 01/03/2027, e
-  lacunas das URLs diretas dos arquivos registradas na página.
+  em CBS de 01/01/2027, sem o marco de cobrança de 01/03/2027.
+  Correção de 02/01/2027: links diretos oficiais incluídos — arquivo
+  da cartilha da CBS, 8 páginas, e PDFs dos volumes 1 (versão 1.00,
+  base NT 2025.002-RTC v1.30, 51 páginas) e 2 (versão 1.00, MOC-IBS,
+  38 páginas) do CGIBS —, com as lacunas de URL direta e de
+  versão/páginas encerradas e a ressalva de 01/03/2027 mantida.
 
 Cada página traz ficha do ato, explicação em linguagem simples, detalhamento,
 quem é afetado, vigência e prazos, o que a norma **não** muda, relação com

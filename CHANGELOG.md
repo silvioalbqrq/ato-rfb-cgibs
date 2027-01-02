@@ -1,5 +1,25 @@
 # Histórico de alterações
 
+## 02/01/2027 — Cartilhas Orientativas: lacunas encerradas
+
+- Correção datada de 02/01/2027 na página das **Cartilhas
+  Orientativas**, sem reescrever o histórico de 01/01/2027: links
+  diretos oficiais incluídos — arquivo da cartilha da CBS da Receita
+  Federal, "CBS: o que muda no seu dia a dia a partir de janeiro",
+  8 páginas, notícia oficial publicada em 18/12/2026 e atualizada em
+  29/12/2026, com o texto ainda falando em 01/01/2027 e a ressalva
+  do marco de cobrança de 01/03/2027 mantida; PDF do volume 1 do
+  CGIBS, versão 1.00, base NT 2025.002-RTC v1.30, 51 páginas; e PDF
+  do volume 2, versão 1.00, MOC-IBS da apuração assistida,
+  38 páginas, destinado ao Projeto Piloto, com a observação de que o
+  título da página no site do CGIBS diz Emissão da NF-e, mas o
+  documento é o da apuração. As três lacunas registradas em
+  01/01/2027 — URLs diretas dos arquivos e versão e número de
+  páginas dos volumes — ficam encerradas.
+- Atualizados página inicial, linha do tempo, fontes, README e este
+  histórico. Contadores inalterados: 33/18/09/19, com 3 documentos
+  relacionados.
+
 ## 01/01/2027 — Cartilhas Orientativas da Reforma Tributária
 
 - Incluídas, datadas de 01/01/2027, as **Cartilhas Orientativas**

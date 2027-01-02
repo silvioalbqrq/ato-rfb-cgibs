@@ -520,3 +520,17 @@ de cartilhas do CGIBS não expôs os arquivos na leitura de texto
 dessa data —, nem versão e número de páginas de cada volume.
 https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/cartilha-da-receita-federal-tira-duvidas-sobre-a-cbs-e-desmonta-boatos-sobre-a-reforma-tributaria
 https://www.cgibs.gov.br/cartilhas
+
+Atualização de 02/01/2027: lacunas encerradas, com os links diretos
+oficiais — arquivo da cartilha da CBS da Receita Federal, 8 páginas
+(notícia atualizada em 29/12/2026; texto ainda falando em 01/01/2027,
+ressalva de 01/03/2027 mantida), PDF do volume 1 do CGIBS (versão
+1.00, base NT 2025.002-RTC v1.30, 51 páginas) e PDF do volume 2
+(versão 1.00, MOC-IBS da apuração assistida, 38 páginas, Projeto
+Piloto; o título da página no site do CGIBS diz Emissão da NF-e, mas
+o documento é o da apuração).
+https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/arquivo/cartilha-cbs-perguntas-e-respostas/
+https://www.cgibs.gov.br/cartilha-orientativa-para-emissao-da-nf-e-do-ibs-volume-1
+https://www.cgibs.gov.br/upload/arquivos/202511/13142212-item-2-3-cartilha-do-ibs-vol-1-formatada-20251110-1506.pdf
+https://www.cgibs.gov.br/cartilha-orientativa-para-emissao-da-nf-e-do-ibs-volume-2-6977b9d25ade8
+https://www.cgibs.gov.br/upload/arquivos/202601/26155056-cartilha-apurac-a-o-do-ibs-vol-2-v1-00-20260105-docx.pdf

@@ -6,7 +6,7 @@ DOU em 28/12/2026, os Atos Conjuntos nº 28 e 29/2026 incluídos em
 30/12/2026 e os Atos Conjuntos nº 30 a 33/2026 e o Ato Técnico Conjunto
 nº 18/2026, publicados no DOU de 30/12/2026, incluídos em 31/12/2026, e a
 Resolução CHAT nº 1/2026, o Perguntas e Respostas da RFB, o índice
-Resoluções CGIBS e as Cartilhas Orientativas incluídos em 01/01/2027, com a leitura da Questão 7
+Resoluções CGIBS e as Cartilhas Orientativas incluídos em 01/01/2027, com a correção das Cartilhas em 02/01/2027 encerrando as lacunas de links diretos, com a leitura da Questão 7
 do Perguntas e Respostas atualizada na mesma data para a base de
 fevereiro de 2027. A data do ato não é necessariamente a data de publicação no DOU
 nem a de disponibilização no site do CGIBS — cada página traz a ficha
@@ -193,6 +193,12 @@ publicação da versão de referência analisada.
   Sistema de Apuração Assistida, de 26/01/2026; ressalva registrada
   de que o texto oficial da cartilha da CBS ainda fala em CBS de
   01/01/2027, sem o marco de cobrança de 01/03/2027.
+- **02/01/2027 — correção das Cartilhas Orientativas**: links diretos
+  oficiais incluídos na página — arquivo da cartilha da CBS da Receita
+  Federal, 8 páginas, e PDFs dos volumes 1 (versão 1.00, base
+  NT 2025.002-RTC v1.30, 51 páginas) e 2 (versão 1.00, MOC-IBS,
+  38 páginas) do CGIBS; lacunas de URL direta e de versão/páginas
+  encerradas, ressalva de 01/03/2027 mantida.
 
 ## Resoluções CGIBS — índice incluído em 01/01/2027
 
