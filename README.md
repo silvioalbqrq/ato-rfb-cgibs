@@ -154,6 +154,17 @@ com análise didática e detalhada, para leitura posterior, de:
   de 2027 para os não recebidos até 28/02/2027, inclusive parcelas
   não vencidas, com divergência registrada e lacuna de leitura
   direta do PDF oficial na consulta dessa data.
+- **Cartilhas Orientativas da Reforma Tributária**, incluídas em
+  01/01/2027 como documento relacionado, fora dos contadores:
+  cartilha da Receita Federal sobre a CBS, oito páginas de perguntas
+  e respostas divulgada em dezembro de 2026, e cartilhas
+  orientativas do CGIBS sobre o IBS, volume 1 de emissão da NF-e do
+  IBS, de 14/11/2025, e volume 2 do Sistema de Apuração Assistida,
+  de 26/01/2026, com análise completa de conteúdo, público, relação
+  com a legislação citada e efeito no Simples puro; ressalva
+  registrada de que o texto oficial da cartilha da CBS ainda fala
+  em CBS de 01/01/2027, sem o marco de cobrança de 01/03/2027, e
+  lacunas das URLs diretas dos arquivos registradas na página.
 
 Cada página traz ficha do ato, explicação em linguagem simples, detalhamento,
 quem é afetado, vigência e prazos, o que a norma **não** muda, relação com

@@ -1,5 +1,29 @@
 # Histórico de alterações
 
+## 01/01/2027 — Cartilhas Orientativas da Reforma Tributária
+
+- Incluídas, datadas de 01/01/2027, as **Cartilhas Orientativas**
+  como documento relacionado de orientação, fora dos contadores,
+  com análise completa: a cartilha da Receita Federal sobre a CBS,
+  oito páginas de perguntas e respostas divulgada em dezembro de
+  2026, para o público em geral, e as cartilhas orientativas do
+  CGIBS sobre o IBS, volume 1 de emissão da NF-e do IBS, de
+  14/11/2025, e volume 2 do Sistema de Apuração Assistida, de
+  26/01/2026, para contribuintes, desenvolvedores e profissionais
+  fiscais. Conteúdo de cada uma, público, o que orientam, relação
+  com a legislação citada com links para a página própria ou a
+  fonte oficial e efeito no Simples puro. Ressalva registrada: o
+  texto oficial da divulgação da cartilha da CBS ainda fala em CBS
+  de 01/01/2027, sem o marco de cobrança de 01/03/2027 do
+  Comunicado Conjunto de 23/12/2026, com exceção do Simples puro
+  sem destaque obrigatório até 28/02/2027. Lacunas registradas sem
+  inventar: URLs diretas dos arquivos da cartilha da CBS e dos
+  dois volumes do CGIBS não confirmadas por leitura direta em
+  01/01/2027, nem versão e número de páginas de cada volume.
+- Atualizados página inicial (seção de documentos relacionados,
+  card e busca automáticos), linha do tempo, fontes, README e este
+  histórico. Contadores inalterados: 33/18/09/19.
+
 ## 01/01/2027 — Resoluções CGIBS (índice)
 
 - Incluído, datado de 01/01/2027, o índice **Resoluções CGIBS**

@@ -5,8 +5,8 @@ Datas dos atos conforme as listas oficiais do CGIBS consultadas em
 DOU em 28/12/2026, os Atos Conjuntos nº 28 e 29/2026 incluídos em
 30/12/2026 e os Atos Conjuntos nº 30 a 33/2026 e o Ato Técnico Conjunto
 nº 18/2026, publicados no DOU de 30/12/2026, incluídos em 31/12/2026, e a
-Resolução CHAT nº 1/2026, o Perguntas e Respostas da RFB e o índice
-Resoluções CGIBS incluídos em 01/01/2027, com a leitura da Questão 7
+Resolução CHAT nº 1/2026, o Perguntas e Respostas da RFB, o índice
+Resoluções CGIBS e as Cartilhas Orientativas incluídos em 01/01/2027, com a leitura da Questão 7
 do Perguntas e Respostas atualizada na mesma data para a base de
 fevereiro de 2027. A data do ato não é necessariamente a data de publicação no DOU
 nem a de disponibilização no site do CGIBS — cada página traz a ficha
@@ -184,6 +184,15 @@ publicação da versão de referência analisada.
   não vencidas, de operações realizadas até 28/02/2027, com a
   divergência com as Resoluções CGSN nº 196 e nº 200/2026 mantida
   registrada.
+- **01/01/2027 — [Cartilhas Orientativas da Reforma Tributária](comunicados/cartilhas-reforma-tributaria.html)**
+  (documentos de orientação, não são norma; incluídas no site em
+  01/01/2027, fora dos contadores): cartilha da Receita Federal sobre
+  a CBS, oito páginas de perguntas e respostas divulgada em
+  dezembro de 2026, e cartilhas orientativas do CGIBS sobre o IBS,
+  volume 1 de emissão da NF-e do IBS, de 14/11/2025, e volume 2 do
+  Sistema de Apuração Assistida, de 26/01/2026; ressalva registrada
+  de que o texto oficial da cartilha da CBS ainda fala em CBS de
+  01/01/2027, sem o marco de cobrança de 01/03/2027.
 
 ## Resoluções CGIBS — índice incluído em 01/01/2027
 

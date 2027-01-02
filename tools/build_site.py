@@ -259,7 +259,7 @@ def cards(items, featured_first=False):
     for i, it in enumerate(items):
         lacuna = 'nao-confirmados' in it['stem']
         cls = 'card featured' if (featured_first and i == 0) else ('card lacuna' if lacuna else 'card')
-        num = '24–26' if lacuna else (('30/12' if it['stem'].startswith('perguntas-') else '23/12') if it['sub'] == 'comunicados' else 'NT' if it['sub'] == 'notas-tecnicas' else f'{it["num"]:02d}')
+        num = '24–26' if lacuna else (('30/12' if it['stem'].startswith('perguntas-') else 'Cart.' if it['stem'].startswith('cartilhas-') else '23/12') if it['sub'] == 'comunicados' else 'NT' if it['sub'] == 'notas-tecnicas' else f'{it["num"]:02d}')
         out.append(f'''<a class="{cls}" href="{it['sub']}/{it['stem']}.html" data-search="{html.escape((it['title']+' '+it['ementa']).lower())}">
 <div class="num">{num}</div><h3>{html.escape(it['short'])}</h3>
 <p>{html.escape(it['ementa'])}</p>
@@ -338,9 +338,10 @@ as instruções normativas da Receita Federal da seção, do índice
 do Comitê Gestor do IBS, e do índice
 <strong>Normas e Informes Técnicos</strong>,
 que reúne as Notas Técnicas, Informes Técnicos e Diversos do Portal da NF-e, e o
-<strong>Comunicado Conjunto</strong> do adiamento e o
-<strong>Perguntas e Respostas da RFB</strong> sobre a transição, como
-documentos relacionados. Em cada página: o que a norma determina, quem é afetado,
+<strong>Comunicado Conjunto</strong> do adiamento, o
+<strong>Perguntas e Respostas da RFB</strong> sobre a transição e as
+<strong>Cartilhas da Reforma Tributária</strong> da Receita Federal e do
+CGIBS, como documentos relacionados. Em cada página: o que a norma determina, quem é afetado,
 vigência, o que ela <strong>não</strong> muda e o efeito para o Simples Nacional.
 Sem inventar: confirmado, interpretação e lacuna vêm separados.</p>
 <div class="seals"><span class="seal">✓ Fonte oficial CGIBS/RFB/DOU</span>
@@ -363,7 +364,8 @@ do PIS/Pasep e da Cofins para a CBS, como documento relacionado, e o
 24 resoluções vigentes do Comitê Gestor (nº 1 a 26/2026, revogadas
 as nº 11 e 19/2026), fora do contador da seção.
 E há ainda o Comunicado
-Conjunto, também documento relacionado fora dos contadores. São <strong>séries e espécies diferentes</strong>: a numeração das
+Conjunto e as Cartilhas da Reforma Tributária, também documentos
+relacionados fora dos contadores, incluídas em 01/01/2027. São <strong>séries e espécies diferentes</strong>: a numeração das
 portarias conjuntas é compartilhada por composições variadas de signatários
 (MF/CGIBS, STN/SOF, RFB/PGFN/MF, STN/RFB/MF) e a das notas técnicas se repete
 por documento fiscal — o nº 17 de uma não é o nº 17 da outra. E, pelo Comunicado Conjunto
@@ -378,7 +380,7 @@ citados nos atos devem ser relidos com esse marco.</p>
 </div></aside></div>
 
 <section id="comunicados">
-<p class="sec-eyebrow">Documentos relacionados · Comunicado incluído em 24/12/2026 · Perguntas e Respostas incluído em 01/01/2027</p>
+<p class="sec-eyebrow">Documentos relacionados · Comunicado incluído em 24/12/2026 · Perguntas e Respostas e Cartilhas incluídos em 01/01/2027</p>
 <h2 class="sec">Documentos relacionados de orientação</h2>
 <p class="sec-sub">Não são Ato Conjunto nem Ato Técnico Conjunto e não entram na
 contagem das demais seções. O <strong>Comunicado Conjunto</strong> de orientação
@@ -388,8 +390,12 @@ até 28/02/2027 e a exceção expressa do Simples puro nesse período. O
 <strong>Perguntas e Respostas da RFB</strong>, edição de 30/12/2026 incluída
 em 01/01/2027, orienta sobre a transição do PIS/Pasep e da Cofins para a CBS
 em nove questões — orientação, não norma, com divergência registrada na
-questão do Simples Nacional.</p>
-<div class="search"><label for="busca" class="visually-hidden">Buscar nas normas e no comunicado</label><input id="busca" type="search" aria-describedby="busca-resultado" placeholder="Buscar por número, tema ou palavra da ementa… (ex.: adiamento, CHAT, estoque, split, DeRE, Simples, Dirbi, retenções)"></div><p id="busca-resultado" class="search-count" role="status" aria-live="polite"></p>
+questão do Simples Nacional. As <strong>Cartilhas da Reforma
+Tributária</strong>, incluídas em 01/01/2027, reúnem a cartilha da CBS da
+Receita Federal, de dezembro de 2026, e as cartilhas orientativas do IBS
+do CGIBS, volumes 1 e 2 — orientação, não norma, com ressalva de
+calendário na cartilha da CBS, anterior ao marco de 01/03/2027.</p>
+<div class="search"><label for="busca" class="visually-hidden">Buscar nas normas e no comunicado</label><input id="busca" type="search" aria-describedby="busca-resultado" placeholder="Buscar por número, tema ou palavra da ementa… (ex.: adiamento, CHAT, cartilha, estoque, split, DeRE, Simples, Dirbi, retenções)"></div><p id="busca-resultado" class="search-count" role="status" aria-live="polite"></p>
 <div class="grid" id="grid-comunicados">{cards(comunicados)}</div>
 </section>
 

@@ -2,8 +2,8 @@
 
 Consulta realizada em **25/12/2026**, atualizada em **01/01/2027** com a
 Resolução CHAT nº 1/2026, o Perguntas e Respostas da RFB sobre a
-transição do PIS/Pasep e da Cofins para a CBS e o índice
-Resoluções CGIBS. Voltar ao [início](index.html).
+transição do PIS/Pasep e da Cofins para a CBS, o índice
+Resoluções CGIBS e as Cartilhas Orientativas da Reforma Tributária. Voltar ao [início](index.html).
 
 ## Listas oficiais — ponto de partida de todas as páginas
 
@@ -499,3 +499,24 @@ ementa/publicação/PDF da nº 3/2026, URL exata do PDF da nº 6/2026,
 datas de disponibilização das nº 4 e 12/2026 e divergência de
 publicação da nº 25/2026 na lista oficial.
 https://www.cgibs.gov.br/resolucoes
+
+## Cartilhas Orientativas da Reforma Tributária (01/01/2027)
+
+Em 01/01/2027 entraram, como documento relacionado de orientação,
+fora dos contadores (contadores seguem 33/18/09/19), as
+[Cartilhas Orientativas](comunicados/cartilhas-reforma-tributaria.html):
+a cartilha da Receita Federal sobre a CBS, oito páginas de perguntas
+e respostas divulgada em dezembro de 2026, e as cartilhas
+orientativas do CGIBS sobre o IBS, volume 1 de emissão da NF-e do
+IBS, de 14/11/2025, e volume 2 do Sistema de Apuração Assistida, de
+26/01/2026. Cartilha não é norma. Ressalva registrada na página: o
+texto oficial da divulgação da cartilha da CBS ainda fala em CBS de
+01/01/2027, sem o marco de cobrança de 01/03/2027 do Comunicado
+Conjunto de 23/12/2026, com exceção do Simples puro sem destaque
+obrigatório até 28/02/2027. Lacunas registradas: URL direta do
+arquivo da cartilha da CBS e dos arquivos dos dois volumes do CGIBS
+não confirmadas por leitura direta em 01/01/2027 — a página oficial
+de cartilhas do CGIBS não expôs os arquivos na leitura de texto
+dessa data —, nem versão e número de páginas de cada volume.
+https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/cartilha-da-receita-federal-tira-duvidas-sobre-a-cbs-e-desmonta-boatos-sobre-a-reforma-tributaria
+https://www.cgibs.gov.br/cartilhas
